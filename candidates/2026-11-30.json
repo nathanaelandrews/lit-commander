@@ -1,0 +1,369 @@
+{
+ "generated_at": "2026-11-30T02:43:04+00:00",
+ "windows": {
+  "journals": "2026-11-27 to 2026-11-30",
+  "preprints": "2026-11-27 to 2026-11-29"
+ },
+ "sources": {
+  "crossref:Nature": {
+   "status": "ok",
+   "count": 11
+  },
+  "crossref:Science": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Methods": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Nature Biotechnology": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Genetics": {
+   "status": "ok",
+   "count": 2
+  },
+  "crossref:Nature Medicine": {
+   "status": "ok",
+   "count": 2
+  },
+  "crossref:Nature Communications": {
+   "status": "ok",
+   "count": 37
+  },
+  "crossref:Science Advances": {
+   "status": "ok",
+   "count": 86
+  },
+  "crossref:Nature Cancer": {
+   "status": "ok",
+   "count": 2
+  },
+  "crossref:Nature Neuroscience": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Cell Genomics": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell Systems": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Molecular Cell": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cancer Cell": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Neuron": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Am J Hum Genet": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Genome Biology": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Genome Research": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cancer Discovery": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:NEJM": {
+   "status": "ok",
+   "count": 4
+  },
+  "pubmed": {
+   "status": "ok",
+   "count": 102
+  },
+  "biorxiv": {
+   "status": "ok",
+   "count": 331
+  },
+  "medrxiv": {
+   "status": "ok",
+   "count": 15
+  }
+ },
+ "n_items": 9,
+ "items": [
+  {
+   "doi": "10.1038/s41467-026-79778-x",
+   "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
+   "journal": "Nature Communications",
+   "date": "2026-11-29",
+   "source": "crossref",
+   "authors": [
+    "Yuwei Zhang",
+    "Yuting Cai",
+    "Xuran Chen",
+    "Yuanyuan Huang",
+    "Jun Pan",
+    "Yu Wang",
+    "Miya Su",
+    "Chenxi Tian",
+    "Qielan Wu",
+    "Shiyu Bai",
+    "Pingyong Xu",
+    "Wei Jiang",
+    "Zhi Zhang",
+    "Sicheng Fu",
+    "Huimin Zhang",
+    "Li Bai"
+   ],
+   "first_author": "Yuwei Zhang",
+   "last_author": "Li Bai",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41467-026-79778-x",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1038/s41467-026-79385-w",
+   "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
+   "journal": "Nature Communications",
+   "date": "2026-11-29",
+   "source": "crossref",
+   "authors": [
+    "Mengjun Huang",
+    "Ming Xiao",
+    "Ruilin Liu",
+    "Ruijiang Zeng",
+    "Wanyang Guo",
+    "Yuanqiao Zhao",
+    "Huaiyuan Liang",
+    "Zhihan Ouyang",
+    "Zhuo Xing",
+    "Dongzi Peng",
+    "Kun Ye",
+    "Shuiqing Wu",
+    "Yongbao Wei",
+    "Xin Jin"
+   ],
+   "first_author": "Mengjun Huang",
+   "last_author": "Xin Jin",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41467-026-79385-w",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1038/s41467-026-79847-1",
+   "title": "Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
+   "journal": "Nature Communications",
+   "date": "2026-11-29",
+   "source": "crossref",
+   "authors": [
+    "Francesca Azzato",
+    "George Taiaroa",
+    "Janath Fernando",
+    "Mona L. Taouk",
+    "Vesna De Petra",
+    "Lenka A. Vodstrcil",
+    "Erica L. Plummer",
+    "Kerry Raios",
+    "Niamh Meagher",
+    "Jacqueline Prestedge",
+    "Eloise Williams",
+    "Leon Caly",
+    "Danielle J. Ingle",
+    "Benjamin P. Howden",
+    "Shivani Pasricha",
+    "Catriona S. Bradshaw",
+    "Deborah A. Williamson"
+   ],
+   "first_author": "Francesca Azzato",
+   "last_author": "Deborah A. Williamson",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "Abstract Mycoplasma genitalium is a sexually transmitted infection where antimicrobial resistance poses marked challenges to patient care and public health. Genetic studies of M. genitalium have remained limited due to the fastidious culture requirements of this organism. To address this, we developed a targeted and culture-independent sequencing approach to enable genomic studies. A global data set of 220 M. genitalium genomes was compiled, comprising contemporary genomes from Victoria, Australia ( n = 189), and publicly available genomes sourced globally ( n = 31). Major lineages were identified, with many showing evidence of transmitted antimicrobial resistance. Macrolide resistance associated variants were pervasive and have reached concerning rates in Australia (152/189; 80.4%), while known fluoroquinolone resistance–associated variants correlated with treatment failure (aOR 22.67; 95% CI 4.08-168.4). Of genomes with metadata, most were derived from gay, bisexual and other men who have sex with men (55/113; 48.7%); one lineage showed a higher percentage of women (17/63; 27%), and another a higher percentage of heterosexual men (21/43; 48.8%). Genome-based typing schemes are shown to offer higher resolution and robustness when compared with traditional single-locus approaches. Together these findings clarify M. genitalium population structure and drivers of resistance, with genomics adding value in identifying effective treatments and guiding public health responses.",
+   "url": "https://doi.org/10.1038/s41467-026-79847-1",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1038/s41467-026-79074-8",
+   "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+   "journal": "Nature Communications",
+   "date": "2026-11-29",
+   "source": "crossref",
+   "authors": [
+    "Jianing Wang",
+    "Hu Dong",
+    "Tianci Liu",
+    "Suyu Mu",
+    "Shuzhen Tan",
+    "Lingbo Chen",
+    "Manyuan Bai",
+    "Dahai Luo",
+    "Yun Zhang",
+    "Yaozhong Ding",
+    "Shiqi Sun",
+    "Huichen Guo"
+   ],
+   "first_author": "Jianing Wang",
+   "last_author": "Huichen Guo",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "Abstract Canine parvovirus (CPV) variants undermine vaccines, creating a need for broad-spectrum antivirals. Using camelid immunization and phage display, we isolate two potent nanobodies, VHH60 and VHH180. They bind broadly and with high affinity (K D 0.0017 ~ 0.608 nM) to major CPV strains and feline panleukopenia virus, and neutralize infection efficiently (NT50 0.091 ~ 0.536 µM). Cryo-EM structures (2.87 ~ 3.24 Å) reveal distinct neutralization mechanisms. VHH180 blocks the TfR-binding site, while VHH60 targets a cryptic conserved epitope near the two-fold axis, overlapping the sialic acid binding region. Using this insight, we engineer a bispecific antibody. We first validate its efficacy in a CPV-susceptible mouse model, where a single dose achieves viral clearance comparable to a commercial monoclonal antibody. Subsequently, we further evaluate the bispecific antibody in a canine infection model, the natural host of CPV. Treatment with this bispecific antibody again achieves viral clearance comparable to that of a commercial monoclonal antibody. These findings provide a therapeutic candidate and provide a structure guided framework for designing synergistic antibodies against conserved, susceptible epitopes that may possibly overcome viral antigenic drift.",
+   "url": "https://doi.org/10.1038/s41467-026-79074-8",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.11.28.769862",
+   "title": "Neuronal Dysfunction and Isotretinoin-Mediated Modulation in Patient-Derived iPSC Models of Smith Magenis Syndrome: Parallels with Sustained Clinical Improvement in a Patient",
+   "journal": "biorxiv",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "authors": [
+    "Rosh, I.",
+    "Hussein, Y.",
+    "Shemen, A.",
+    "Nayak, R.",
+    "Tripathi, U.",
+    "Sadis, H.",
+    "Cordeiro, D.",
+    "Garin-Shkolnik, T.",
+    "Schlesinger, I.",
+    "Stern, S."
+   ],
+   "first_author": "Rosh, I.",
+   "last_author": "Stern, S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Shani Stern",
+   "corresponding_institution": "Sagol Department of Neurobiology, University of Haifa, Haifa 3103301, Israel",
+   "abstract": "Smith-Magenis syndrome (SMS) is a rare neurodevelopmental disorder characterized by intellectual disability, behavioral abnormalities, autistic-like features, sleep disturbances, and distinctive physical characteristics. SMS is primarily caused by a heterozygous deletion of chromosome 17p11.2 encompassing the Retinoic Acid Induced 1 (RAI1) gene or by pathogenic variants within RAI1. Although RAI1 haploinsufficiency is considered the principal molecular cause of SMS, the mechanisms underlying neuronal dysfunction and clinical variability are not fully understood, and the development of targeted therapeutic strategies remains an unmet clinical need. Given the involvement of RAI1 in transcriptional regulation and its reported association with retinoid signaling, we investigated the potential of isotretinoin (13-cis-retinoic acid), a vitamin A derivative, to modulate disease-associated neuronal phenotypes. Human induced pluripotent stem cells (hiPSCs) derived from two individuals with SMS and mutation-negative familial controls were differentiated into midbrain dopaminergic (DA) and hippocampal dentate gyrus (DG) neurons. Neuronal function was evaluated using whole-cell patch-clamp electrophysiology at different maturation stages, while transcriptional responses to 1 uM isotretinoin were characterized using bulk RNA sequencing. Whole-cell patch-clamp recordings revealed distinct patient-specific electrophysiological abnormalities, with neuronal excitability and excitatory synaptic activity deviating from control levels. Isotretinoin treatment partially attenuated these abnormalities, shifting selected electrophysiological parameters toward control values by increasing evoked firing in hypoexcitable neurons and reducing hyperexcitability in patient-derived DA neurons. However, treatment responses varied across patients, neuronal populations, and maturation stages, with limited improvement observed in hyperexcitable hippocampal neurons. Transcriptomic analysis revealed extensive isotretinoin-associated changes involving synaptic signaling, extracellular matrix organization, neuronal development, and retinoid metabolism. In DA neurons, 5,475 genes were differentially expressed following treatment. Hippocampal neurons similarly exhibited retinoid-responsive transcriptional changes, although the magnitude and functional consequences differed between patient lines. Longitudinal clinical observations in an individual with SMS and early-onset Parkinsons disease (PD) revealed sustained improvements in motor function, balance, postural stability, and selected numerical abilities following the initiation of oral isotretinoin treatment, most notably the recovery of independent ambulation. Together, these findings demonstrate substantial heterogeneity in SMS-associated neuronal dysfunction and identify isotretinoin as a modulator of neuronal excitability and transcriptional regulation. The experimental findings, together with the longitudinal clinical observations, provide a rationale for further investigation of retinoid-based therapeutic strategies in SMS.",
+   "url": "https://doi.org/10.64898/2026.11.28.769862",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.11.27.767075",
+   "title": "Hemodynamic responses measured with fNIRS scale with transcranial direct current stimulation intensity up to 6 mA",
+   "journal": "biorxiv",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "authors": [
+    "mo, j.",
+    "Abdalla, Y.",
+    "FallahRad, M.",
+    "Belali Koochesfahani, M.",
+    "Donnery, K.",
+    "Osorio Jurado, S.",
+    "Bikson, M."
+   ],
+   "first_author": "mo, j.",
+   "last_author": "Bikson, M.",
+   "last_author_affiliation": "",
+   "corresponding_author": "jinglin mo",
+   "corresponding_institution": "Department of Neurology, Beijing Tiantan Hospital, Capital Medical University",
+   "abstract": "Background: High-capacity (HC) technology enables tolerated transcranial direct current stimulation (tDCS) with intensities up to 6 mA, above the conventional [≤]2 mA range. We used functional near-infrared spectroscopy (fNIRS) to characterize the dose dependence of cerebral hemodynamic responses to HC-tDCS across 2-6 mA. Methods: 14 healthy adults participated in a within-subject, sham-controlled pilot study. Each participant underwent 2, 4, and 6 mA HC-tDCS in blinded, randomized order, followed by sham and 0 mA sessions. fNIRS was recorded continuously for 20 min, including 3 min of rest, 2 min of ramp-up, 8 min of stimulation, 2 min of ramp-down, and 5 min post-stimulation. Changes in oxygenated hemoglobin (HbO), deoxygenated hemoglobin (HbR), and total hemoglobin (HbT) were referenced to the resting baseline and corrected using time-matched 0 mA recordings. Dose-response relationships were examined across the three active intensities during the 8-min stimulation period. Results: HbT and HbO responses increased with 2-6 mA HC-tDCS intensity, with dose-response slopes of 0.46 M/mA for HbT and 0.56 M/mA for HbO. The intensity-dependent increases in HbT and HbO were observed across all source-detector distances, with the greatest responses at 6 mA, including longer-separation channels (3.0 and 3.35 cm). At 6 mA, HbT and HbO continued to increase throughout the stimulation period (HbT slope: 0.19 M/min; HbO slope: 0.17 M/min). Conclusions: HC-tDCS produced intensity-dependent hemodynamic responses across 2-6 mA, with pronounced responses at 6 mA. Furthermore, these findings are consistent with a vascular stimulation mechanism of tDCS.",
+   "url": "https://doi.org/10.64898/2026.11.27.767075",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.11.27.769830",
+   "title": "Oxygen-enhanced photoacoustic tomography of cerebral hemodynamics in the aging mouse brain, validated against microvascular and microglial histology",
+   "journal": "biorxiv",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "authors": [
+    "Parameswaran, R.",
+    "Thamaraiselvi, B.",
+    "Mandal, A.",
+    "Sardella, T.",
+    "Sinharay, S."
+   ],
+   "first_author": "Parameswaran, R.",
+   "last_author": "Sinharay, S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Sanhita Sinharay",
+   "corresponding_institution": "Indian Institute of Science",
+   "abstract": "Microvascular rarefaction and impaired cerebral oxygen delivery are hallmark features of the aging brain, linked to age-related cognitive decline and increased stroke susceptibility. Yet noninvasive methods to track them in preclinical models remain limited. We used photoacoustic tomography, which combines label-free molecular contrast from endogenous hemoglobin in its oxygenated and deoxygenated forms with ultrasound-defined spatial resolution, to obtain surrogate markers of brain hemodynamics. Using oxygen-enhanced multispectral optoacoustic tomography (OE-MSOT) with non-negative model-based (NNMB) reconstruction, we measured MSOT-derived oxy- and deoxyhemoglobin (HbO2 and Hb), total hemoglobin (HbT) and oxygen saturation (sO2MSOT) in a whole-slice brain region of interest in mice aged 3, 6, 12 and 15 months, under normoxia (21% O2) and hyperoxia (100% O2). We compared imaging readouts with CD31 (microvascular) and IBA1 (microglial) immunofluorescence in the same animals at 3 and 15 months. Under normoxia, 15-month-old mice showed lower HbO2 (-33%) and HbT (-26%) and a 4.1 percentage point lower baseline sO2MSOT than 3-month-old mice, accompanied by a 56% reduction in CD31 vascular density and reduced microglial ramification (animal-level analysis, p [≤] 0.04). Vascular density correlated strongly with HbO2 and HbT across animals (Spearman {rho} = 0.90-0.92, p < 0.001), with a consistent positive relationship at both ages. Hyperoxia increased sO2MSOT at every age, and the magnitude of this response ({Delta}sO2MSOT) declined with age, from a mean of 5.5% at 3-months to 3.3% at 15 months (linear regression, p = 0.034). These findings indicate that OE-MSOT blood-volume readouts track histological microvascular rarefaction in the aging mouse brain, supporting their use as noninvasive, longitudinally compatible markers of cerebrovascular aging.",
+   "url": "https://doi.org/10.64898/2026.11.27.769830",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.11.27.769822",
+   "title": "Spatiotemporal dynamics of pulvinar-cortical coupling during human seizures with implications for neuromodulation",
+   "journal": "biorxiv",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "authors": [
+    "Cai, Y.",
+    "Ganne, C.",
+    "Harward, S.",
+    "Grant, G.",
+    "Southwell, D. G.",
+    "Agashe, S."
+   ],
+   "first_author": "Cai, Y.",
+   "last_author": "Agashe, S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Shruti Agashe",
+   "corresponding_institution": "Duke University",
+   "abstract": "Despite growing interest in the pulvinar as a neuromodulation target, its dynamic engagement in human seizure networks remains poorly characterized. We analyzed simultaneous pulvinar and cortical stereo-electroencephalography from 15 participants and 30 seizures using time-resolved phase-amplitude coupling (tPAC). Ictal coupling between pulvinar theta-, alpha-, and beta-phase activity and cortical high-frequency activity increased significantly, with greater seizure-related increases in seizure-onset-zone (SOZ) cortex for alpha and beta. Pulvinar beta-phase coupling in SOZ cortex showed the earliest cohort-level departure from calibrated preictal fluctuations. SOZ coupling exhibited greater post-onset rise rates across all bands and earlier peaks for pulvinar theta- and alpha-phase coupling. Early-ictal pulvinar theta- and alpha-phase coupling was numerically strongest in parahippocampal regions, and beta-phase coupling in inferior occipital regions. Temporal cortex exhibited the earliest regional departure in pulvinar beta-phase coupling, whereas occipital cortex reached peak coupling fastest across all bands. These findings suggest frequency-dependent and anatomically differentiated pulvinar engagement during human seizures.",
+   "url": "https://doi.org/10.64898/2026.11.27.769822",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.11.27.765080",
+   "title": "Do EEG models fit users or actions? Zero-calibration BCI and limits of cross-user transfer",
+   "journal": "biorxiv",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "authors": [
+    "Bharadwaj, T.",
+    "Parsana, U.",
+    "Venkat, G."
+   ],
+   "first_author": "Bharadwaj, T.",
+   "last_author": "Venkat, G.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Tejas Bharadwaj",
+   "corresponding_institution": "Carnegie Mellon University",
+   "abstract": "A brain-computer interface (BCI) that decodes movement must be able to add commands. The gold standard is zero calibration: a new action, learned once from existing users, works for a new user who has given no labelled data. We define this onboarding problem formally, measure it under a pre-specified protocol on four motor-imagery vocabularies, from coarse (hands, feet, tongue) to fine (individual fingers), and use what we find to build a decoder that meets it on fingers. EEG foundation models tend to fit users over actions: frozen LaBraM, CBraMod and REVE identify the person within a session with 88-99% accuracy, and the identity code survives adapters and full fine-tuning. Yet on five-finger imagery no frozen foundation model recognises a newly added finger in an unseen user above 0.60 AUROC. We reveal specific causes to this failure. Frozen pretraining loses to task-supervised training on fine vocabularies; part of the finger information sits in slow (0.3-3 Hz) activity; a softmax readout starves a new class that is outnumbered 7- to 35-fold; and users and sessions shift the embedding. We built a decoder with one component per cause: a task-trained two-band encoder, a prototype readout, and label-free per-user re-centering. On five-finger imagery the decoder reaches 0.705 AUROC in an unseen user, against 0.613 for its pre-specified comparator (8/8 users, = 0.0078), and is ahead of every frozen foundation model in every user. Removing the slow-band pathway costs 0.080 AUROC, pointing to low-frequency activity, below the 8-32 Hz band motor-imagery decoders usually use, as a carrier of finger information that transfers between people. For neuroscience, large pretrained EEG representations are dominated by individual signatures rather than by the shared motor code. For BCI, fine-grained, calibration-free control becomes reachable once decoders are built against that structure.",
+   "url": "https://doi.org/10.64898/2026.11.27.765080",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  }
+ ]
+}
