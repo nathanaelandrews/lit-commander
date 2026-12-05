@@ -1,694 +1,519 @@
-# Candidates collected 2026-12-04
+# Candidates collected 2026-12-05
 
-Windows: journals 2026-12-01 to 2026-12-04, preprints 2026-12-01 to 2026-12-03. Items collected on earlier days are excluded.
+Windows: journals 2026-12-02 to 2026-12-05, preprints 2026-12-02 to 2026-12-04. Items collected on earlier days are excluded.
 
 ## Source status (records returned by each source in the latest run, before de-duplication)
 
-- crossref:Nature: ok, 71 items
+- crossref:Nature: ok, 69 items
 - crossref:Science: ok, 42 items
-- crossref:Cell: ok, 4 items
-- crossref:Nature Methods: ok, 8 items
-- crossref:Nature Biotechnology: ok, 2 items
-- crossref:Nature Genetics: ok, 8 items
-- crossref:Nature Medicine: ok, 10 items
-- crossref:Nature Communications: ok, 84 items
-- crossref:Science Advances: ok, 39 items
-- crossref:Nature Cancer: ok, 2 items
-- crossref:Nature Neuroscience: ok, 9 items
-- crossref:Cell Genomics: ok, 1 items
+- crossref:Cell: ok, 5 items
+- crossref:Nature Methods: ok, 24 items
+- crossref:Nature Biotechnology: ok, 1 items
+- crossref:Nature Genetics: ok, 7 items
+- crossref:Nature Medicine: ok, 11 items
+- crossref:Nature Communications: ok, 92 items
+- crossref:Science Advances: ok, 80 items
+- crossref:Nature Cancer: ok, 3 items
+- crossref:Nature Neuroscience: ok, 5 items
+- crossref:Cell Genomics: ok, 2 items
 - crossref:Cell Systems: ok, 2 items
-- crossref:Molecular Cell: ok, 21 items
-- crossref:Cancer Cell: ok, 2 items
-- crossref:Neuron: ok, 4 items
-- crossref:Am J Hum Genet: ok, 9 items
-- crossref:Genome Biology: ok, 8 items
-- crossref:Genome Research: ok, 2 items
-- crossref:Cancer Discovery: ok, 13 items
+- crossref:Molecular Cell: ok, 5 items
+- crossref:Cancer Cell: ok, 3 items
+- crossref:Neuron: ok, 5 items
+- crossref:Am J Hum Genet: ok, 1 items
+- crossref:Genome Biology: ok, 10 items
+- crossref:Genome Research: ok, 1 items
+- crossref:Cancer Discovery: ok, 3 items
 - crossref:NEJM: ok, 22 items
-- pubmed: ok, 220 items
-- biorxiv: ok, 452 items
+- pubmed: ok, 253 items
+- biorxiv: ok, 367 items
 - medrxiv: ok, 28 items
 
-## Keyword hits: core / secondary (45)
+## Keyword hits: core / secondary (34)
 
-### Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system
-- Science | 2026-12-03 | https://doi.org/10.1126/science.aee8374
-- First: Jessica Stock | Last: Loyal A. Goff (McKusick-Nathans Department of Genetic Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, USA.; Solomon Snyder Department of Neuroscience, Johns Hopkins University School of Medicin)
-- Tags: core | n_authors: 9
-Posthatching, squid and octopus brains can grow more than a thousandfold in a matter of weeks. We identify neural progenitors located outside the brain in specialized tissues, the most prominent of which are located adjacent to the eyes. Targeted spatial transcriptomics reveals a heterogeneous population of neural stem cells and progenitors within these tissues. We identify migratory routes that allow neuroblasts to populate lobes in the brain adjacent to the neuropil, creating an oldest-out layering of cell bodies within individual brain regions. Functional manipulation confirms that these tissues are both required and sufficient for proper neurogenesis posthatching. This finding reveals cephalopod-specific neurogenic tissues driving the development of the largest invertebrate nervous system and provides a heterodox model for understanding how newborn neurons integrate into complex brains.
-
-### A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation
-- Nature Genetics | 2026-12-03 | https://doi.org/10.1038/s41588-026-02860-z
-- First: Joseph L. Lalli | Last: Donna M. Werling
-- Tags: core | n_authors: 4
-Abstract The T2T-CHM13 complete human reference genome contains ~200 megabases of previously unresolved sequence, improving read mapping and variant calling compared with GRCh38. However, the benefits of T2T-CHM13 for phasing and imputation remain unclear. Here we present a reference T2T-CHM13 recombination map and phased haplotype panel derived from 3,202 samples from the 1000 Genomes Project (1KGP). Using published long-read-based assemblies as ground truth, we compared our T2T-CHM13 panel with the previously released GRCh38 1KGP panel. We found that alignment to T2T-CHM13 reduced genotyping errors by 38% and phasing switch errors by 16%, with the most pronounced improvements on thes X chromosome and at loci flanking disease-associated copy number variants. For downsampled genomes from the Simons Genome Diversity Project, SNP imputation accuracy increased by 6.3% when using the T2T-CHM13 panel versus the GRCh38 1KGP panel. Our study demonstrates that T2T-CHM13-derived resources improve statistical phasing and imputation for samples from diverse human populations.
-
-### VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq
-- Nature Communications | 2026-12-03 | https://doi.org/10.1038/s41467-026-78962-3
-- First: Linnuo Pan | Last: Luonan Chen
-- Tags: core | n_authors: 3
+### A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening
+- Cell | 2026-12 | https://doi.org/10.1016/j.cell.2026.11.016
+- First: Vishwas N. Rao | Last: Nicholas S. Heaton
+- Tags: secondary | n_authors: 12
 (no abstract in metadata)
 
-### Genome-wide analyses identify 240 novel loci for mosaic Y chromosome loss in the Million Veteran Program
-- Nature Communications | 2026-12-03 | https://doi.org/10.1038/s41467-026-79691-3
-- First: Michael Francis | Last: Saiju Pyarajan
-- Tags: secondary | n_authors: 34
-Abstract Mosaic loss of chromosome Y (mLOY) is the most commonly detected mosaic chromosomal alteration and is associated with a range of health outcomes in males, but its genetic basis and causal drivers remain incompletely understood. Here, we detect mLOY in 106,054 European, 13,927 African, and 6127 Hispanic/Latino ancestry participants of the Million Veteran Program (MVP; N MVP = 544,112). mLOY is positively associated with cigarette smoking and negatively associated with obesity and type 2 diabetes. Genome-wide association meta-analysis of MVP and UK Biobank, jointly comprising 167,899 cases and 581,224 controls (N MVP+UKB = 749,123), identifies 380 independent risk loci, including 230 novel loci; cohort-specific analyses identify 10 additional novel loci. MVP high cell fraction (>10%) mLOY cases exhibit stronger effect sizes across risk loci. Local-ancestry-aware association analyses resolve ancestry-specific signals at BCL2L1 and SETBP1 . Integrative transcriptomic analyses prioritize 51 candidate effector genes whose genetically regulated expression may causally influence mLOY. Finally, Mendelian randomization implicates thirteen traits as causal influences on mLOY, includi...
-
-### Deep CRISPR mutagenesis predicts cancer risk in Li-Fraumeni syndrome
-- Am J Hum Genet | 2026-12 | https://doi.org/10.1016/j.ajhg.2026.09.016
-- First: Judith Penkert | Last: Christian P. Kratz
-- Tags: secondary, disease | n_authors: 12
+### Causality at scale with high-content CRISPR screening
+- Nature Methods | 2026-12 | https://doi.org/10.1038/s41592-026-03371-9
+- First: Christoph Bock | Last: Christoph Bock
+- Tags: secondary | n_authors: 1
 (no abstract in metadata)
 
-### BMAL1 regulates human embryonic stem cell neurodifferentiation through YTHDF2-dependent m6A modification.
-- Genome Biology | 2026-09-12 | https://doi.org/10.1186/s13059-026-04276-8
-- First: Bing Cai | Last: Yanwen Xu (Reproductive Medical Center, the First Affiliated Hospital, Sun Yat-Sen University, Guangzhou, 510080, China. xuyanwen@mail.sysu.edu.cn.; Guangdong Provincial Clinical Research Center for Obstetrical )
-- Tags: secondary | n_authors: 11
-BACKGROUND: BMAL1 is a core circadian transcription factor that also regulates stem cell fate, yet its role in human embryonic stem cell neurodifferentiation remains incompletely understood. Circadian disruption is associated with adverse neurodevelopmental outcomes, while N6 methyladenosine (m6A) RNA modification is a key regulator of early development. How BMAL1 interfaces with m6A dependent regulation during neural differentiation is unclear. RESULTS: Using CRISPR-Cas9 mediated genome editing, we generate BMAL1-deficient human embryonic stem cells and characterize their differentiation toward neural stem cells. Loss of BMAL1 does not compromise pluripotency but markedly impairs neurodifferentiation, resulting in defective neural rosette formation and suppression of neural lineage gene programs. Transcriptomic and CUT&Tag analyses reveal that BMAL1 directly regulates genes involved in embryonic development and neurogenesis. Integrated m6A profiling demonstrates altered m6A distribution in BMAL1-deficient cells, particularly reduced m6A enrichment near transcription end sites of downregulated genes. Notably, BMAL1 loss leads to a pronounced reduction in the m6A reader YTHDF2 at th...
-
-### Excess type I interferon disrupts developmental crosstalk and promotes premature distalization in trisomy 21 lungs.
-- Nature Communications | 2026-11-01 | https://doi.org/10.1038/s41467-026-79210-4
-- First: Randa Belgacemi | Last: Soula Danopoulos (The Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center, Torrance, CA, USA. soula.danopoulos@lundquist.org.; Department of Pediatrics, David Geffen School of Medicine at UCLA, )
-- Tags: core | n_authors: 9
-Pulmonary complications are a primary cause of morbidity and mortality in children with Down Syndrome resulting from Trisomy 21 (T21). We recently described congenital lung anomalies associated with T21, yet the underlying mechanisms remain elusive. Type I interferon (IFN-I) signaling is consistently hyperactivated in many T21 tissues. IFN-I is recognized as a key regulator of immune cell activation and differentiation, with an under-appreciated role in tissue development. In this study we examine the effects of over-activation and repression of IFN-I signaling in developing human lung tissues. Single-cell RNA sequencing indicates that IFN treatment of tissue explants largely recapitulates transcriptional changes associated with altered epithelial differentiation in T21 lungs. Lineage-specific cell co-culture experiments confirm that mesenchyme-driven IFN-I hyperactivation promotes epithelial bud remodeling, shifts progenitor cell identity, and suggests the induction of AT2-like programs. Our data show that IFN-I is necessary and sufficient to drive T21-related lung pathologies and provide a model system enabling therapeutic discovery.
-
-### Isoform-resolved spatial transcriptomics on a lab-made high-density array via a single-chip NGS-TGS workflow.
-- Nature Communications | 2026-11-01 | https://doi.org/10.1038/s41467-026-79323-w
-- First: Zhiliang Yue | Last: Bosheng Li (Shandong Key Laboratory of Precision Molecular Crop Design and Breeding, Peking University Institute of Advanced Agricultural Sciences, Weifang, Shandong, China. bosheng.li@pku-iaas.edu.cn.; Shandong )
-- Tags: core | n_authors: 18
-Spatial transcriptomics maps gene expression within tissue sections, but dominant short-read approaches have limited ability to resolve full-length transcript structures such as alternative splicing. Long-read sequencing provides transcript-structure information, although its higher sequencing error rates can complicate spatial-barcode identification on high-density arrays. Here, we show a lab-made, high-density spatial transcriptomics system that uses a tri-part combinatorial barcode design to expand barcode capacity and facilitate spatial assignment of long reads. By splitting full-length complementary DNA generated from a single capture chip, the workflow combines high-depth short-read quantification with single-molecule long-read profiling within the same spatial coordinate system. In incompatible tomato-pepper grafts and mouse embryos, the approach identifies spatially localized unannotated isoforms and intron-retention events, and reveals regional differences in isoform usage that are not apparent from gene-level expression alone. Together, this system provides a framework for combining spatial gene-expression quantification with full-length transcript-structure analysis in t...
-
-### The Dyrk2 kinase is required for axonal regeneration after spinal cord injury in lampreys and zebrafish
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.26.769495
-- First: Gonzalez-Llera, L. | Last: Barreiro-Iglesias, A.
-- Corresponding: Anton Barreiro-Iglesias (Universidade de Santiago de Compostela)
-- Tags: secondary | n_authors: 13
-Failure of axonal regeneration after spinal cord injury (SCI) underlies functional deficits in mammals, whereas regenerating vertebrates such as lampreys and zebrafish spontaneously restore descending axonal connections. Identifying conserved intrinsic regulators of this regenerative competence is essential for developing pro-repair strategies. We previously showed that activation of GABAB receptors with baclofen enhances axon regeneration in lamprey descending neurons. Transcriptomic profiling of baclofen-treated brainstems revealed dyrk2, encoding the Dual-specificity tyrosine phosphorylation-regulated kinase 2 (Dyrk2), as one of the most significantly upregulated genes. Here, we demonstrate that Dyrk2 is a conserved and neuron-intrinsic driver of spontaneous axonal regeneration after complete SCI in fishes. Quantitative PCR confirmed baclofen-induced upregulation of dyrk2 in the injured lamprey brainstem. Immunofluorescence revealed Dyrk2 protein expression in identifiable descending neurons in both control and injured lampreys. Pharmacological inhibition of Dyrk2 with LDN-192960 after complete SCI significantly reduced axonal regeneration of individually identifiable giant and ...
-
-### Ribosomal protein genes reinforce their own transcription through their nascent RNA
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770449
-- First: Sabath, K. | Last: Stark, A.
-- Corresponding: Alexander Stark (IMP - Research Institute of Molecular Pathology)
-- Tags: secondary, disease | n_authors: 10
-Ribosomal protein genes are driven by TCT promoters, where transcription initiates with a cytosine followed by pyrimidines. These nucleotides also form the characteristic 5' terminal oligopyrimidine (5' TOP) tract of the mRNA, long studied for its role in translation control. Nevertheless, how TCT promoters are specifically regulated has remained unclear. Here, we identify PPRC1 as a coactivator that recognizes nascent 5' TOP mRNA alongside the nuclear cap-binding complex (CBC) to activate transcription of ribosomal protein genes in mammals. A degron-based genetic screen establishes PPRC1 as required for TCT-driven expression, and PPRC1 is enriched at TCT promoters genome-wide, dependent on nascent RNA. A 2.6 [A] cryo-EM structure of the C-terminal region of PPRC1 bound to CBC and 5' TOP RNA reveals contacts with both CBC subunits and base-specific recognition of the initiating +1 cytosine and of positions +3 and +4. Distinct PPRC1 domains engage HCFC1 and the ATAC acetyltransferase subunit KAT2A to stimulate transcription. Replacing the promoter's initiating cytosine with adenine abolishes PPRC1 dependence and suppresses ribosomal protein gene expression, and mutating PPRC1's 5' T...
-
-### Haplotype-resolved single-cell analysis of X-chromosome inactivation in female PBMCs across adulthood
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770483
-- First: Dey, L. | Last: Dey, L.
-- Corresponding: Lopamudra Dey (Linkoping University)
+### Metabolomics at the single-cell level
+- Nature Methods | 2026-12 | https://doi.org/10.1038/s41592-026-03404-3
+- First: Arunima Singh | Last: Arunima Singh
 - Tags: core | n_authors: 1
-X-chromosome inactivation (XCI) silences one X chromosome in each female cell, producing a mosaic of cells expressing either the maternal or paternal X. In blood, this balance can become skewed with age, but how XCI patterns are distributed across immune cell types remains poorly characterized. Single-cell RNA sequencing (scRNA-seq) offers an opportunity to measure XCI directly at haplotype resolution, but practical workflows for public PBMC datasets remain limited. Here, we developed a haplotype- resolved workflow to quantify allele-specific expression of X-linked genes in 10x Genomics scRNA-seq data without parental genotypes. Reads were aligned with Cell Ranger, heterozygous chromosome X SNPs were identified with bcftools, SNPs were phased using a cell-aware approach based on allele co- occurrence across single cells, and haplotype-assigned UMIs were linked to cell types annotated with SingleR. We applied the workflow to PBMCs from four healthy female donors (28-59 years), identifying 73-486 informative phased X-linked SNPs per donor. Overall haplotype representation was close to balanced in the three high-depth donors aged 28-45 years (major haplotype fraction 0.52-0.53), where...
+(no abstract in metadata)
 
-### Compositional de-confounding reveals a constitutive MMP2hi fibroblast matrix programme in load-bearing connective tissues with disease-specific intra-programme ECM remodelling
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.25.769121
-- First: He, S. | Last: Min, J.
-- Corresponding: Songming He (Renmin Hospital of Wuhan University)
-- Tags: core | n_authors: 5
-Background. The mechanical competence of load-bearing connective tissue is vested in its fibroblast-secreted extracellular matrix (ECM), and MMP2-anchored turnover sits where basement-membrane remodelling meets interstitial collagen degradation. Fibroblast-activation studies in pelvic organ prolapse (POP) are contradictory: expansion of MMP2-marked subsets, broad ECM-module activation, reduced matrix production in vitro, and mutually exclusive mechanical overload and underload models have all been reported. Whether such shifts reflect genuine remodelling of the fibroblast matrix programme or composition-driven artefact is unresolved. Methods. We integrated eleven public GEO series plus the GTEx V8 cross-tissue reference across single-cell, spatial, bulk and microarray scales, including 12 within-patient pairs and a 16-versus-5 case-control cohort. A frozen 100-gene MMP2hi matrix programme was scored by rank-based UCell with permutation and random-signature controls within a four-scale confounding framework, and matrix-programme excess was estimated after residualisation against a generic fibroblast identity reference. Results. Apparent MMP2hi upregulation in POP (raw +0.248, p = 0....
-
-### Population-Scale Single-Cell-Guided Reconstruction Reveals Cell-Specific Gene Expression Signatures of Cigarette Smoking
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770931
-- First: Zhang, X. | Last: Levy, D.
-- Corresponding: Daniel Levy (Population Sciences Branch, Division of Intramural Research, National Heart, Lung, and Blood Institute, National Institutes of Health, Bethesda, MD, USA; Framin)
-- Tags: core | n_authors: 21
-Cigarette smoking induces widespread molecular perturbations, yet its cell-specific effects remain poorly characterized. We leveraged single-cell-guided deconvolution of blood RNA sequencing to reconstruct expression profiles and identify cell-specific smoking-associated signatures in Framingham Heart Study participants (389 current, 1,784 former, and 2,553 never smokers), with independent replication. Cell-specific profiles (13,396 genes) were reconstructed in 20 cell types, including leukocytes, erythrocytes, and platelets. Differential expression analyses were performed at the bulk (whole-blood) and cell-specific levels to characterize smoking-associated expression signatures. Some genes exhibited widespread smoking-associated expression changes across multiple cell populations, whereas others showed distinct cell-specific patterns that were not readily apparent in bulk analyses, such as GPR15 in T cells, monocytes, and neutrophils, and LRRN3 in B cells, T cells, and monocytes. Disease enrichment and mediation analyses highlighted potential links between smoking-related cell-specific expression patterns and smoking-related diseases. For example, ALDH2 mediated smoking-associated...
-
-### Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.25.769257
-- First: Bousali, M. | Last: Karamitros, T.
-- Corresponding: Timokratis Karamitros (Bioinformatics and Applied Genomics Unit, Department of Microbiology, Hellenic Pasteur Institute, Athens, Attica, Greece)
-- Tags: core, disease | n_authors: 16
-Background & Aims: Hepatitis B virus (HBV) DNA integration into the host genome contributes to viral persistence and hepatocellular carcinoma. We sought to determine the timing, extent, and genomic context of HBV integrations across four experimental models, including mouse-passaged primary human hepatocytes (mpPHHs). Methods: HepG2-NTCP cells and de novo infected mpPHHs were used to assess early integration dynamics, while pre-infected mpPHHs were used to characterize later-stage patterns. HepDE19 cells were used to evaluate how viral load influences integration burden in the Tet-off system. Target enrichment and Nanopore long-read sequencing were performed across 57 samples (triplicates per condition). Integration dynamics were analyzed over time, under Myrcludex B treatment, and across different viral loads. Comprehensive genomic annotation and statistical analyses assessed the recurrence of integrations across time points, chromosomal distribution, and enrichment within functional genomic elements. Results: Most integrations were detected within 72 hours, with early events still detected at later time points. mpPHHs exhibited the highest integration burden and the highest recur...
-
-### ScPertComb: A virtual combination therapy model to bridge pharmacogenomic screens and patient single-cell ecosystems
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.26.769383
-- First: Zhou, F. | Last: Wang, Y.
-- Corresponding: Yinyin Wang (China Pharmaceutical University)
-- Tags: core, disease | n_authors: 3
-Predicting drug response across heterogeneous cell populations of patients is a central challenge for artificial intelligence virtual cells in the field of precision medicine. Despite the emerging advanced framework, combination therapy was rarely covered. Clinical efficacy of combination therapy depends on whether it covers heterogeneous malignant states while limiting effects on normal cells. Here, we present ScPertComb, a virtual treatment framework that transfers pharmacogenomic response knowledge from 863 cancer cell lines to patient-specific single-cell ecosystems. In acute myeloid leukemia, ScPertComb resolved lineage-specific therapeutic vulnerabilities and distinguished clinical response. In summary, ScPertComb established a cross-scale virtual intervention framework for patient-specific combination response, advancing treatment-oriented artificial-intelligence virtual cells for precision combination medicine.
-
-### From mouse to human: dual geometric mapping of cells and genes in cross-species single-cell transcriptomes
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770729
-- First: Nishi, K. | Last: Naoki, H.
-- Corresponding: Honda Naoki (Nagoya University)
-- Tags: core | n_authors: 5
-Even corresponding mouse and human cell types can differ in gene expression, while orthologous genes may be expressed in different cell populations. Thus, cell-type labels and gene orthology alone may not fully capture conserved and species-specific gene-expression patterns. Here, we introduce SpecLink, which independently infers cell-to-cell and gene-to-gene correspondences using fused Gromov-Wasserstein optimal transport. Without fixing ortholog matches, SpecLink compares within-species geometry and comparable statistical features. We applied SpecLink to mouse and human liver data, examining hepatocyte zonation, a spatial gene-expression gradient. SpecLink linked hepatocytes with similar zonation states and genes with similar expression patterns, including pairs outside predefined ortholog matches. By combining inferred maps, SpecLink enabled "computational humanization" of mouse transcriptomes, transforming mouse gene-expression data into human cell and gene coordinates. We demonstrated SpecLink's applicability across multiple cell types. These findings suggest that cell and gene correspondences provide a basis for translating gene-expression patterns across species, beyond orth...
-
-### Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.25.769320
-- First: Lu, H. | Last: Sun, H.
-- Corresponding: Huiyan Sun None (Jilin University)
-- Tags: core | n_authors: 12
-Perturbation experiments provide direct causal evidence for reconstructing gene regulatory networks from single-cell data, but their limited coverage typically spans only a fraction of the regulatory system, constraining large-scale cyclic network reconstruction. Here we develop SPIDER (Sparse Perturbation-guided Inference for Dynamic Reconstruction), a computational framework that addresses sparse global perturbation coverage through topology-guided local-to-global causal inference. SPIDER leverages regulatory structures learned from unperturbed cells to define locally identifiable causal spaces, where concentrated perturbation evidence supports reliable inference and complementary nonlinear and stochastic dynamical models resolve cyclic regulatory relationships. The resulting local causal graphs are progressively integrated into larger global regulatory networks. Across synthetic and diverse biological perturbation datasets, SPIDER improves cyclic network reconstruction, recovers regulatory architectures substantially beyond direct perturbation coverage, reveals disease- and context-specific feedback programs associated with cellular state transitions, and supports in silico pred...
-
-### A somatic model of IDH-mutant astrocytoma reveals spatially organized tumor states conserved in human disease
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770562
-- First: Shroff, A. | Last: Walczak, H.
-- Corresponding: Henning Walczak (University of Cologne and University Hospital Cologne)
-- Tags: core, disease | n_authors: 28
-IDH-mutant (IDHmut) gliomas are incurable brain malignancies whose biology remains poorly understood because faithful models are limited. We established a somatic, immunocompetent mouse model of IDHmut astrocytoma (IDH-A) by combining IDH1R132H expression with Trp53 loss and Atrx knockdown. Resulting tumors recapitulated histologic, genomic, epigenetic, and transcriptional features of human IDH-A. Multiregional and spatial transcriptomic analyses identified two previously unrecognized tumor states, neuro-developmental (Neuro) and tumor-immune microenvironmental (TiME), that coexisted within individual tumors in spatially segregated domains. Neuro and TiME were not uniquely associated with inferred genetic clones and were conserved in human IDHmut gliomas, where low Neuro in IDH-A and high TiME in IDHmut oligodendroglioma were independently associated with shorter overall survival. Thus, this model recapitulates key features of human disease while revealing conserved, clinically relevant intratumoral heterogeneity, providing a platform for discovering new biology and therapeutic vulnerabilities in IDHmut glioma.
-
-### High GD2-Expressing Pediatric Tumor Subtypes and Their Surrogate Markers Identified Through Multi-Assay Ganglioside Analysis
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770773
-- First: Paret, C. | Last: Faber, J.
-- Corresponding: Claudia Paret (University Medical Center of the Johannes Gutenberg-University Mainz)
-- Tags: core, disease | n_authors: 14
-GD2 is a key therapeutic target with heterogeneous expression due to its role as a ganglioside biosynthetic intermediate. We analyzed gangliosides in 40 pediatric tumor specimens by mass spectrometry (MS) and, where feasible, GD2 flow cytometry. We evaluated ganglioside-synthesizing enzyme expression via qRT-PCR alongside transcriptomic data from pediatric cohorts. Central nervous system (CNS) tumors predominantly expressed complex gangliosides, although subsets exhibited elevated GD2, associated with high B4GALNT1 (which synthesizes GD2 from GD3) and low B3GALT4 (which converts GD2 into complex gangliosides) expression. Conversely, ganglioside synthesis in Ewing sarcoma, osteosarcoma (OS), and Wilms tumor generally arrested at the simpler precursors GM3/GD3, resulting in limited progression to GD2. However, an OS subset showed elevated GD2 by flow cytometry alongside high B4GALNT1 expression. Across two RNA-seq cohorts, GD2 scores (Ustjanzew et al., 2025) were high in neuroblastoma, low in Ewing sarcoma and Wilms tumors, and variable in OS. Among four matched RNA-seq/MS specimens, an anaplastic astrocytoma showed the highest GD2 score and abundance. Collectively, these findings re...
-
-### GAINS: a resource of spontaneous tumors in genetically diverse aged mice that display the spectrum of early human lung cancer
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770536
-- First: Thiesen, A. | Last: Korstanje, R.
-- Corresponding: Ron Korstanje (The Jackson Laboratory, Bar Harbor, ME, USA)
-- Tags: core, disease | n_authors: 20
-Aging is the primary risk factor for lung cancer, yet most experimental models rely on induced tumors in young, inbred animals, limiting our understanding of natural tumor evolution. Here, we present the Genetic and Aging Influences on Neoplastic Susceptibility (GAINS) resource: 2,416 neoplasms from 38 tissue types collected from 1,135 aged (24-month-old), genetically diverse UM-HET3 and Diversity Outbred (DO) mice, with scanned H&E slides, blood smears and fecal samples. As a demonstration, we characterized spontaneous lung neoplasms, which developed in approximately 40% of animals, with malignant adenocarcinomas in 17% of those examined histologically and significant differences in frequency between males and females. Targeted sequencing of lung samples revealed oncogenic driver mutations congruent to drivers in human lung cancers (recurrent Kras G12C and G12D mutations, and single tumors with G13R, Q61R or Braf V637E), with specific driver mutations arising exclusively in either the UM-HET3 or DO mating populations. Spatial transcriptomics of lung neoplasms revealed a conserved AT2-like tumor cell state, resembling the earliest tumor state in the Kras/Trp53 (KP) mouse model, fro...
-
-### A senescence-associated stress state across human brain cell types tracks Alzheimer's pathology, cognition, and lipid peroxidation
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770887
-- First: Li, B. | Last: Yassine, H. N.
-- Corresponding: Hussein N. Yassine (University of Southern California)
-- Tags: core | n_authors: 13
-Cellular senescence is linked to Alzheimer's disease (AD), but how senescence across brain cell types relates to disease in people remains poorly understood. Here, we built SenAD, a model that integrates senescence-related gene expression across brain cell subtypes, using single-nucleus transcriptomes from 1,311 individuals in three cohorts. SenAD outperformed existing senescence signatures in distinguishing AD from cognitively normal aging, tracked amyloid, tau, and cognitive decline, and extended to early AD, non-AD dementia, bulk and spatial transcriptomes, and mouse models. Excitatory neurons, microglia, and vascular cells contributed most, converging on oxidative stress and MAPK signaling. In matched brain lipidomes, higher SenAD scores were associated with lower arachidonic acid-containing phospholipids and higher lipid peroxidation products. Inhibiting cytosolic phospholipase A2 (cPLA2) in AD mice reduced SenAD scores, lipid peroxidation, and MAPK activation. Together, this study defines a senescence-associated stress state in the human brain that tracks dementia and links it to lipid peroxidation.
-
-### Population-scale human genome assemblies reveal haplotype structure and natural selection at structurally complex loci
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.769845
-- First: Liu, A. | Last: Zhang, G.
-- Corresponding: Guojie Zhang (International Institutes of Medicine, The Fourth Affiliated Hospital, Zhejiang University School of Medicine, Yiwu, China.)
+### Removing genetic effects on plasma proteins enhances their utility as predictive disease biomarkers
+- Nature Genetics | 2026-12-04 | https://doi.org/10.1038/s41588-026-02822-5
+- First: Daniela Fusco | Last: Andrea Ganna
 - Tags: secondary | n_authors: 16
-Haplotype structure encodes the cumulative history of mutation, recombination, selection, and demography, yet much of the signal at complex genomic loci remains incompletely represented in short-read-based inference. Here we assess the role of structural variation in human haplotype evolution using 536 haplotype-resolved genome assemblies, including 320 newly generated East Asian genomes, integrated into an assembly-native pangenome graph on the T2T-CHM13 reference. We show that linkage architecture extends into complex regions, with more than half of common structural variants in strong linkage disequilibrium with known genome-wide association hits and expression quantitative trait loci. Recombination maps inferred from haploid assemblies show lower recombination rates within common inversions and positive rate correlations between fixed segmental duplications. Assembly-derived genealogies uncover positive selection signals obscured in their short-read counterparts and refine balancing selection signals at the human leukocyte antigen locus. Combining both site- and haplotype-based selection scans, we identify 378 linked candidate structural variants on positively selected haplotyp...
+Abstract Plasma protein levels are influenced by genetic and nongenetic factors and can serve as early disease biomarkers. When a protein is correlated with but not causally linked to disease, its genetic determinants add unwanted variability to protein–disease associations, and removing this genetic component may improve prediction. Here we tested this hypothesis by genetically adjusting 94 highly heritable proteins spanning diverse biological pathways and evaluating their associations with 37 incident diseases in 39,871 UK Biobank participants. Genetically adjusted proteins showed stronger associations in 88% of 1,312 significant protein–disease pairs, equivalent to a 30% median reduction in the required sample size. Of the 96 pairs with significantly different effects, 95 were stronger after adjustment. Associations with environmental and lifestyle factors were likewise stronger, and multi-protein scores built from adjusted proteins improved prediction for 10 diseases compared with unadjusted proteins. Removing genetic effects from plasma proteins is effective for biomarker discovery, consistent with most plasma proteins being noncausal to disease.
 
-### Convergent transcriptomic programs underlying MUC5B protein abundance and lung abnormalities
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770903
-- First: Wang, Y. | Last: Schwartz, D.
-- Corresponding: David Schwartz (University of Colorado Anschutz Medical Campus)
-- Tags: secondary | n_authors: 14
-The MUC5B promoter variant rs35705950 is the strongest known risk factor for idiopathic pulmonary fibrosis (IPF), yet its incomplete penetrance suggests that additional factors influence fibrotic outcomes. We investigated the genetic and epithelial transcriptional programs underlying variation in MUC5B protein abundance and the extent of radiographic interstitial lung abnormalities in 480 Diversity Outbred (DO) mice 10 weeks after bleomycin-induced lung injury. All founder strains of DO mice are homozygous for the orthologous Muc5b risk variant. Epithelial gene expression in mouse lungs was extensively influenced by cis- and trans-eQTLs, including a chromosome 17 trans-eQTL associated with a cilia-related transcriptional program. Gene expression changes associated with MUC5B protein abundance and radiographic lung abnormalities were highly concordant in both magnitude and direction. Genes associated with both MUC5B protein abundance and radiographic lung abnormalities showed stronger functional enrichment than genes preferentially associated with either phenotype. A co-expression gene module associated with both MUC5B protein abundance and radiographic lung abnormalities connected ...
+### Genome-wide analysis reveals deaminase-specific genotoxicity of base editors
+- Nature Communications | 2026-12-04 | https://doi.org/10.1038/s41467-026-79558-7
+- First: Manuel Rhiel | Last: Toni Cathomen
+- Tags: secondary | n_authors: 19
+Abstract Adenine base editors (ABEs) and cytosine base editors (CBEs) are transformative genome editing tools under clinical evaluation, yet their potential to induce off-target mutagenesis and chromosomal rearrangements remains incompletely understood. Here, we systematically profile widely used base editors across clinically relevant human cell types using CAST-seq, INDUCE-seq and the base editor-adapted INDUCE-seq BE method. We show that base editors can induce DNA double-strand breaks at genomic sites with substantial sequence divergence from the intended target, resulting in deaminase- and cell type-dependent off-target editing and chromosomal translocations. These events are poorly predicted by current in silico tools or by Cas9 nuclease activity using the same guide RNAs. Whereas ABEs primarily induce widespread off-target base substitutions, a hyperactive CBE induces extensive off-target editing and chromosomal translocations at sites containing up to seven mismatches. CBEs with attenuated deaminase domains markedly reduce these genotoxic effects while preserving on-target editing. Mechanistically, our data support a model in which cytosine deamination, incomplete suppressi...
 
-### NEST: Spatial transcriptome reconstruction with native gene anchoring and selective graph learning
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770482
-- First: Liu, T. | Last: Wang, S.
-- Corresponding: Shaokai Wang (Central South University)
-- Tags: core, disease | n_authors: 5
-Abstract. Advances in spatial transcriptomics enable increasingly detailed characterization of cellular states and tissue organization, yet targeted gene panels and sparse detection leave important molecular patterns unobserved. Computational reconstruction can recover missing signals, but direct transfer of reference expression and indiscriminate neighborhood propagation risk introducing artificial patterns or blurring biological differences. Here we present NEST, a unified framework for completing unmeasured genes and reconstructing zero-valued expression. NEST uses reference-derived gene relationships to anchor predictions in measured tissue expression, while selective, community-constrained graph propagation limits information exchange across distinct expression states. Across 51 datasets spanning multiple spatial transcriptomics technologies, NEST achieved leading reconstruction performance. In human lung adenocarcinoma, reciprocal validation on paired Xenium-Visium HD data yielded a median area under the receiver operating characteristic curve (AUC) of 0.801 for panel-missing genes; Visium zero-entry reconstruction increased the median Pearson correlation coefficient (PCC) wi...
+### The clonal and transcriptional architecture underlying human T cell diversity and memory
+- Science Advances | 2026-12-04 | https://doi.org/10.1126/sciadv.aeg3832
+- First: Emilia Malvicini | Last: Antonio Lanzavecchia (INGM, National Institute of Molecular Genetics “Romeo ed Enrica Invernizzi”, 20122 Milan, Italy.)
+- Tags: core | n_authors: 16
+How the human immune system builds and maintains long-lasting protective memory from a diverse repertoire of T cells remains a fundamental open question. Here, by profiling ∼400,000 individual T cells from four healthy donors aged 27 to 73 years using single-cell transcriptomics and T cell receptor (TCR) sequencing, we map the clonal landscape of the adaptive immune system at remarkable depth, connecting TCR clonotype identity with transcriptional state and antigenic specificity. We find that clonal expansion increases with age, particularly among CD8 + T cells, and that expanded clones display remarkable transcriptional diversity while retaining a small reservoir of stem-like cells capable of self-renewal. We also provide evidence that individual T cell clones can carry multiple productive TCR transcripts, consistent with allelic inclusion, and we distinguish antigen-driven expansion from homeostatic maintenance of stable clones. These findings elucidate the complex clonal architecture and functional plasticity of human T cells, providing insights into mechanisms that maintain immune memory.
 
-### NICHESv2: edge-level ligand-receptor communication analysis with deterministic scoring and flexible neighborhood aggregation
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770588
-- First: Wang, N. | Last: Raredon, M. S. B.
-- Corresponding: Micha Sam Brickman Raredon (Yale University)
-- Tags: core | n_authors: 11
-Cell-to-cell communication can be inferred from ligand-receptor expression in single-cell and spatial transcriptomics. However, most tools aggregate at cellular/cell-type level or rely on testing specificity rather than magnitude. We present NICHESv2, a redesign of NICHES (NICHESv1) that scores communication deterministically at cell-cell pair resolution, using a sparse model that scales to tissue atlas size. Its aggregation framework decomposes each cell's neighborhood into five directional categories while sender and receiver identities are preserved. NICHESv2 exports to TissuePlex for interactive tissue-embedded visualization. Applied to a post-pneumonectomy lung regeneration atlas (~330,000 cells), NICHESv2 resolves and characterizes microenvironmental remodeling, including a regeneration- emergent transitional-epithelial niche.
-
-### Sparse anchoring and local junction resolution enable rapid and accurate spliced mapping of long-read RNA-seq in spearfish
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770884
-- First: Patro, R. | Last: Patro, R.
-- Corresponding: Rob Patro (University of Maryland)
-- Tags: core | n_authors: 1
-Long-read RNA sequencing analyses usually start by mapping reads to a reference genome with a spliced aligner before transcript assembly or quantification. Conventional spliced aligners compute full base-level alignments across the entire read, running expensive dynamic programming across long introns and inside exons even where seed matches already fix exon placement. We introduce spliced genome mapping in spearfish. Sparse seeds from locally consistent parsing generate anchors that position most exons without examining their interior bases. After chaining anchors across introns, spearfish inspects read sequence only where local ambiguity remains: the short stretch of bases spanning a junction between two anchors, gaps where an internal exon lacks an anchor, unanchored read ends, and competing loci for the same read. Unanchored exons are recovered from denser index structures queried strictly within a single intron, an annotation can be supplied at mapping time without rebuilding the index, and base-level exon alignments are computed on request. On simulated human reads, spearfish recovers the exact intron chain for 75.4 to 94.4% of reads without an annotation (minimap2: 72.7 to 9...
-
-### Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770816
-- First: Lim, P. L. J. | Last: Ratcliff, J.
-- Corresponding: Jeremy Ratcliff (Google DeepMind, London, UK)
-- Tags: core | n_authors: 17
-Metagenomic next-generation sequencing (mNGS) enables threat-agnostic detection of known, divergent, and novel pathogens, yet its widespread adoption for clinical and public health surveillance is constrained in part by the computational cost and latency of bioinformatic analysis. Accelerating the heavily hand-tuned tools at the core of mNGS analysis pipelines has traditionally required scarce low-level systems expertise. Here, we use large language models embedded in agentic harnesses to accelerate three cornerstone tools used for pathogen surveillance: DIAMOND for translated sequence alignment, Flye for de novo long-read assembly, and minimap2 for nucleotide alignment. Output-invariant optimizations reduced DIAMOND wall-clock runtime on short-read datasets by a mean of 60.2% in --fast mode with byte-identical outputs, and reduced mean Flye wall-clock runtime by 11.2% with assembly quality indistinguishable from baseline run-to-run variation. Combined with three optimizations discovered through evolutionary search, DIAMOND long-read mean runtime decreased by up to 62.7% relative to the original implementation in --fast mode, while preserving concordant top alignments for a mean of...
-
-### CytoTSeg: Efficient Segmentation for Single-Cell Imaging Cytometry via Teacher-Student Learning
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770805
-- First: Laghaee, S. | Last: Claassen, M.
-- Corresponding: Manfred Claassen (University Hospital Tuebingen)
-- Tags: core | n_authors: 5
-Accurate and efficient cell segmentation is a key requirement for large-scale image-based analysis of cellular populations. Segmentation accuracy directly affects image-derived measurements such as cell area and shape, as well as downstream phenotyping and classification, whereas segmentation efficiency determines whether these analyses can be performed in real time. Although large generalist deep-learning models can achieve strong segmentation performance, they are often far too computationally expensive for use in high-throughput (thousands of cells per second) workflows and are therefore commonly viewed as impractical for real-time deployment. Here, we present CytoTSeg, a teacher-student segmentation approach for generalist deep learning in real-time applications. CytoTSeg leverages a high-capacity teacher model to generate pseudo-labels for unlabeled cytometry images, with a lightweight U-Net student being trained to reproduce the teacher's segmentation behavior at a much lower computational cost. Such an approach allows the application of accurate, yet computationally demanding, segmentation models to real-time analytical problems since knowledge can be efficiently transferred...
-
-### A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770530
-- First: Ribeiro, C. M. | Last: Reis, M. d. S.
-- Corresponding: Carolina Massena Ribeiro (Unicamp)
-- Tags: core | n_authors: 3
-Motivation: Biological processes are dynamic and time-resolved cellular profiling is essential for understanding changes in cell states, signaling pathways and regulatory mechanisms during differentiation, stimulus response, and disease progression. While time-series gene expression data provide rich insights into these dynamics, the scarcity of comprehensive protein-level perturbation data limits systems-level modeling. In particular, single-cell proteomic measurements are often destructive and constrained in depth and coverage, hindering temporal reconstruction and the availability of longitudinal ground-truth datasets for robust algorithm evaluation. Results: We introduce a reusable pipeline for generating synthetic single-cell proteomic (scProteomic) datasets from ODE-based biochemical models. The pipeline provides modular components for simulating signaling dynamics through numerical integration, enabling controlled variability across cell lines and treatments through randomized initial conditions and parameters. Using four ODE-based signaling models (EGFR, IL-6, Insulin, and MAPK), we generated benchmark datasets whose global statistical properties, including mean, standard d...
-
-### APOE3 Christchurch Promotes a Protective Microglial State Through Enhanced Lysosomal Function
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770954
-- First: Affaneh, A. | Last: Karch, C. M.
-- Corresponding: Celeste M Karch (Washington University in St Louis)
-- Tags: secondary | n_authors: 9
-Protective human genetic variants provide an opportunity to identify cellular mechanisms that promote resilience to disease. Here, we used two independent human iPSC backgrounds with CRISPR-generated isogenic homozygous APOE3 Christchurch (APOE3Ch; R136S) lines to define how this Alzheimers disease-protective variant alters microglial function. APOE3Ch induced a distinct microglial transcriptional state and increased processing of myelin and aggregated tau into acidic compartments without increasing A{beta} uptake. Unexpectedly, enhanced cargo processing occurred despite reduced LAMP1 abundance and fewer, smaller LAMP1-positive structures. Instead, APOE3Ch microglia exhibited increased lysosomal proteolysis, cathepsin B activity, and mature CTSB and CTSD without detectable changes in lysosomal acidification, revealing a dissociation between lysosomal compartment size and degradative competence. APOE3Ch also altered autophagy-associated lysosomal convergence and lipid storage, with fewer lipid droplets at baseline and reduced neutral-lipid accumulation and droplet expansion following lipid challenge. Connectivity mapping identified bexarotene and tranylcypromine, which increased lys...
-
-### Molecular and circuit architecture of brainstem control of bladder interoception
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.03.770842
-- First: Yang, L. | Last: Samineni, V. K.
-- Corresponding: Vijay K Samineni (Washington University in St. louis)
-- Tags: core | n_authors: 14
-The ventromedial medulla (VMM) regulates pelvic interoception through broadly collateralized brain and spinal projections, yet how distinct neurons achieve functional specificity remains unclear. Here, we integrated single-nucleus and spatial transcriptomics, multiplexed projection tracing, and activity profiling to define the multi-modal architecture of the mouse VMM in cystitis-induced bladder pain and dysfunction. We identified 36 VMM neuronal subtypes, with ascending and descending projections occupying distinct spatial territories. Activity profiling revealed that cystitis differentially recruited molecularly distinct sacral spinal-projecting VMM populations. These findings reveal a high-resolution framework for studying brainstem control of pelvic interoception and organ function.
-
-### DOT1L couples chromatin accessibility to transcription factor networks that specify neuronal identity in the developing hippocampus and cortex
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770763
-- First: Rollin, J. | Last: Vogel, T.
-- Corresponding: Tanja Vogel (Institute of Anatomy and Cell Biology, Department of Molecular Embryology, Medical Faculty, Albert-Ludwigs-University Freiburg, 79104 Freiburg, Germany)
-- Tags: core | n_authors: 11
-How progenitors of the dorsal telencephalon give rise to the distinct neuronal classes of the hippocampus remains poorly understood. Here we show that the histone methyltransferase DOT1L couples chromatin accessibility to transcription factor activity to control this process. Using single-cell multiome, spatial transcriptomic and chromatin accessibility profiling of control and Dot1l-deficient mouse forebrains from E16.5 to P0, we find that hippocampal and cortical progenitors share most of their transcriptional programmes and diverge notably as cells commit to neuronal fates. DOT1L sustains accessibility at SOX-bound regulatory elements and thereby maintains Tcf4, Zbtb20 and Lhx2 expression, while limiting Bcl11b and Sox5, which repress one another through DOT1L-sensitive sites. Loss of DOT1L releases this constraint, expands subiculum identity and depletes CA3 and dentate neurons. Trajectory inference and in silico perturbation further suggest that Bcl11b-expressing subicular cells contribute to CA field identity. DOT1L thus synchronises chromatin and transcriptional dynamics to set neuronal identity in adjacent, but distinct forebrain regions. 1. DOT1L couples chromatin accessib...
-
-### Mapping the mTOR-mediated RNA binding proteome during T cell activation identifies CHMP2A as regulator of translation
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770799
-- First: Lattanzio, V. | Last: Wolkers, M.
-- Corresponding: Monika Wolkers (Sanquin Blood Supply Foundation)
-- Tags: secondary | n_authors: 10
-T cell activation requires rapid and tightly coordinated remodeling of the proteome to secure appropriate T cell differentiation and effector function. A key driver of this process is the mechanistic target of rapamycin (mTOR). mTOR controls protein synthesis in part by regulating the activity of RNA-binding proteins (RBPs). Yet, to date a comprehensive analysis which RBPs are subject to mTOR-mediated regulation is lacking. Here, we mapped the mTOR-regulated RBP proteome in primary human T cells at resting state and upon activation. Using Orthogonal Organic Phase Separation (OOPS), we identified over 900 RBPs that displayed mTOR-sensitive RNA-binding activity. To define which RBPs functionally contribute to mTOR-dependent translation in T cells, we performed a targeted CRISPR-Cas9 screen. This screen identified CHMP2A, a core component of the ESCRT-III machinery, as a novel negative regulator of mTOR-dependent translation regulation in human T cells. Specifically, CHMP2A deletion boosts the T cell effector state and mediates superior target cell killing, albeit at the cost of antigen specificity. Collectively, this study establishes a global resource for mTOR-dependent RBP regulati...
-
-### Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.03.771065
-- First: Tshimanga, L. F. | Last: Atzori, M.
-- Corresponding: Louis Fabrice Tshimanga (University of Padua)
-- Tags: secondary | n_authors: 9
-We present Reference-Aware Variant Embedding Networks (RAVENs). Human genomes share a 3 billion base-pairs reference template punctuated by an average of 5-7 million individual variations, primarily comprising single nucleotide polymorphisms (SNPs) and insertion or deletions. Due to redundancies in the genetic code, non-coding regulatory function and unknown roles, it is extremely difficult to map how these sequence-level variations propagate across genomic, transcriptomic, and proteomic strata to dictate phenotype. Directly correlating millions of high-dimensional features with specific outcomes has severe computational bottlenecks; traditional Genome-Wide Association Studies (GWAS) are constrained by multiple-testing burdens to yield candidate sources. While deep learning can capture complex non-linear interactions, standard sequence models face severe scaling trade-offs between quadratic attention mechanisms and inefficient long-context recurrence when processing long stretches of DNA, in the absence of a priori filtering heuristics. In this study we focus on efficiently representing all SNPs that differentiate an subject's gene from its reference. The final representation must ...
-
-### Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770950
-- First: Thakur, S. | Last: Pierce, B. L.
-- Corresponding: Brandon L Pierce (University of Chicago)
-- Tags: core, secondary | n_authors: 6
-Background: Long-read whole genome sequencing (lrWGS) enables direct measurement of DNA methylation (DNAm) across all ~28 million human CpGs, including repetitive and structurally complex regions poorly captured by methylation arrays or short-read bisulfite sequencing. As large biobanks increasingly use lrWGS for genotyping, systematic approaches are needed to process, quality control, characterize technical and biological variation, and assess agreement between sequencing platforms in cohort-level DNAm data. Results: We extracted DNAm calls from lrWGS BAM files for 11,789 PacBio and 2,029 Oxford Nanopore Technologies (ONT) samples in All of Us (AoU). Following platform-specific quality control, we retained 22.8 million PacBio and 23.4 million ONT CpGs and generated methylation and coverage matrices. Principal component analysis identified methylation calling models as the largest source of variation, followed by blood cell composition and ancestry. Among 835 samples sequenced on both platforms, DNAm estimates were highly correlated between platforms (median r = 0.94), while agreement in person-specific variation, assessed after mean-centering each CpG, was low as expected (median ...
-
-### Comparison of DNA methylation patterns across tissues from long and short read technologies in an emerging model species
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770876
-- First: Hufton, J. | Last: Lillie, M.
-- Corresponding: Mette Lillie (Uppsala Universitet)
-- Tags: core | n_authors: 4
-DNA methylation is critical for regulating gene expression and maintaining genome stability in vertebrates. However, selecting the optimal sequencing strategy for profiling DNA methylation in emerging model species remains challenging. In this study, we compare Illumina short-read bisulfite sequencing (whole genome and reduced representation approaches) with PacBio long-read sequencing for generating high-resolution DNA methylation profiles across multiple individuals and two tissue types in an emerging model species, the sand lizard (Lacerta agilis). We evaluated how genomic features, such as CpG islands and repetitive elements, influence sequencing coverage and accuracy of methylation data. Our results demonstrate that CpG density strongly impact the ability to obtain methylation information, with the underlying genetic sequence contributing substantially to data completeness. We also find that the choice of sequencing technology indirectly impacts the extent to which methylation patterns can be associated with gene expression profiles. These findings underscore the importance of considering underlying genomic architecture in epigenetic studies and highlight that both short- and ...
-
-### Advancing gene regulatory network inference with a lightweight genomic foundation model
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770952
-- First: Li, B. | Last: Zhang, K.
-- Corresponding: Kai Zhang (Westlake University)
-- Tags: core | n_authors: 2
-Genomic foundation models offer a powerful approach for predicting regulatory function from DNA sequence, but their comparative performance and practical utility remain difficult to assess because existing evaluations lack standardized datasets, interfaces and protocols. Here we develop RegBench, a unified framework for benchmarking and deploying genomic foundation models across diverse regulatory genomics tasks. Using RegBench, we systematically compare sequence-to-function (S2F) models with DNA language models (DLMs) and find that S2F models generally achieve higher performance, with AlphaGenome performing best overall. We further develop AlphaGemini, a compact model distilled from AlphaGenome that retains ~92% of the its predictive performance while requiring 10 times less inference time and 6.6 times less memory. We then apply AlphaGemini to develop s2fgrn, a workflow for cell-type-resolved gene regulatory network inference from single-cell ATAC-seq or RNA-seq data. Applied to a human retinal single-cell atlas, s2fgrn reconstructs cell-type-specific regulatory networks, identifies distinct regulatory programs across retinal cell types and prioritizes candidate transcriptional r...
-
-### Variant Perturb-Seq classifies developmental variants by mechanism of action
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770927
-- First: Sundarrajan, A. | Last: Hon, G. C.
-- Corresponding: Gary C Hon (UT Southwestern Medical Center)
-- Tags: core, secondary | n_authors: 18
-Rare patient variants often expose unrecognized protein functions, yet for most disease-associated missense variants their mechanism of action remains unknown. Methods that characterize variants at scale sacrifice genomic context, phenotypic resolution, or developmental relevance. Here we describe Variant Perturb-Seq, which couples optimized prime editing in human pluripotent stem cells with single-cell transcriptomics to test variants at their endogenous loci and define transcriptome-wide phenotypes in stem-cell models of human development. Surveying ClinVar variants across cardiac transcription factors, we find that most variants produce regulator-specific transcriptional phenotypes. For TBX5, which is mutated in Holt-Oram syndrome, pathogenic variants convergently disrupt cardiac differentiation gene programs, and this transcriptional signature accurately classifies the pathogenicity of patient variants. Saturation mutagenesis across a single exon of TBX5 identifies two hotspots of linearly clustered, mutation-sensitive residues that are depleted of variation in healthy populations, contain ClinVar variants, and form a contiguous surface. Two variants on this surface, L135R and ...
-
-### Computational selection of a synthetic Cas9 landing pad enables targeted replacement of Saccharomyces cerevisiae CEN3
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770915
-- First: Bliss, L. | Last: Greig, D.
-- Corresponding: Larry Bliss (University College London)
-- Tags: secondary | n_authors: 2
-CRISPR-Cas9 editing is constrained by the availability of suitable protospacer adjacent motifs (PAMs). We developed a computational method for selecting synthetic landing pads in Saccharomyces cerevisiae through large-scale screening for high predicted on-target activity and low off-target risk. Larger searches improved predicted guide properties with diminishing returns. The selected target in its installed sequence context had a predicted Doench score of 0.990 and maximum genome-wide cutting frequency determination (CFD) score of 0.157, combining properties not achieved together by the natural yeast targets examined. It alone met both selection thresholds in a comparison with 27 published landing-pad targets under a common predictive framework. We tested the method at the AT-rich CEN3 centromere, a demanding locus with limited PAM availability. Identical landing pads flanking CEN3 enabled construction of CEN3-cdeII and CEN3-cdeI,II using different repair templates. Diagnostic PCR yielded the expected product in all 20 colonies screened per allele. Sanger sequencing of 2 colonies per allele confirmed both deletions.
-
-### Seq2Pheno Enables Transcriptomic Phenotyping of Muscle Repair Across Regenerative Interventions and Human Trauma Injury
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770936
-- First: Jiang, P. | Last: Badylak, S.
-- Corresponding: Peng Jiang (Department of Biological Sciences, University of Texas at Dallas, Richardson, TX, USA)
-- Tags: secondary | n_authors: 24
-Tissue phenotypes such as fibrosis, macrophage polarization, and regenerative responses are commonly evaluated using histology and immunohistochemistry (IHC). While informative, these approaches are labor-intensive, costly, and often impractical for frozen biobank specimens. RNA-seq, by contrast, offers scalable and cost effective transcriptomic profiling but lacks direct phenotypic readouts. To bridge this gap, we developed Seq2Pheno, an AI/ML tool that trained by paired RNA-seq data with histological and IHC data. We then conducted a large-scale experimental screen of regenerative interventions, and then applied Seq2Pheno for phenotypic characterization, identifying liquid ECM derived from porcine urinary bladder as a consistent suppressor of inflammation and fibrosis. Luminex and ELISA assays independently validated the anti-inflammation and anti-fibrosis role of porcine urinary bladder derived liquid ECM. Applied to human combat trauma biobank RNA-seq data, Seq2Pheno imputed tissue phenotypes that recapitulated immune, fibrosis, regeneration relationships and predicted multiple organ dysfunction syndrome with 78% accuracy. Seq2Pheno provides a standardized, reproducible pipelin...
-
-### Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770955
-- First: Liu, M. | Last: Uzun, A.
-- Corresponding: Alper Uzun (Alpert Medical School, Brown University)
-- Tags: core, disease | n_authors: 7
-Spatial transcriptomics resolves gene expression across tissue sections, but interpreting a section requires several separate analytical tools and knowledge of R or Python. We present Digital Dissection, a browser-based tool that processes 10x Visium datasets and supports analysis from raw counts to candidate compounds in a single interface. In addition to quality control, clustering, and cell-type deconvolution, Digital Dissection supports freehand tissue region selection, differential expression analysis, pathway enrichment, and protein protein interaction network analysis. The platform also identifies compound annotations associated with network hub proteins and provides an optional large language model interface for further biological exploration. We demonstrated the capabilities of Digital Dissection using spatial transcriptomics data from patients with prostate adenocarcinoma, lung adenocarcinoma, and glioblastoma. An integrated workflow that produced results comparable to those obtained through manual analysis in R.
-
-### Mitochondrial stress activates STING in Paneth cells and impairs intestinal defense
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770781
-- First: LIU, Z. | Last: Zhang, Q.
-- Corresponding: Zhihua LIU (Institute for Immunology)
-- Tags: core | n_authors: 10
-Paneth cells maintain intestinal homeostasis by secreting antimicrobial peptides and supporting the stem-cell niche; their dysfunction is linked to Crohn's disease. Here we identify a mitochondrial stress-STING axis in Paneth cells that impairs these functions. Mouse and human single-cell analyses showed epithelial STING expression including Paneth cells, and immunostaining detected aberrant STING activation in Paneth cells from patients with Crohn's disease but not controls. In organoids, STING activation impaired growth when EGF was limiting and selectively blocked IFN-?- induced Paneth-cell degranulation. Paneth-cell-restricted constitutive STING caused progressive Paneth cell loss in vivo. During sleep deprivation, loss of Pink1-dependent mitophagy caused mitochondrial DNA accumulation, Paneth-cell STING activation, defective lysozyme deployment, bacterial translocation and epithelial apoptosis. Finally, STING inhibition or oral lysozyme supplementation reduced intestinal injury. These findings nominate Paneth-cell STING and antimicrobial effector restoration as candidate pathways in stress-associated intestinal disorders.
-
-### A Single-Cell and Spatial Transcriptome Atlas of Cell Heterogeneity and Interplay in Mouse Lung with Lethal Bacterial Pneumonia
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.03.771001
-- First: Qin, T. | Last: Zhou, D.
-- Corresponding: Dongsheng Zhou (Academy of Military Medical Sciences)
-- Tags: core | n_authors: 9
-Lethal bacterial pneumonia brings excessive neutrophil (Neu) recruitment, ultimately causing acute lung injury. However, the overall cell heterogeneity and interplay in the infected lung remain largely unclear. In this study, we combined single-cell RNA sequencing, spatial transcriptomics, and traditional immunological techniques to delineate a spatiotemporal immune landscape in mouse lung with lethal bacterial pneumonia. We discovered that homeostatic subsets of fibroblast (Fib), alveolar type 2 epithelial cell (AT2), monocyte (Mono), and Neu underwent phenotypic changes, transforming into infection-activated hyper-inflammatory subsets. These activated cell subsets exhibited a significant increase in secretion of CXCL chemokines, thereby facilitating excessive Neu recruitment in the lung. Notably, these hyper-inflammatory cell subsets established a complex intercellular communication network, largely mediated by CXCL-CXCR signaling axes. Infection-activated Neu_3 subset emerged as a key inflammatory amplifier, promoting sustained release of pro-inflammatory mediators and finally leading to pathological Neu infiltration. These findings provide a comprehensive immunodynamic atlas th...
-
-### Leveraging Pleiotropy to Improve Polygenic Risk Prediction of Dyslipidemia in African Ancestry Populations
-- medrxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.26369450
-- First: Oyibo, K. O. | Last: Adebamowo, S. N.
-- Corresponding: Sally N. Adebamowo (University of Maryland Baltimore School of Medicine)
-- Tags: secondary | n_authors: 11
-Background: Polygenic risk scores (PRS) for lipid traits often perform less well in non-European populations. Because lipid traits share genetic determinants, incorporating pleiotropic effects may improve prediction of clinically defined dyslipidemia in African-ancestry populations. Methods: In a cross-sectional genetic prediction study, we meta-analyzed genome-wide association study (GWAS) summary statistics for high-density lipoprotein cholesterol (HDL-C), low-density lipoprotein cholesterol (LDL-C), triglycerides (TG), and total cholesterol (TC) from 3 African-ancestry cohorts: ACCME (n=10,872), AWI-Gen (n=9,712), and Uganda Genome Resource (UGR; n=4,746). Trait-specific PRSs were constructed using PRSice-2 and integrated with PRSmix+ to generate a multi-lipid PRS. Dyslipidemia was defined according to National Cholesterol Education Program Adult Treatment Panel III criteria. Performance was evaluated in African-ancestry participants from UK Biobank (n=6,750; 75 % training, 25 % test) using logistic regression adjusted for age, sex, age squared, and 5 ancestry principal components. Incremental R2 was evaluated in a held-out validation cohort. Results: The multi-lipid PRS outperf...
-
-### Single-instrument Mendelian randomization of cardiac splicing tests locus overlap, not causation: a transcriptome-wide calibration study in atrial fibrillation
-- medrxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.26369292
-- First: Zhang, Y. | Last: Zhang, J.-H.
-- Corresponding: Jiang-Hua Zhang (Department of Cardiac Pacing and Electrophysiology, The First Affiliated Hospital of Xinjiang Medical University, Urumqi 830011, China)
-- Tags: secondary | n_authors: 9
-Mendelian randomization (MR) using molecular quantitative trait loci (QTLs) as instruments is widely applied to nominate candidate causal genes, and single-instrument associations are routinely reported as hits. With one instrument, the MR z-statistic is algebraically identical to that instrument's own association with the outcome (z_MR {equiv} z_outcome), so a single-instrument "significant" gene restates locus overlap rather than testing causation - the TBX5 MR z-statistic (10.348) equals its instrument's own atrial-fibrillation (AF) z-statistic. We make this explicit and quantify it across a transcriptome-wide splicing-QTL MR study of AF (GTEx v8 heart sQTLs; FinnGen R11, 287,805 individuals, 55,853 cases): all 46 Bonferroni-passing gene associations were single-instrument; multi-instrument MR across 59 atrial and 50 ventricular genes yielded nothing after Bonferroni correction; and the quantified null boundary (median minimum detectable OR 1.076 and 1.069 per 1.0 SD) excludes OR > 1.2 for 95% of genes. AF GWAS variants are nonetheless enriched among cardiac splicing-regulatory variants (10.6-fold; Fisher's exact test p = 3.3 x 10-; 12 variants at 10 loci), and a tiered reportin...
-
-## Keyword hits: disease only (26)
-
-### A drug to help keep common breast tumours at bay
-- Nature | 2026-12-03 | https://doi.org/10.1038/d41586-026-03902-6
-- First:  | Last: 
-- Tags: disease | n_authors: 0
+### Integrating perturbational screens, eQTLs, and GWAS data identifies mediating genes for complex traits
+- Cell Genomics | 2026-12 | https://doi.org/10.1016/j.xgen.2026.101429
+- First: Zeyun Lu | Last: Alexander Gusev
+- Tags: secondary | n_authors: 7
 (no abstract in metadata)
 
-### Engineered protein circuits for cancer therapy
-- Science | 2026-12-03 | https://doi.org/10.1126/science.ady7257
-- First: Andrew C. Lu | Last: Michael B. Elowitz (Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA, USA.; Howard Hughes Medical Institute, California Institute of Technology, Pasadena, CA, USA.)
-- Tags: disease | n_authors: 24
-A central challenge in cancer therapy is selectively killing cancer cells while minimizing resistance. Here, we engineered modular protease-based protein circuits that can sense mutant RAS and conditionally activate cell death. The circuits were delivered transiently as mRNA in lipid nanoparticles and selectively eliminated RAS-mutant cancer cells in culture and in vivo. Compared to RAS inhibitors, circuits killed cancer cells independently of oncogene addiction, achieved potent cytotoxicity rat...
+### Benchmarking a novel scalable Nanopore Amplicon Genotyping workflow against Sanger sequencing for accurate variant detection
+- Genome Biology | 2026-12-04 | https://doi.org/10.1186/s13059-026-04377-4
+- First: Esther Güse | Last: Christopher Lischer
+- Tags: core, disease | n_authors: 10
+Abstract Identifying single nucleotide variants is essential in biomedical research. Sanger sequencing is widely used for targeted genotyping and variant confirmation, but can be challenging in GC-rich and homopolymeric regions and requires manual review of ambiguous or low-frequency variants. To address these limitations, we develop Nanopore Amplicon Genotyping, a low-cost, rapid, automated amplicon-based workflow using a compact benchtop sequencer. We benchmarked it against Sanger sequencing using three amplicons from 47 heterogeneous tumor samples and detected all Sanger-identified SNVs plus additional low-frequency variant candidates, without manual curation. Nanopore Amplicon Genotyping provides a flexible, scalable approach to affordable, local, targeted genotyping.
 
-### Practical synthesis of chetomin-type alkaloids
-- Science | 2026-12-03 | https://doi.org/10.1126/science.aei2385
-- First: Jian Liu | Last: Daniel Strand (Centre for Analysis and Synthesis, Department of Chemistry, Lund University, Lund, Sweden.)
-- Tags: disease | n_authors: 5
-The fungal natural product (+)-chetomin is a bis-epidithiodiketopiperazine (ETP) alkaloid studied for its anticancer therapeutic potential. It is the defining member of the chetomin-type family, which includes some of the most complex ETP derivatives known. This class has long resisted chemical synthesis, limiting the development of improved analogs and conjugates. We report a gram-scale synthesis of (+)-chetomin in 11 steps and 19% overall yield. The synthesis relies on a carbon-hydrogen disulf...
+### Identifying cross-species communication with XenoComm
+- Genome Biology | 2026-12-04 | https://doi.org/10.1186/s13059-026-04381-8
+- First: Benjamin L. Walker | Last: Qing Nie
+- Tags: core, disease | n_authors: 8
+Abstract Patient-derived xenografts (PDX) recapitulate human tumor biology within controlled mouse microenvironments, providing a powerful setting for studying tumor-stroma interactions. We present XenoComm, a method for inferring cross-species ligand-receptor-mediated signaling from PDX scRNA-seq data. XenoComm employs a probabilistic model learned via variational inference to capture dataset-specific relationships between receptor activation and downstream genes, enabling detection of cross-species signaling relative to a same-species baseline. Applied to newly generated melanoma PDX scRNA-seq data, XenoComm identified tumor-stroma signals centering on angiogenic and tumor-promoting mechanisms. Identified signaling is validated using Visium HD data from melanoma biopsies, and specificity is confirmed through computational benchmarking.
 
-### Did CAR T cell therapies for blood cancer teach the wrong lesson?
-- Science | 2026-12-03 | https://doi.org/10.1126/science.aem9861
-- First: Malcolm K. Brenner | Last: Malcolm K. Brenner (Houston Methodist Academic Institute, Houston, TX, USA.)
-- Tags: disease | n_authors: 1
-Treating solid tumors with CAR T cells requires engineering the ecosystem, not just the cell.
+### Advances in spatially resolved profiling of the microbiome and host environment in situ
+- Genome Biology | 2026-12-04 | https://doi.org/10.1186/s13059-026-04376-5
+- First: Bokai Zhu | Last: Sizun Jiang
+- Tags: core | n_authors: 9
+(no abstract in metadata)
 
-### SUV39H1/2-mediated H3K9me3 restricts ERV-induced immune response in acute myeloid leukemia cells
-- Nature Communications | 2026-12-03 | https://doi.org/10.1038/s41467-026-80356-4
-- First: Josiah Hiu-yuen Wong | Last: Feng Yue
+### Immune genetic associations of antibody Fc-profiles across twins.
+- Nature Communications | 2026-10-08 | https://doi.org/10.1038/s41467-026-76882-w
+- First: Tomer Zohar | Last: Galit Alter (Ragon Institute of MGH, MIT, and Harvard, Cambridge, MA, USA. galit.alter@astrazeneca.com.)
+- Tags: secondary | n_authors: 8
+Antibodies are bifunctional molecules that play a critical role in immune defense, both through their ability to recognize a near infinite number of targets via gene rearrangement and somatic hypermutation in their antigen-binding (Fab) region, and by directing the functional activity of the immune system via subclass/isotype switching and post-translational modifications of the fragment crystallizable (Fc) region. While genetic biases in Fab evolution have been demonstrated, less is known about the genetic regulation of Fc-biology. Thus, we comprehensively profiled 227 pathogen-specific antibody Fc-profiles to 20 antigens from 16 viral and bacterial pathogens and 2 allergens across a cohort of 510 monozygotic and dizygotic female twins. The majority of subclass, isotype, Fc-receptor binding, and Fc-effector functions show a degree of heritability. GWAS of the top 45 heritable phenotypes identified five genomic regions that are significantly associated with humoral traits and account for up to 33% of variance. Co-expression analysis in transcriptomic data indicated involvement of cytokine signaling, T cell help, and antigen presentation by myeloid cells as key potential regulators ...
+
+### Single-cell pharmacogenomic landscapes of epigenetic therapy revealed by gastric cancer Perturb-seq.
+- Nature Communications | 2026-11-02 | https://doi.org/10.1038/s41467-026-79125-0
+- First: Chang Xu | Last: Patrick Tan (Cancer and Stem Cell Biology Program, Duke-NUS Medical School, Singapore, Singapore. gmstanp@duke-nus.edu.sg.; Genome Institute of Singapore, Agency for Science, Technology and Research, Singapore, Si)
+- Tags: core, disease | n_authors: 26
+Gene expression signatures ("molecular phenotypes") are extensively utilized in cancer research. To study how gastric cancer molecular phenotypes are regulated by cell-intrinsic genetic alterations interacting with cell-extrinsic therapeutic pressures, we performed direct capture Perturb-seq to interrogate >200 gastric cancer-related genes against 4 distinct epigenetic therapies in normal gastric and gastric cancer lines. We identify 17.7 million pharmocogenomic expression interactions in 625,866 cells representing baseline and post-therapeutic molecular phenotypes. This single-cell pharmacogenomic compendium confirms previously known gene-driven molecular phenotypes, elucidating both poorly characterized genes and gene dosage-molecular phenotype relationships. Molecular phenotypes in post-therapeutic surviving cells capture perturbation-associated pathways associated with drug resistance (epithelial-mesenchymal transition, cell cycle alterations, metabolic reprogramming). Mapping of in vitro molecular phenotypes to primary human gastric cancers uncovers prognostic and spatial variability. Comparative analysis of gene perturbations across therapies and lines reveals both conserved ...
+
+### Compact synthetic promoters enable autonomous stress-sensing gene therapy circuits
+- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.769473
+- First: Guo, L. Y. | Last: Goldberg, J. L.
+- Corresponding: Lucie Y Guo (University of Pennsylvania)
+- Tags: secondary | n_authors: 30
+Conventional gene therapies rely on constitutive transgene expression, limiting their ability to adapt to dynamic disease states. Here, we develop a sense-and-respond gene therapy platform that harnesses the unfolded protein response (UPR) to couple therapeutic gene expression to endogenous cellular stress. Using the ER stress-responsive CHOP promoter, we achieve relatively quiescent basal expression but robust injury-induced transgene expression in vivo. Rational promoter engineering through systematic truncation, amplification of stress-responsive elements, and removal of an inhibitory upstream open reading frame yields compact synthetic CHOP promoters (synCHOP) with enhanced injury-inducible activity. SynCHOP-driven neuroprotection is demonstrated in two mouse models of traumatic optic neuropathy, with the 355-bp synCHOP-E1 variant sustaining therapeutic efficacy for at least three months following optic nerve crush. We extend this platform to stress-inducible CRISPR activation using hyperdCas12a. Together, these findings establish a modular framework for autonomous, disease-responsive gene therapies with potential applicability across disorders associated with UPR dysregulation...
+
+### Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770736
+- First: Hart, V. H. | Last: Matthews, H. K.
+- Corresponding: Helen K Matthews (University of Sheffield)
+- Tags: core, disease | n_authors: 5
+RAS inhibitors promise to revolutionise treatment for pancreatic ductal adenocarcinoma (PDAC) by directly targeting mutated KRAS, the disease's key oncogenic driver. However, intrinsic and acquired resistance limit their clinical efficacy. In this study, we use time-lapse microscopy to track PDAC cells following RAS inhibition and unpick the mechanisms controlling cell-fate decision-making at the single-cell level. Automated morphological phenotyping identified subpopulations of cells with distinct morphologies that were more likely to undergo apoptosis in response to either mutation-specific KRAS inhibitors or the pan-RAS-targeting agent, daraxonrasib. Apoptosis-sensitive cells were rounder in shape with low adhesion and high acto-myosin contractility and displayed a lower threshold for apoptotic machinery activation following RAS inhibition. Crucially, we find that manipulating cell shape alters cell fates, shifting the balance between cell death and survival response to RAS inhibition. Inhibiting contractility and promoting cell spreading decreases apoptosis following RAS inhibition, while forcing cells to adopt a rounded morphology by plating in low-adhesion conditions or in 3D...
+
+### Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771003
+- First: Jia, X. | Last: Champer, J.
+- Corresponding: Jackson Champer (Peking University)
+- Tags: secondary | n_authors: 6
+Genetic systems that bias the sex ratio of a population represent a promising strategy for wide-scale control of insect pests and disease vectors. One such approach, sex chromosome shredding, induces many DNA breaks on a sex chromosome during meiosis, thereby eliminating gametes carrying the targeted chromosome and skewing the offspring sex ratio. Recent advances have demonstrated the feasibility of engineering this trait using Cas9 and gRNAs that specifically recognize sex chromosome-specific repetitive sequences. However, though efficient in Anopheles gambiae and the medfly, effective shredding has been difficult to achieve in a model organism. In this study, we established sex chromosome shredders in Drosophila melanogaster. Using bioinformatic data, we identified repetitive sequence clusters that are both abundant and specific to sex chromosomes. When these repeats were targeted by Cas9, we observed significant sex-ratio distortion in progeny with some Cas9 expression systems. Among the 19 Cas9 promoters evaluated, the Pros{beta}2R2 and WDY late germline promoters demonstrated particularly robust performance for shredding but not for homing drive. Operating either as an autosom...
+
+### Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771076
+- First: Zhang, T. | Last: Cai, H.
+- Corresponding: Xiaoqi Sheng (School of Future Technology, South China University of Technology, Guangzhou, China)
+- Tags: core | n_authors: 6
+Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target holdout (Target-OOD) and their combination (Double-OOD) to determine what transfers from existing measurements and where additional measurements improve prediction. Across held-out study families, a source-scaled mean of measured same-target responses provided a strong baseline that learned models did not consistently outperform. In X-Atlas, finite-cell sampling accounted for an estimated 64% of measured response energy, and the unperturbed-cell features we tested did not reliably predict the response scale required in each query context. At 32 reference cells per target, distributing measurements across four donor contexts improved both response accuracy and target discrimination relative to concentrating them in one. In X-Atlas, profiling eight local anchor perturbations at 32 cells each in every query context recovered 78% of the gain over the donor mean attainable by fitting a single scale to...
+
+### AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771044
+- First: Guix, F. X. | Last: Guix, F. X.
+- Corresponding: Francesc X. Guix (Department of Bioengineering, Institut Quimic de Sarria (IQS), Universitat Ramon Llull (URL), Barcelona, Spain)
+- Tags: core, secondary | n_authors: 1
+Sequence-to-function models are used to nominate causal variants at genome-wide association study (GWAS) loci, but their performance at neurodegenerative risk loci has not been tested against pre-specified criteria. From fine-mapped credible sets for Parkinson's disease, Alzheimer's disease and related dementias, and dementia with Lewy bodies, we evaluated AlphaGenome 2 in five stages, each with a plan frozen before querying the model. Credible-set variants were not predicted to be more disruptive than genome-wide matched null variants in cortical cell types (minimum q = 0.38), although the positive control, BIN1 rs6733839, was recovered in microglia. Conditioning the model on substantia nigra single-nucleus profiles nominated a dementia with Lewy bodies SNCA 5' signal in dopaminergic neurons (z = 5.39), but it did not survive a linkage-disequilibrium block null, read-depth matching or published allelic data. Against massively parallel reporter assays (MPRA) of Alzheimer's disease and progressive supranuclear palsy loci, predicted accessibility effects separated allele-skewed from null variants within loci (AUROC 0.59), but 95% of comparisons came from the MAPT locus; excluding tha...
+
+### Nudix Hydrolase 10/11 (NUDT10/11) modulates epidermal homeostasis and interacts with IQGAP1 and PTPN13 in skin keratinocytes
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.770994
+- First: Huynh, T. K. | Last: Loganathan, S. K.
+- Corresponding: Sampath Kumar Loganathan (McGill University)
+- Tags: secondary | n_authors: 5
+The maintenance of epidermal homeostasis requires the precise control of keratinocyte proliferation, terminal differentiation, and immune quiescence. Disruption of these tightly regulated networks compromises barrier integrity and drives hyperproliferative and inflammatory skin diseases. Here, we identify Nudix hydrolase 11 (NUDT11), a diphosphoinositol polyphosphate phosphohydrolase, having non-canonical role as a critical intracellular protein regulating keratinocyte homeostasis. Consistent with this role, in vivo mosaic CRISPR-Cas9 targeting of Nudt11 during embryonic development causes skin edema and acute early mortality. Utilizing CRISPR-Cas9-mediated gene disruption and stable wild-type rescue models in primary murine keratinocytes, we demonstrate that Nudt11 deficiency drives accelerated cellular proliferation and hyperactivation of the epidermal growth factor receptor (EGFR) signaling axis. Co-immunoprecipitation coupled with mass spectrometry revealed that NUDT11 physically associates with two regulatory nodes: the cytoskeletal and cell-adhesion scaffold IQGAP1, and the protein tyrosine phosphatase PTPN13. Transcriptomic profiling (RNA-seq) demonstrated that Nudt11 loss t...
+
+### Resolving complex viral infection phenotypes directly from high-content screens
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770760
+- First: Schokolowski, J. | Last: Tanenbaum, M. E.
+- Corresponding: Marvin E. Tanenbaum (Hubrecht Institute, KNAW, Oncode Institute, and University Medical Center Utrecht; 3584 CT Utrecht, The Netherlands, 2Department of Bionanoscience, Kavli Instit)
+- Tags: core | n_authors: 4
+Large-scale screens have identified thousands of putative host factors for viral infection. However, identifying relevant regulators of specific stages of infection from long hit lists is challenging, as screens typically use endpoint readouts which provide limited resolution and are confounded by wide-spread indirect effects. Here, we develop a pipeline that combines live-cell single-vRNP imaging with machine-learning to reconstruct single-cell infection trajectories, enabling functional annotation of host factors in high-throughput. Per cell, the pipeline reports whether and when viral entry, replication and vRNP nuclear export occur, and corrects these values for covariates that substantially impact viral infection. As a proof-of-concept, we screened >150,000 individual cells across 115 host factors, which allowed reassignment of false-positive and false-negative hit calls, placed hits at individual infection stages, and identified host factors that change infection kinetics rather than endpoint success. This screening approach can thus identify relevant host factors and assign their point-of-action in infection directly from the primary screen.
+
+### The melanoma IFNγ gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770774
+- First: Singh, N. | Last: Griss, J.
+- Corresponding: Johannes Griss (Medical University of Vienna)
+- Tags: core, disease | n_authors: 9
+The ten-gene IFN{gamma} gene expression profile (GEP) predicts response to neoadjuvant immunotherapy in melanoma, and can guide prospective treatment selection. However, as a bulk measurement, it lacks cellular and spatial resolution. Here, we used single-cell spatial transcriptomics on 272 samples from 141 primary and metastatic melanoma patients to profile 506,935 cells. Spatial colocalisation and tumour-stroma interface analyses mapped the IFN{gamma}-GEP to a recurrent four-cell niche at the melanoma-stroma interface. Within the niche, IFN{gamma}-responsive melanoma expressed antigen-presentation machinery, IFN{gamma} TAMs expressed lymphocyte-recruiting chemokines, intermediate-exhausted CD8+ T cells expressed effector-associated GZMA, whereas terminally exhausted CD8+ T cells expressed IFNG. Spatial ligand-receptor analysis identified 94 interactions among niche members, including CXCL9-CXCR3-mediated recruitment, CXCL16-CXCR6-associated T-cell positioning and PD-L1/PD-L2-PD-1 inhibitory signalling, suggesting concurrent immune engagement and potentially reactive local inhibition. Intratumoural B-cell infiltration correlated with 23.3-fold greater IFN{gamma} niche density, hig...
+
+### Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.770939
+- First: Zhao, C. | Last: Tian, L.
+- Corresponding: Lin Tian (Sun Yat-sen University Cancer Center)
+- Tags: core, disease | n_authors: 7
+Innate-like T cells (ILTCs) are specialized T cell subsets that bridge innate and adaptive immunity, yet their therapeutic potential in cancer immunotherapy remains largely unexplored compared with conventional T cells. By integrating single-cell RNA-seq and TCR-seq data from liver metastases (LvMet) of patients with colorectal cancer, we show that tumor-infiltrating ILTCs deviate from the classical exhaustion paradigm of conventional T cells: rather than becoming exhausted, they adopt a naive-like phenotype. Differential gene expression analysis, combined with fluorescent lineage tracing in a mouse model of LvMet, identified Znf683 (Hobit), a zinc-finger transcription factor essential for liver ILTC differentiation, whose downregulation is associated with ILTC dedifferentiation in the metastatic microenvironment. Mechanistically, Znf683 remodels the enhancer landscape and restricts chromatin accessibility at naive-associated loci, thereby enforcing ILTC differentiation and tissue residency. We further show that in vivo administration of IL-7 and IL-15 markedly restores Znf683 expression in LvMet-infiltrating ILTCs, whereas genetic ablation of Znf683 largely abolishes the ability o...
+
+### Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770920
+- First: Sinnott, R. W. | Last: Dickinson, B. C.
+- Corresponding: Bryan C Dickinson (University of Chicago)
+- Tags: secondary | n_authors: 2
+Programmable RNA degradation enables both biological research and emerging RNA-directed therapeutics, but existing genetically encodable platforms rely on applying nucleases that drive significant off-target transcript degradation resulting in cellular toxicity and immunogenicity. Here we report CIRTSv2-ZFP36F126N, a 459-amino-acid programmable RNA-degradation system built entirely from human proteins. We screened human proteins for proximity-dependent, but RNA-binding independent knockdown of disease-relevant transcripts and paired the most active effector, ZFP36, with CIRTS, a humanized, guide-dependent RNA-targeting module. Rather than cleaving RNA directly, CIRTSv2-ZFP36F126N recruits endogenous decay and translational silencing machinery, reducing the number of significantly perturbed off-target transcripts by ~80% relative to Cas13d and shRNA. The platform achieves efficient knockdown of multiple disease-relevant mRNAs and lncRNA, lowers toxic -synuclein protein by over 50%, and improves cell viability in an -synuclein-overexpression model. Its compact, all-human design expands the mechanistic space available for RNA-targeting therapeutics and provides an improved platform fo...
+
+### Modulation of astrocytic FERMT2 modifies resilience to stress, prevents astrocytic atrophy, and contributes to beneficial effects of physical exercise
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771093
+- First: Ren, X.-Y. | Last: Lin, S.
+- Corresponding: Alexei Verkhratsky (The University of Manchester)
+- Tags: secondary | n_authors: 10
+Chronic stress is associated with structural atrophy of astrocytes in the brain regions involved in emotional regulation, although the molecular mechanisms underlying astrocyte remodeling and its response to exercise remain unclear. FERM Domain Containing Kindlin 2 (FERMT2) is an adhesion-associated protein contributing to cellular structural plasticity, albeit its role in stress-induced astrocytic remodeling and recovery has not been established. Here we demonstrated that running prevented both stress-induced depressive-like behaviors and atrophy of astrocytes in the medial prefrontal cortex (mPFC). Chronic stress also reduced Fermt2 expression and decreased FERMT2-associated colocalization with astrocytic soma and branches, whereas running precluded these changes. Knockdown of Fermt2 in mPFC astrocytes induced depressive-like behaviors and alleviated beneficial effects of running. Overexpression of Fermt2 in mPFC astrocytes obviated selected stress-induced behavioral deficits and averted astrocytic atrophy. We concluded that FERMT2 mediates structural plasticity in mPFC astrocytes during chronic stress and running. Stress-induced FERMT2 reduction was accompanied by astrocyte atro...
+
+### A three-dimensional organizational framework for sensory neuron identity and microenvironment in the mouse trigeminal ganglion
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771110
+- First: Yang, T. | Last: Chen, R.
+- Corresponding: Rui Chen (University of California Irvine School of Medicine)
+- Tags: core | n_authors: 17
+The trigeminal ganglion (TG) integrates diverse somatosensory modalities, but how molecularly defined neurons and supporting cells are organized across the intact ganglion remains unclear. Here, we generated a whole-organ, single-cell-resolved 3D spatial atlas of the mouse TG by serially sectioning and profiling the entire TGs using Xenium and reconstructing them into 3D molecular common coordinate frameworks. The atlas contained more than 3 million cells, spanning 15 neuronal subtypes and 11 non-neuronal cell types. The reconstructed TGs revealed axis-dependent neuronal subtype gradients, spatially dynamic neighborhood relationships, ten recurrent cellular neighborhoods, and distinct organization across branch-associated domains. Integration with matched post-Xenium Visium HD profiling further revealed that local microenvironment is associated with selective transcriptional differences within the same neuronal subtype. Moreover, V1-, V2-, and V3-associated domains differed in neuronal subtype composition, neighborhood architecture, and local neuronal relationships, revealing molecular and cellular specialization associated with distinct trigeminal territories. Spatial profiling of...
+
+### Human LINE-1 reverse transcriptase performs microhomology-mediated end joining to integrate diverse insertions
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770967
+- First: Mendez-Dorantes, C. | Last: Burns, K. H.
+- Corresponding: Kathleen H. Burns (Dana-Farber Cancer Institute)
+- Tags: core, disease | n_authors: 22
+The LINE-1 retrotransposon (L1) has written ~1/3 of the human genome and its activity is linked to tumorigenesis, yet mechanisms of L1 integration are poorly understood. Here, we applied long-read sequencing to evaluate characteristics of de novo insertions genome-wide. Full-length, 5'-truncated and 5'-inverted insertions show distinct 5'-integration junction features, suggesting different mechanisms of resolution. Microhomology signatures at truncated and inverted junctions implicate microhomology-mediated DNA repair. We show that L1 ORF2p reverse transcriptase can perform microhomology-mediated end joining in vitro, indicating that ORF2p likely resolves 5' ends using microhomologies. We also describe features of cellular mRNAs prone to being processed as pseudogene insertions and identify complex insertions caused by recombination between cellular RNAs and L1 during retrotransposition. Our findings implicate ORF2p-mediated microhomology annealing in both initiation of target-primed reverse transcription and 5'-end DNA repair, determining the structure of new integrations and whether a new L1 copy is competent for further propagation.
+
+### ROBO1 surface expression identifies and enriches Wnt⁺ adipocyte precursors
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770873
+- First: Gu, C. | Last: Chen, Y.
+- Corresponding: YiPing Chen (Tulane University)
+- Tags: core | n_authors: 4
+Beige adipocytes protect against obesity and type 2 diabetes, and isolating their precursors for expansion and transplantation offers a potentially safer alternative to systemic thermogenic drugs. We have previously identified Wnt adipocytes, a unique population with persistent Wnt/{beta}-catenin signaling that initiates the beiging response by direct conversion and recruitment of beige precursor cells in mice. In order to identify specific surface markers for isolating precursor cells, we compared the transcriptomes of Wnt and Wnt- adipocyte precursor cell (APC) lines and, using an integrated cell-surface screening workflow, identified ROBO1 as a candidate marker. RT-qPCR, membrane fractionation, immunocytochemistry, and flow cytometry showed that ROBO1 is expressed at the plasma membrane of Wnt but not Wnt- APCs. Reanalysis of published single-cell RNA sequencing data from mouse brown adipose tissue showed that Robo1 is expressed in a subset of Pdgfra APCs in vivo. Using a CD45-/CD31-/TER119-/ROBO1 sorting strategy on interscapular brown adipose tissue from TCF/Lef:H2B-GFP Wnt reporter mice, we enriched primary precursors that gave rise to approximately 65% Wnt adipocytes after a...
+
+### TileSig enables rapid atlas-scale heatmap visualization of multi-omics data
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771100
+- First: Gatyas, B. | Last: Pongor, L.
+- Corresponding: Lorinc Pongor (MTA HCEMM Lendulet Momentum Cancer Genomics and Epigenetics Research Group and Cancer Genomics and Epigenetics Core Group, HCEMM, Szeged, Hungary)
+- Tags: core, disease | n_authors: 8
+Large omics matrices often exceed the resolution available in a heatmap. We present TileSig, an open-source Python package for producing annotated, aligned heatmaps with access from R through reticulate. TileSig combines native rendering, reusable row and column orders, and numerical aggregation within predefined groups. We evaluated PNG, PDF and SVG export and demonstrated TileSig on cancer genomics and single-cell datasets. In a fetal lung RNA benchmark of 10,000 genes and 71,752 cells, median times from loaded inputs to PNG export were 5.85 s with TileSig, 330.76 s with PyComplexHeatmap and 588.74 s with R ComplexHeatmap. In a separate fetal lung demonstration, TileSig exported aligned RNA and ATAC-derived GeneScore heatmaps in a median of 8.39 s from prepared inputs containing approximately 1.70 billion matrix entries before aggregation. These results illustrate how TileSig supports rapid, repeated visualization of large omics matrices while preserving predefined group boundaries during aggregation.
+
+### PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.770744
+- First: Fraunhoffer, N. | Last: Dusetti, N.
+- Corresponding: Nelson Dusetti (Aix Marseille University, CNRS, INSERM, Institut Paoli-Calmettes, CRCM, Marseille, France - Joint Lab INSERM-CONICET-UBA, Buenos Aires, Argentina)
+- Tags: core, disease | n_authors: 19
+Pancreatic ductal adenocarcinoma (PDAC) exhibits extensive tumour-cell heterogeneity, yet its patient-specific configuration and therapeutic implications remain unclear. Using single-cell RNA sequencing of 41 patient-derived PDAC cultures, we developed PANCprofiler, a transcriptional framework identifying 28 recurrent tumour-cell programs and four tumour-cell macrostates: Classical, Squamoid, Squamous and EMT-like. These macrostates coexisted within individual tumours, varied between patients and were recovered across independent cohorts. They were associated with clinical outcomes, with Classical and Squamous defining a prognostic axis with the most favourable and adverse outcomes, respectively. Treatment was associated with reduced Squamoid and increased EMT-like tumour-cell proportions. Within individual macrostates, distinct transcriptional programs showed different drug responses. Analysis of treatment-induced pathways identified ATF3 as a candidate modulator of drug response. Pharmacological induction of ATF3 reduced cytotoxic responses to standard-of-care chemotherapies while enhancing cytotoxic responses to daraxonrasib.
+
+### Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770722
+- First: Lotsch, C. | Last: Herold-Mende, C.
+- Corresponding: Christel Herold-Mende (Heidelberg University)
+- Tags: core, disease | n_authors: 18
+Background: Meningiomas (MGMs) are the most common tumors of the central nervous system with a significant proportion exhibiting early and multiple recurrences that require novel systemic therapies. As MGMs are highly infiltrated by immunosuppressive tumor-associated macrophages (TAMs), these cells present attractive targets for immunotherapeutic approaches. Methods: This study evaluated CSF1R blockade on TAMs of 48 MGM patients and whether TAM-reprogramming could enhance anti-tumoral T-cell activity. Treatment effects were analyzed at phenotypic, transcriptional and functional levels, including patient-derived 2D and 3D models. Patient tumors were characterized by clinical parameters and DNA panel-sequencing as well as single-cell RNA-sequencing (n=18/48) to decipher the tumoral immune niche, which was complemented by spatial transcriptomics in an independent MGM cohort (n=42). Results: We observed high heterogeneity of treatment responses ex vivo, stratifying patients into responder, intermediate, and non-responder subgroups. While no anti-CSF1R sensitivity was observed in non-responders, TAMs from responder patients showed significant macrophage repolarization that further induc...
+
+### Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770737
+- First: Barnes, D. J. | Last: HASSAN, A. B.
+- Corresponding: Andrew Bassim HASSAN (UNIVERSITY OF OXFORD)
+- Tags: secondary, disease | n_authors: 30
+Evaluation of the extremes of phenotype can lead to mechanism discovery, such as in the rare enigmatic responses to an anti-cancer agent. Here, we performed a Bayesian Phase IIa biomarker directed trial (EuroSarc-LINES) of sixteen participants with advanced and refractory Ewing sarcoma (EWS) that underwent bulk tumour RNA-Seq and 18FDG-PET-CT before and after administration of a dual oral anti-IR/IGF1R kinase inhibitor (Linsitinib). A single partial metabolic responder had low baseline 18FDG tumour uptake and expressed the EWSR1::FLI1 fusion gene, a neuronal gene signature normally repressed by the RE-1 silencing transcription factor (REST/NRSF), a REST mRNA splice variant (REST209) and neuronal differentiation protein biomarkers. REST normally represses neuronal gene expression via RE-1 consensus DNA binding and recruitment of SIN3A/B-HDAC1/2 and Co-REST/LSD1 mediated chromatin repressor complexes. CRISPR/Cas9 mediated REST heterozygote deletion in an EWS cell line resulted in increased Linsitinib sensitivity, rescued by REST complementation. The associated REST neuronal gene signature included multiple IGF signaling pathway (IR/IGF1R) modifiers (REST-Sig), also observed in 6.4% o...
+
+### MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771101
+- First: Yang, Z. | Last: Shang, L.
+- Corresponding: Lulu Shang (MD Anderson Cancer Center)
+- Tags: core, disease | n_authors: 2
+Spatially resolved omics technologies enable molecular profiling while preserving the spatial organization of cells within tissues, facilitating the characterization of multicellular tissue architecture. Existing computational methods primarily evaluate pairwise spatial relationships between cell types, yet many biological tissue structures depend on the coordinated spatial organization of multiple cell types. Here we present MANGO (MAppiNG multi-cell-type multi-scale spatial relationships in spatially resolved Omics), a computational framework for detecting higher-order spatial co-localization across multiple spatial scales. In simulations, MANGO produces low false positives under pairwise-only spatial structure and achieves higher power than pairwise approaches for detecting higher-order spatial aggregation. Applied to MIBI-TOF data from triple-negative breast cancer patients, MANGO identifies lymphocyte aggregates composed of B cells, CD4+ T cells, and CD8+ T cells that are not recovered by pairwise testing, detects immune aggregates for which only one of the constituent pairwise interactions is individually significant, and distinguishes subgroups of cancer-associated fibroblas...
+
+### Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.770233
+- First: Sothyratnam, S. | Last: Sos, M. L.
+- Corresponding: Martin L Sos (German Cancer Consortium (DKTK), German Cancer Research Center (DKFZ), Heidelberg, Germany; Department of Medicine III, LMU University Hospital & Department of )
+- Tags: core, disease | n_authors: 18
+Small-cell lung cancer (SCLC) is an aggressive malignancy characterized by an immunologically cold tumor microenvironment (TME) and limited long-term therapeutic responses. Although apoptotic caspases are central mediators of programmed cell death, their role in regulating tumor immunogenicity remains poorly understood. Here, we employed spatial, single-cell and bulk transcriptomic analyses of in vitro and in vivo SCLC models, to demonstrate that SCLC cells exhibit high basal caspase activity that is, however, disconnected from their cell death commitment. Instead, caspase suppression during cytotoxic treatment markedly enhances inflammatory signalling, characterized by the activation of interferon (IFN)- and NF-{kappa}B-associated transcriptional programs and increased expression of inflammatory chemokines. Notably, disruption of mitochondrial apoptosis through BAX/BAK depletion substantially reduces cell death without abolishing inflammatory signalling, suggesting that cell death execution and inflammatory activation can be uncoupled. In autochthonous SCLC mouse models, combined caspase inhibition and cytotoxic treatment increases intratumoral T-cell abundance. Moreover, Casp9-de...
+
+### An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.01.770369
+- First: Yang, Y. E. | Last: Peng, X. L.
+- Corresponding: Xianlu Laura Peng (University of North Carolina at Chapel Hill)
+- Tags: core, disease | n_authors: 6
+Pancreatic ductal adenocarcinoma (PDAC) comprises basal-like and classical tumor subtypes and tumor-promoting (proCAF) and tumor-restraining (restCAF) subtypes of cancer-associated fibroblasts, both of them being prognostic. Each subtype gene list was derived from a single dataset, and its transferability across datasets is compromised by differences in experimental and analysis protocols. Here we curate 15 single-cell and single-nucleus RNA-seq datasets of primary PDAC, comprising 786,736 cells from 174 samples, and analyze each dataset with one workflow. We call tumor and fibroblast subtypes in every dataset, identify the genes that distinguish them, and integrate the per-dataset gene lists into master lists of the 25 most recurrent genes per subtype. In leave-one-out tests, the fibroblast master list is detected more widely and separates proCAF from restCAF better than lists derived from a single dataset, and the tumor master list improves the detection of basal-like cells and the separation of classical cells. Across 151 patients, basal-like tumors are coupled with proCAF-rich stroma, a relationship that the master lists capture and the single-dataset lists do not. This integra...
+
+### Spatially resolved host and microbial RNA profiling in FFPE tissues
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.771104
+- First: Liu, Y. | Last: Palm, N. W.
+- Corresponding: Yang Liu (Yale Medicine)
+- Tags: core | n_authors: 12
+Archived formalin-fixed, paraffin-embedded (FFPE) tissues provide an important resource for studying host-microbiome relationships, but recovering spatially resolved microbial transcripts from fixed specimens remains challenging. Here, we developed microDBiT-FFPE, a deterministic microfluidic barcoding workflow that combines bacterial cell-wall permeabilization, in situ RNA polyadenylation, oligo(dT)- and random-primed capture, and rRNA depletion to profile host and microbial RNAs within the same FFPE section. In colon tissue from gnotobiotic mice carrying a defined 22-species community, the method recovered host and bacterial transcripts at 50-{micro}m spatial resolution, showed concordant profiles across replicate sections, and yielded species-level RNA profiles broadly concordant with bulk metagenomic measurements. Gene-level maps revealed spatial heterogeneity in bacterial RNA signals and their correlations with host transcripts. Application to a dextran sulfate sodium colitis model captured differences in microbial RNA distributions and host transcriptional programs between control and treated sections. We also profiled host and microbial RNAs in two archived human colon speci...
+
+## Keyword hits: disease only (19)
+
+### Genomics of acute myeloid leukemia at diagnosis and remission
+- Nature Communications | 2026-12-04 | https://doi.org/10.1038/s41467-026-79144-x
+- First: Kai Yu | Last: Christopher S. Hourigan
+- Tags: disease | n_authors: 66
+Abstract Accurate and comprehensive genetic characterization of acute myeloid leukemia (AML) is essential for diagnosis, prognostication, and treatment selection. We report here, in 255 adults with AML enrolled in a prospective clinical protocol (NCT05224661) at 18 major cancer centers across the USA, the results of whole genome DNA-sequencing at diagnosis and post-treatment remission. Whole genome DNA-sequencing effectively recapitulates, and frequently identifies genetic alterations missed by,...
+
+### Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant
+- Nature Communications | 2026-12-04 | https://doi.org/10.1038/s41467-026-80573-x
+- First: Xuxiang Yao | Last: Kaizhe Wang
 - Tags: disease | n_authors: 12
 (no abstract in metadata)
 
-### COVID-19 Vaccination around ICI initiation and survival in lung, kidney, and melanoma
-- Nature Communications | 2026-12-03 | https://doi.org/10.1038/s41467-026-79057-9
-- First: Chen Lyu | Last: Judy Zhong
-- Tags: disease | n_authors: 5
-(no abstract in metadata)
-
-### Contact-dependent intercellular dTMP transfer sustains tumor cell proliferation
-- Nature Cancer | 2026-12-03 | https://doi.org/10.1038/s43018-026-01292-2
-- First: Mohammad A. Siddiqui | Last: Paolo Ceppi
-- Tags: disease | n_authors: 27
-(no abstract in metadata)
-
-### Repairing circles: MMEJ sustains ecDNA in cancer
-- Molecular Cell | 2026-12 | https://doi.org/10.1016/j.molcel.2026.11.001
-- First: Xiaohua Wu | Last: Xiaohua Wu
-- Tags: disease | n_authors: 1
-(no abstract in metadata)
-
-### CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis
-- Molecular Cell | 2026-12 | https://doi.org/10.1016/j.molcel.2026.11.002
-- First: Wei Li | Last: Jianjun Chen
-- Tags: disease | n_authors: 24
-(no abstract in metadata)
-
-### Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial
-- Cancer Discovery | 2026-12-03 | https://doi.org/10.1158/2159-8290.cd-26-1151
-- First: Xinghao Ai | Last: Shun Lu (Shanghai Jiao Tong University 1 Shanghai)
-- Tags: disease | n_authors: 26
-Abstract Alveltamig, a trispecific T-cell engager targeting DLL3 and CD3, shows promising efficacy in relapsed/refractory SCLC. In the randomized phase 2 trial, 60 patients received 10 or 30 mg Q2W after a 1 mg priming dose. At 9-month median follow-up, confirmed ORRs were 53.3% (10 mg) and 56.7% (30 mg). Median PFS reached 7.0 and 5.6 months, respectively. Common TRAEs (pyrexia, CRS, anemia) were manageable and reversible. Both doses demonstrated robust antitumor activity across DLL3 expression...
-
-### Transplantation of a synaptogenic astrocyte subpopulation for reconnecting respiratory neural circuitry following spinal cord injury
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.26.769131
-- First: Michel-Flutot, P. | Last: Lepore, A. C.
-- Corresponding: Angelo C Lepore (Sidney Kimmel Medical College at Thomas Jefferson University)
-- Tags: disease | n_authors: 11
-We examined transplantation of a synaptogenic astrocyte subpopulation (Type C astrocyte) as an approach to reconnect damaged respiratory circuitry after chronic spinal cord injury (SCI). Transplantation of astrocyte lineage cells is a relatively unexplored - yet potentially powerful - strategy for SCI repair. Importantly, there is growing appreciation for astrocyte heterogeneity; however, in the context of transplantation, astrocytes have to date been approached as a homogeneous population. Ther...
-
-### Genetic variants affect various properties and functions of miRNA genes
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770493
-- First: Tire, A. | Last: Galka-Marciniak, P.
-- Corresponding: Piotr Kozlowski (Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland.)
-- Tags: disease | n_authors: 10
-MicroRNA (miRNA) genes are conserved non-coding regulatory elements, yet sequence variants within these loci are commonly presumed neutral or classified as variants of uncertain significance. Here, we determined the consequences of 40 sequence variants spanning all subregions of the conserved and well-validated MIR142 and MIR205 genes, which are recurrently mutated in cancer. Using small RNA sequencing, dual-luciferase assays, and extensive computational and in-cell SHAPE-MaP structural analyses...
-
-### Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770741
-- First: CHOUDHURY, S. S. | Last: NATARAJAN, E.
-- Corresponding: ELAMATHI NATARAJAN (Biotecnika Info Labs Pvt Ltd)
-- Tags: disease | n_authors: 2
-Myeloid Cell Leukemia-1 (MCL-1) is a well-validated anti-apoptotic drug target. However, it is challenging to reliably assess the affinities of structurally diverse compounds for MCL-1. Four graph neural networks based on the common GINE encoder were investigated: ligand, ligand+protein, cross-attention and interaction-aware. Models were trained and tested using 1,617 manually selected ChEMBL Ki values for MCL-1, alongside five human MCL-1 crystal structures (5FDR, 3MK8, 6QYO, 5LOF and 4HW2; 2.1...
-
-### Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.25.769253
-- First: Rezakhani, M. | Last: Zolghadr, L.
-- Corresponding: Leila Zolghadr (Imam Khomeini International University (IKIU))
-- Tags: disease | n_authors: 2
-Background: Luminal A is the most common subtype of breast cancer, but progression of disease due to remodeling of the tumor microenvironment (TME) remains a major clinical problem. While cell adhesion dynamics is important for this progression, a major pharmacological gap is the targeting of these structural networks with high-affinity, structurally stable therapeutic agents. Thus, Integrin beta-1 (ITGB1), a key regulatory hub in the coordination of the extracellular matrix, is an attractive bu...
-
-### Optimized population-level pathway enrichment framework and comparison with patient-level approaches: application to glioblastoma
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.25.769212
-- First: Delobel, T. | Last: Ballesta, A.
-- Corresponding: Annabelle Ballesta (Institut Curie)
-- Tags: disease | n_authors: 9
-Dysregulation of intracellular regulatory networks in disease is traditionally investigated through differential expression (DE) analysis of pathological and control samples, followed by pathway enrichment analysis. Despite the availability of reliable enrichment methods, their ability to identify truly dysregulated pathways from omics datasets can still be improved. Here, we developed an optimized pathway enrichment framework to address pathway redundancy and limitations of leading enrichment a...
-
-### Computational Discovery and Evaluation of Natural Compounds Targeting Collagen-Modifying Enzymes: A Novel Therapeutic Strategy to Combat Non-Small Cell Lung Cancer
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770422
-- First: Koley, S. | Last: Durairaj, M. K.
-- Corresponding: Mohan Kumar Durairaj (SRM Institute of Science and Technology)
-- Tags: disease | n_authors: 4
-Screening and identification of small-molecule inhibitors to target collagen biosynthetic enzymes is a promising strategy to overcome extracellular matrix (ECM)-mediated chemoresistance/metastasis in non-small cell lung cancer (NSCLC). In this study, we employed computational approaches to identify potential inhibitors of collagen biosynthetic enzymes, P4HA1 and PLOD2/LH2. We modelled and validated protein structures of selected collagen-modifying enzymes, then used virtual screening, molecular ...
-
-### Organ-Specific Melanoma Adaptations Promote Immune Evasion and Reveal Site-Informed Therapeutic Strategies
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770320
-- First: Ibrahim, M. | Last: Osman, I.
-- Corresponding: Milad Ibrahim (NYU Langone Health)
-- Tags: disease | n_authors: 16
-Immunotherapy has transformed the treatment of metastatic melanoma, yet responses remain heterogeneous, even across metastatic sites within the same patient. How anatomical location shapes tumor biology and immune evasion remains poorly understood. Using spatial multi-omics profiling of 50 specimens from 43 melanoma patients, we identified conserved and site-specific adaptations across tumor, immune, stromal, and vascular compartments, with bone metastases harboring a distinctly immunosuppressiv...
-
-### Mitochondrial respiration constrains MYC-driven mammary tumourigenesis
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770046
-- First: Kossifos, M. | Last: Szabadkai, G.
-- Corresponding: Gyorgy Szabadkai (University College London)
-- Tags: disease | n_authors: 5
-Previous work has shown that mitochondrial respiration promotes tumour cell proliferation by oxidising NADH to regenerate NAD+ and enable biosynthesis1-3. Yet not all tumours sustain high expression of oxidative phosphorylation (OXPHOS) genes as they evolve. Here we show that respiration itself can limit tumour formation by triggering apoptosis, and that overcoming this constraint is required for high OXPHOS-supported proliferation. To distinguish these opposing effects of respiration, we used t...
-
-### MYC-PPRC1 axis drives ribosome biogenesis and cancer
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.01.770473
-- First: Sur, I. | Last: Taipale, J.
-- Corresponding: Jussi Taipale (Wellcome Sanger Institute)
-- Tags: disease | n_authors: 10
-MYC orchestrates diverse cellular pathways to drive malignant proliferation in more than 70% of all cancers. To identify MYC target genes critical for cancer development we systematically mutated their MYC-binding sites (E-boxes) across species. Here we show that disruption of E-boxes in Drosophila melanogaster gene Spargel (Srl) leads to stunted growth of adult flies, resembling a combination of minute Myc/ribosomal insufficiency and insulin/TOR loss phenotypes. Mutation of E-boxes in the mouse...
-
-### Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770896
-- First: Al-Quraishi, T. | Last: Al-Quraishi, T.
-- Corresponding: Tahsien Al-Quraishi (Melbourne Institute of Technology)
-- Tags: disease | n_authors: 1
-Protein language models (PLMs) are entering clinical variant-interpretation pipelines, but their accuracy is usually reported for all variants together. We tested whether PLMs detect gain-of-function (GoF) glioma drivers as well as loss-of-function (LoF) drivers, why they fail, and what this means under clinical evidence thresholds. Eleven predictors, five of them PLMs, were benchmarked on glioma drivers in six GoF and six LoF genes against gnomAD variants, with within-gene normalisation, cluste...
-
-### Modeling Tumors as Bounded, Engineered Ecological Communities as a Framework for Cancer
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.25.769158
-- First: Pienta, K. | Last: Brown, J.
-- Corresponding: Gregory A Hamilton (Johns Hopkins University School of Medicine)
-- Tags: disease | n_authors: 4
-Cancer is increasingly understood as an ecological and evolutionary process, with the tumor as an ecosystem and the patient as its planet. An ecologic model to describe and understand tumor growth in a patient can be found in prairie dog towns. Tumors generally have sharp boundaries and expand orders of magnitude more slowly than their intrinsic growth potential would allow. Within the tumor, cancer cells engineer their habitat through angiogenesis, acidification, and stromal remodeling, and aff...
-
-### Dissemination of CagA-specific CD8+ T cells from the stomach to the gut mucosa promotes H. pylori-associated colorectal carcinogenesis
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.03.768610
-- First: Engelsberger, V. | Last: Gerhard, M.
-- Corresponding: Markus Gerhard (Institute for Medical Microbiology, Immunology and Hygiene, TUM School of Medicine and Health, Technical University of Munich, 81675 Munich, Germany)
-- Tags: disease | n_authors: 18
-Helicobacter pylori (Hp) infection is the leading infectious cause of gastric cancer and also increases colorectal cancer (CRC) risk, yet how a stomach-restricted pathogen promotes tumors in a distant organ is unknown. Here, we show in CRC-prone mice that Hp-mediated intestinal tumorigenesis is largely dependent on CagA. Gastric infection elicits an oligoclonal CagA-specific CD8+ T cell response that disseminates to the gut in a microbiota-independent manner, where these clones persist even afte...
-
-### Label-free longitudinal population morphology profiling of drug response in 3D cancer models
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770942
-- First: Chandrabhasi Sindhu, S. | Last: Liu, S.
-- Corresponding: Silpa Chandrabhasi Sindhu (Centre for Health Informatics, Faculty of Medicine, Health and Human Sciences, Macquarie University, Sydney, Australia)
+### Tension TRAAKer: a chemigenetic fluorescent membrane tension reporter
+- Nature Communications | 2026-12-04 | https://doi.org/10.1038/s41467-026-79816-8
+- First: Anna V. Elleman | Last: Stephen G. Brohawn
 - Tags: disease | n_authors: 6
-Motivation: Three-dimensional (3D) cancer models provide physiologically relevant systems for studying treatmentresponse, but destructive endpoint assays provide limited information about how phenotypic responses evolve over time.Label-free brightfield (BF) microscopy enables repeated imaging of the same cultures, yet quantifying treatment-associatedmorphological heterogeneity at the population level remains challenging.Results: We developed a longitudinal population morphology-profiling framewo...
+Abstract Mechanical force transduction is essential to survival, underlying fundamental biological processes (morphogenesis, somatosensation) and driving diverse pathologies (hypertension, cancer). Exogenous forces are translated to intracellular signals through transient changes in membrane tension. Here we report the development of Tension TRAAKer, a live cell fluorescent membrane tension reporter. Tension TRAAKer is derived from the insertion of a nonconductive variant of the mechanosensitive...
 
-### Inflammatory hematopoiesis contributes to intestinal inflammation and is modulated by common therapy
-- biorxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.770946
-- First: Jiang, C. | Last: Niec, R. E.
-- Corresponding: Rachel E. Niec (Memorial Sloan Kettering Cancer Center)
-- Tags: disease | n_authors: 19
-Inflammatory diseases frequently present with manifestations across multiple organ systems and remain difficult to treat, suggesting the involvement of systemic and entrenched inflammatory programs. Crohn's disease (CD), a chronic gastrointestinal disorder with systemic involvement1,2, exemplifies these features. While mature immune cells in affected tissues have been extensively characterized3-7, whether inflammatory adaptations in immune progenitor cells contribute to CD disease pathogenesis a...
+### Inhibiting nucleotide metabolism boosts CD8 + T cell fitness and potentiates immunotherapy response
+- Science Advances | 2026-12-04 | https://doi.org/10.1126/sciadv.aeg4713
+- First: Brian G. Morreale | Last: Scott I. Abrams (Department of Immunology, Roswell Park Comprehensive Cancer Center, Buffalo, NY 14263, USA.)
+- Tags: disease | n_authors: 23
+Immune checkpoint inhibitors (ICIs) have transformed cancer therapy, yet efficacy is limited by suppressive mechanisms within the tumor microenvironment (TME). Key barriers to efficacy include exhausted CD8 + T cells and low-frequency antigen-specific CD8 + T cells. A metabolic intervention approach could concurrently overcome multiple obstacles. We previously showed that blocking a key enzyme in pyrimidine synthesis, dihydroorotate dehydrogenase (DHODH), drove myeloid-derived suppressor cell (M...
 
-### Synonymous variants alter splicing, RNA structure and miRNA binding in ALS genes
-- medrxiv | 2026-12-03 | https://doi.org/10.64898/2026.11.30.26368931
-- First: Saravanan, U. B. | Last: Sivadasan, R.
-- Corresponding: Rajeeve Sivadasan (BRIC-Rajiv Gandhi Centre for Biotechnology, Thycaud Post, Poojappura, Thiruvananthapuram - 695 014, Kerala, India)
-- Tags: disease | n_authors: 4
-Synonymous variants account for about one in five single-nucleotide variants reported in ClinVar for amyotrophic lateral sclerosis (ALS) genes, and most are classified benign without functional testing. We curated 344 synonymous variants of uncertain or conflicting significance across 21 ALS genes and scored their predicted effects on splicing, mRNA structure and microRNA binding on four prediction axes. Forty-one variants (12%) reached the medium or high tier. All three variants tested in minig...
+### Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction
+- Science Advances | 2026-12-04 | https://doi.org/10.1126/sciadv.aeh2935
+- First: Haotong Liang | Last: Ichiro Takeuchi (Department of Materials Science and Engineering, University of Maryland, College Park, MD 20742, USA.; Maryland Quantum Materials Center, Department of Physics, University of Maryland, College Park, M)
+- Tags: disease | n_authors: 11
+Autonomous science platforms that make decisions on the fly are fundamentally changing the outlook for materials development. AI-driven schemes can effectively reduce the total number of iterations needed to arrive at the best stoichiometry for desired properties or optimum synthesis parameters by substantial margins. Here, we demonstrate real-time closed-loop autonomous navigation of a multidimensional synthesis parameter space for fabricating phase-pure epitaxial films of a metastable function...
 
-### Predicting the optimal switching time for extinction therapy in cancer
-- medrxiv | 2026-12-03 | https://doi.org/10.64898/2026.12.02.26369490
-- First: Wang, W. | Last: Schrider, D. R.
-- Corresponding: Daniel R. Schrider (University of North Carolina at Chapel Hill)
-- Tags: disease | n_authors: 5
-Therapeutic resistance remains a major source of treatment failure and disease progression in cancer. Evolutionary models can help identify new vulnerabilities created as therapy changes the size and composition of a tumor. Extinction therapy seeks to exploit these vulnerabilities by applying a second treatment after an effective first treatment has reduced the cancer population to a vulnerable state, typically near its nadir. The timing of this second strike critical, but we do not know how bes...
+### Bioengineered nanovesicles potentiate CAR-T therapy in myeloma via antigen reinforcement, TIGIT blockade, and STING activation
+- Science Advances | 2026-12-04 | https://doi.org/10.1126/sciadv.aeh4394
+- First: Zhaoyun Liu | Last: Dan Ding (Frontiers Science Center for New Organic Matter, State Key Laboratory of Medicinal Chemical Biology, College of Life Sciences and Academy for Advanced Interdisciplinary Studies, Nankai University, Tia)
+- Tags: disease | n_authors: 13
+Antigen escape and T cell dysfunction limit durable responses to chimeric antigen receptor T (CAR-T) therapy in multiple myeloma. Here, we developed ST@MV BGT , a myeloma cell membrane–derived nanovesicle that displays BCMA, GPRC5D, and TIGIT while carrying the STING agonist STINGa-23. ST@MV BGT associated with CD155-positive myeloma cells, reinforced CAR-recognizable surface antigens, and modulated CD155-TIGIT inhibitory signaling, while the released STINGa-23 retained biological activity in bo...
 
-## No keyword hits (178)
+### Extracellular vesicles enable circRNA delivery via in situ biogenesis and sorting
+- Science Advances | 2026-12-04 | https://doi.org/10.1126/sciadv.aeh9672
+- First: Minchao Li | Last: Zhenhua Li (The Tenth Affiliated Hospital, Southern Medical University (Dongguan People’s Hospital), Dongguan, Guangdong 523059, China.; Guangdong Provincial Key Laboratory of Cardiac Function and Microcirculatio)
+- Tags: disease | n_authors: 9
+Extracellular vesicles (EVs) are promising vehicles for nucleic acid delivery, yet efficient delivery of circular RNA (circRNA) remains challenging due to inefficient loading and limited intracellular expression. Here, we establish an EV-based platform that enables efficient circRNA delivery via in situ biogenesis and sorting. By optimizing intracellular circularization and translation through vector design, we markedly enhance circRNA expression. By combining this with Snu13-mediated EV sorting...
 
-- Nature | Meet the moth with a magnificent moustache — November’s best science images | last: Miryam Naddaf | https://doi.org/10.1038/d41586-026-03794-6
-- Nature | Photochemical isomerization of alkyl pyridines | last: Daniele Leonori | https://doi.org/10.1038/s41586-026-11500-9
-- Nature | What is Lean? A guide to the software verifying AI maths breakthroughs | last: Kaia Glickman | https://doi.org/10.1038/d41586-026-03876-5
-- Nature | Jon Clardy obituary: virtuosic detective of natural molecules | last: Ramnik Xavier | https://doi.org/10.1038/d41586-026-03893-4
-- Nature | NIH plans sweeping preprint mandate that could transform academic publishing | last: Max Kozlov | https://doi.org/10.1038/d41586-026-03969-1
-- Nature | Internet security needs urgent ‘post-quantum’ upgrade — what you need to know | last: Davide Castelvecchi | https://doi.org/10.1038/d41586-026-03971-7
-- Science | A trove of antiviral TRIM family E3 ligases in reptiles | last: Nels C. Elde | https://doi.org/10.1126/science.adz8341
-- Science | Cooperative nickel catalysis as a unifying strategy for C(sp 2 )-C(sp 3 ) cross-electrophile coupling | last: Christo S. Sevov | https://doi.org/10.1126/science.aei5400
-- Science | A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries | last: Songyan Bai | https://doi.org/10.1126/science.aei8355
-- Science | In Science Journals | last: Mazhar Ali | https://doi.org/10.1126/science.aeo6342
-- Science | About time: Observation of time reflection at optical frequencies | last: Mordechai Segev | https://doi.org/10.1126/science.aek6411
-- Science | Inside the global, crowdsourced effort to make sense of AI’s massive Riemann proof | last: Zack Savitsky | https://doi.org/10.1126/science.aeo6775
-- Science | Unmet desire for science in policy | last: Henry Farrell | https://doi.org/10.1126/science.aen8880
-- Science | Mexico’s megadiversity under a megathreat | last: Enrique Martinez-Meyer | https://doi.org/10.1126/science.aen0271
-- Science | Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides | last: Jin-Quan Yu | https://doi.org/10.1126/science.aeh7574
-- Science | From continental exploration to global prediction: Why the future of Antarctic science relies on sustained observations and international collaboration | last: Patricia Miloslavich | https://doi.org/10.1126/science.aen4327
-- Science | Built with earth | last: Samuel Auger | https://doi.org/10.1126/science.aej3494
-- Science | Deliberate translocation of two wallaby species to Wallacea 42,000 years ago | last: Sue O’Connor | https://doi.org/10.1126/science.aeh5214
-- Science | The persistence of memory in health AI | last: Kenneth D. Mandl | https://doi.org/10.1126/science.aeh7972
-- Science | More than 20,000 journals boast dubious ‘impact factors’ | last: Alicia Gallegos | https://doi.org/10.1126/science.aeo6777
-- Science | A corticostriatal circuit updates subjective beliefs about latent task states | last: Christine M. Constantinople | https://doi.org/10.1126/science.aeh1762
-- Science | Surface-code logical operations on a superconducting quantum processor | last: Jian-Wei Pan | https://doi.org/10.1126/science.aek2102
-- Science | New Products | last:  | https://doi.org/10.1126/science.aeo6344
-- Science | A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance | last: Thomas R. Hurd | https://doi.org/10.1126/science.aei0263
-- Science | Mars’ dynamic habitability, past and present | last: R. D. Wordsworth | https://doi.org/10.1126/science.adp0865
-- Science | A universal platform for semiconducting hydrogels and circuits | last: Ting Lei | https://doi.org/10.1126/science.aec6049
-- Science | How cephalopods build big brains | last: Simon G. Sprecher | https://doi.org/10.1126/science.aen3035
-- Science | Compute-in-physics with a memristor dynamic system for combinatorial optimization | last: Can Li | https://doi.org/10.1126/science.aec3435
-- Science | Southeast Asia must tackle the roots of haze | last: Carlos Martínez-Núñez | https://doi.org/10.1126/science.aen5612
-- Science | Maintain Canada’s environmental safeguards | last: Julia K. Baum | https://doi.org/10.1126/science.aem7193
-- Science | Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia | last: Chuan-Chao Wang | https://doi.org/10.1126/science.aeb5120
-- Science | In Other Journals | last: Yevgeniya Nusinovich | https://doi.org/10.1126/science.aeo6343
-- Science | Petroseismic evidence for eruptible magma underneath Toba | last: B. J. P. Kaus | https://doi.org/10.1126/science.aeg9760
-- Science | Gaia poised to reveal a trove of giant planets | last: Daniel Clery | https://doi.org/10.1126/science.aeo6779
-- Science | University uncertainty | last: Sara Reardon | https://doi.org/10.1126/science.aeo6781
-- Science | Science must resist casting the public as passive | last: Nicolas Brard | https://doi.org/10.1126/science.aem2610
-- Science | Changing horses | last: Mark Hebblewhite | https://doi.org/10.1126/science.aeo6345
-- Science | Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex | last: Tao Chen | https://doi.org/10.1126/science.aee5904
-- Science | Superconducting qubits pass quantum computing milestone | last: Adrian Cho | https://doi.org/10.1126/science.aeo6778
-- Science | The curious cargo of Pleistocene mariners | last: Adam Brumm | https://doi.org/10.1126/science.aen0404
-- Science | One in five Rohingya refugees infected with hepatitis C | last: Piyas Biswas | https://doi.org/10.1126/science.aeo6776
-- Science | A little ignorance can make AIs more creative | last: Celina Zhao | https://doi.org/10.1126/science.aeo6780
-- Science | Snowball refrigeration of Earth’s crust mimics glacial erosion | last: R. S. Anderson | https://doi.org/10.1126/science.aed3341
-- Nature Genetics | An ancient kinase fusion resists stem rust | last: Vardis Ntoukakis | https://doi.org/10.1038/s41588-026-02867-6
-- Nature Genetics | An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat | last: Eduard Akhunov | https://doi.org/10.1038/s41588-026-02850-1
-- Nature Medicine | Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment | last: Katherine L. Anders | https://doi.org/10.1038/s41591-026-04764-1
-- Nature Medicine | Wolbachia adds to the growing evidence for dengue control | last: Robert C. Reiner | https://doi.org/10.1038/s41591-026-04767-y
-- Nature Medicine | Is medicine ready for agentic AI? | last: David Adam | https://doi.org/10.1038/s41591-026-04795-8
-- Nature Medicine | Notable advances 2026 | last: Karen O’Leary | https://doi.org/10.1038/s41591-026-04790-z
-- Nature Communications | Pressure-driven suppression of non-radiative vibrational losses enhances NIR phosphorescence in atomically precise gold clusters | last: Shuang-Quan Zang | https://doi.org/10.1038/s41467-026-80016-7
-- Nature Communications | Split inteins for generating combinatorial non-ribosomal peptide libraries | last: Helge B. Bode | https://doi.org/10.1038/s41467-026-79767-0
-- Nature Communications | Salinity shapes microbial methane potential and methane accumulation in inland lakes | last: Xiangming Tang | https://doi.org/10.1038/s41467-026-80350-w
-- Nature Communications | Persistent morbidity after Mpox: a framework for long Mpox | last: Placide Mbala Kingebeni | https://doi.org/10.1038/s41467-026-80022-9
-- Nature Communications | Quantum automated learning | last: Dong-Ling Deng | https://doi.org/10.1038/s41467-026-79780-3
-- Nature Communications | Impact of pea-based meals on the duodenal microbiome, luminal metabolite and gut hormone responses: a randomised controlled trial | last: Gary Frost | https://doi.org/10.1038/s41467-026-80177-5
-- Nature Communications | Iron-depriving hydrogel: dual action in infection control and cell protection | last: Yang Zhu | https://doi.org/10.1038/s41467-026-80119-1
-- Nature Communications | Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs | last: Zemer Gitai | https://doi.org/10.1038/s41467-026-80161-z
-- Nature Communications | Ambient synthesis of 6.2 nm large-pore 3D covalent organic frameworks | last: Genfu Zhao | https://doi.org/10.1038/s41467-026-80245-w
-- Nature Communications | Anthropogenic Tarim Oases expansion beyond hydroclimate constraints enabled prosperity of the Silk Roads | last: Fahu Chen | https://doi.org/10.1038/s41467-026-80011-y
-- Nature Communications | Flag at origin: a modular fault-tolerant preparation for CSS codes | last: David Amaro | https://doi.org/10.1038/s41467-026-79483-9
-- Nature Communications | Precision functional imaging in infants using multi-echo fMRI at 7T | last: Essa Yacoub | https://doi.org/10.1038/s41467-026-79367-y
-- Nature Communications | One-shot Pareto-optimal federated unlearning for regulation-aligned medical AI | last: Xianming Liu | https://doi.org/10.1038/s41467-026-78508-7
-- Nature Communications | The cost of efficiency in flexible neural representations | last: Christos Constantinidis | https://doi.org/10.1038/s41467-026-80079-6
-- Nature Communications | Orbital mixing as a stabilising factor in divalent scandium sandwich complexes | last: Conrad A. P. Goodwin | https://doi.org/10.1038/s41467-026-79700-5
-- Nature Communications | Universal relation between residual resistivity and A coefficient in correlated metals | last: Andrej Pustogow | https://doi.org/10.1038/s41467-026-79628-w
-- Nature Communications | Detailed characterization of the immune response to Epstein-Barr virus in multiple sclerosis and following B-cell-depleting treatment | last: Faiez Al Nimer | https://doi.org/10.1038/s41467-026-79741-w
-- Nature Communications | Realizing a long-missing uniform tiling in metal-organic frameworks via node-linker matching | last: Hoi Ri Moon | https://doi.org/10.1038/s41467-026-79603-5
-- Nature Communications | Systematic profiling of essential fungal transcriptional regulators uncovers Ezt1 as a central pathobiological and morphogenic regulator in Cryptococcus neoformans | last: Yong-Sun Bahn | https://doi.org/10.1038/s41467-026-79564-9
-- Nature Communications | Surface energy regulation of perovskite nuclei for efficient and stable BT.2020 red electroluminescence | last: Jian-Xin Tang | https://doi.org/10.1038/s41467-026-80158-8
-- Nature Communications | Blue-light-excitable NIR-II luminescence in Fe3+-activated sulfide phosphors through tailored d-p orbital hybridization | last: Zhiguo Xia | https://doi.org/10.1038/s41467-026-79756-3
-- Nature Neuroscience | Hydrocrine regulation of the brain milieu by the choroid plexus | last: Kristopher T. Kahle | https://doi.org/10.1038/s41593-026-02539-y
-- Nature Neuroscience | Maps, models and mechanisms of transmodal association hubs in the mammalian cortex | last: Laura R. Fenlon | https://doi.org/10.1038/s41593-026-02507-6
-- Cell Systems | Fluoro-changing tags based on DNA strand displacement enable highly multiplexed protein imaging | last: Xianting Ding | https://doi.org/10.1016/j.cels.2026.101789
-- Molecular Cell | Redefining the rules of engagement between chromatin and genetic variation | last: Mathieu Lupien | https://doi.org/10.1016/j.molcel.2026.11.007
-- Molecular Cell | Elemental protection against ferroptosis | last: Derek A. Pratt | https://doi.org/10.1016/j.molcel.2026.11.014
-- Molecular Cell | The elephant in the dark: Is RNA polymerase II limiting for transcription? | last: Manuel Mendoza | https://doi.org/10.1016/j.molcel.2026.11.005
-- Molecular Cell | Mechanistic insights into chromatin modulation by the “orphan” remodeler ATRX | last: Yang Liu | https://doi.org/10.1016/j.molcel.2026.09.013
-- Molecular Cell | An epigenetic program dictates MYC amplification dynamics that promote transient, extrachromosomal, and inherited genomic events | last: Johnathan R. Whetstine | https://doi.org/10.1016/j.molcel.2026.09.032
-- Molecular Cell | Ca2+ is an intracellular danger signal promoting STING activation | last: Zhengfan Jiang | https://doi.org/10.1016/j.molcel.2026.10.008
-- Molecular Cell | Structural basis for the non-canonical nucleosome remodeling by ATRX | last: Yong Chen | https://doi.org/10.1016/j.molcel.2026.10.007
-- Neuron | A precise atlas of the human subcortex | last: Andreas Horn | https://doi.org/10.1016/j.neuron.2026.11.003
-- Am J Hum Genet | Genomic medicine year in review: 2026 | last: Simona Volpi | https://doi.org/10.1016/j.ajhg.2026.11.001
-- Am J Hum Genet | Functional stratification of YWHAZ variants explains distinct neurodevelopmental disorders | last: Marco Tartaglia | https://doi.org/10.1016/j.ajhg.2026.10.001
-- Am J Hum Genet | De novo variants in the essential splicing factor gene SRSF3 cause variable developmental phenotypes | last: Frederike L. Harms | https://doi.org/10.1016/j.ajhg.2026.09.018
-- Am J Hum Genet | Population-scale genomics reveals divergent pathogenicity of variant classes across paralogous collagen IV genes | last: Daniel P. Gale | https://doi.org/10.1016/j.ajhg.2026.10.002
-- Am J Hum Genet | The genetic architecture of pentanucleotide repeat variation and disease association | last: Stephan Zuchner | https://doi.org/10.1016/j.ajhg.2026.09.017
-- Am J Hum Genet | Recurrent de novo ABI2 p.Tyr491Cys variants define a neurodevelopmental syndrome with corpus callosum hypoplasia and white matter abnormalities | last: Elliott H. Sherr | https://doi.org/10.1016/j.ajhg.2026.10.003
-- Genome Biology | The germline-restricted chromosome of passerine birds is stable but turbulent | last: Radka Reifová | https://doi.org/10.1186/s13059-026-04375-6
-- Science | Electronic DNA functions in electrochemical transistors. | last: Antonio Facchetti | https://doi.org/10.1126/science.aef6372
-- Genome Biology | Allele-specific expression reveals complex regulatory divergence underlying fruit phenotypic differences between cultivated and wild tomato species. | last: Carmen Catala | https://doi.org/10.1186/s13059-026-04279-5
-- Nature Communications | Spatiotemporal modulation of microalgae to boost biofuel generation from CO2 by the stick-to-culture strategy. | last: Jiajing Zhou | https://doi.org/10.1038/s41467-026-79326-7
-- Nature Communications | TH-positive pulmonary nerve fiber-epithelial interaction promotes adipose thermogenesis in male mice. | last: Bing Luan | https://doi.org/10.1038/s41467-026-79317-8
-- Nature Communications | Volumetric scattering microscopy. | last: Shu Jia | https://doi.org/10.1038/s41467-026-79103-6
-- Nature Communications | Support for a role of sex chromosome turnover and mitonuclear conflict in reproductive isolation in darters. | last: Rachel L Moran | https://doi.org/10.1038/s41467-026-78756-7
-- Nature Communications | Electrochemical enzyme-inspired radical cascade cyclization of polyenal enables collective total syntheses. | last: Shu-Yu Zhang | https://doi.org/10.1038/s41467-026-79193-2
-- Nature Communications | Histone lactylation-mediated chromatin dynamics facilitate maintenance of hematopoietic stem and progenitor cells and regulation of erythropoiesis. | last: Hsiang-Ying Lee | https://doi.org/10.1038/s41467-026-79314-x
-- Nature Communications | Robust perovskite lattice for durable and efficient pure-red light-emitting diodes. | last: Yu Chen | https://doi.org/10.1038/s41467-026-79295-x
-- Nature Communications | PRMT1 methylates SKP1 to inhibit the ubiquitination of pro-proliferative phosphoproteins during hepatocyte proliferation. | last: Qingzhu Sun | https://doi.org/10.1038/s41467-026-79101-8
-- Nature Communications | pH-responsive Keto-Enol tautomerism in a β-ketoenamine covalent organic framework for selective thorium(IV) capture. | last: Yanan Gao | https://doi.org/10.1038/s41467-026-79312-z
-- Nature Communications | Small-molecule targeting of kinesin-13 KIF2C enhances double-strand break DNA repair and slows down aging. | last: Elsa Logarinho | https://doi.org/10.1038/s41467-026-79165-6
-- Nature Communications | Li+-locked domain effect for breaking the temperature stability bottleneck in thermal-detection high-entropy energy storage ceramics. | last: Shan-Tao Zhang | https://doi.org/10.1038/s41467-026-79179-0
-- biorxiv | Prokaryotic homologs of the major vault protein form engineerable vault nanocapsules | last: Durrant, M. G. | https://doi.org/10.64898/2026.11.04.764334
-- biorxiv | Non-canonical metal response proteins MYMR-3 (mycotoxin and metal-responsive-3) and NUMR-1/2 function in distinct cytoplasmic and nuclear condensates | last: Choe, K. | https://doi.org/10.64898/2026.12.02.770301
-- biorxiv | Regulated Subunit Exchange Generates an Alternative RNA Polymerase II Assembly | last: Gao, N. | https://doi.org/10.64898/2026.12.02.770962
-- biorxiv | A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage | last: Thomson, N. R. | https://doi.org/10.64898/2026.12.02.770752
-- biorxiv | Rational design of a multi-antigen ChAdOx2 influenza A virus vaccine: co-expression of two neuraminidase proteins with matrix protein 1 elicits cellular and humoral immunity in mice. | last: Gilbert, S. C. | https://doi.org/10.64898/2026.11.27.769651
-- biorxiv | Conjugation machinery divergence defines F-like plasmid species | last: Williams, T. A. | https://doi.org/10.64898/2026.12.02.770823
-- biorxiv | Where Pretrained Models Fall Short: Domain-specific Deep Learning for Mitochondria and Cristae Segmentation in Volume EM | last: Pape, C. | https://doi.org/10.64898/2026.11.27.769664
-- biorxiv | Evolutionary Pressure for Alcohol Drinking Reshapes the Immune System and the Gut Microbiome | last: Melamed, E. | https://doi.org/10.64898/2026.12.01.768588
-- biorxiv | A Multiscale Agent-Based Model for Oocyte Selection during Ovarian Development | last: Audebert, C. | https://doi.org/10.64898/2026.12.01.768535
-- biorxiv | AIs sycophantic tone makes users feel smarter without becoming smarter | last: Sharot, T. | https://doi.org/10.64898/2026.12.02.770750
-- biorxiv | Pupil dynamics track monkeys' emerging distortions of probability | last: Zhou, Y. | https://doi.org/10.64898/2026.12.02.770710
-- biorxiv | The epilepsy-causing T314A mutation decouples KCNT1 from Na+, pH and voltage and renders it resistant to pore-blocking drugs | last: Rychkov, G. Y. | https://doi.org/10.64898/2026.11.25.769290
-- biorxiv | Fast and reproducible sign-flipping methods for source-level M/EEG parcel time courses | last: Gohil, C. | https://doi.org/10.64898/2026.12.02.769701
-- biorxiv | Pain-evoked neural activity scales with subjective pain across individuals | last: Buechel, C. | https://doi.org/10.64898/2026.12.02.770772
-- biorxiv | "We don't see things as they are, we see them as we are": Acute Fatigue and the Roles of Interoception, Metacognition and Reward in Observational Predictions of Exertion | last: Kubis, H.-P. | https://doi.org/10.64898/2026.11.27.769395
-- biorxiv | Associative learning reshapes the balance of striatal cell-type-specific activity during directional sensorimotor transformations | last: Howe, M. | https://doi.org/10.64898/2026.12.02.769202
-- biorxiv | Intrinsic epidermal signaling shapes early psoriasis- and atopic dermatitis-associated inflammatory trajectories in 3D human skin organoids | last: Budunova, I. | https://doi.org/10.64898/2026.12.01.770283
-- biorxiv | ZNF638 protects long neural genes from passenger retroelements | last: Douse, C. H. | https://doi.org/10.64898/2026.12.01.770484
-- biorxiv | circTmem59-tRNA-derived fragment crosstalk promotes endothelial ferroptosis via arachidonic acid metabolism in pulmonary hypertension | last: Zhu, D. | https://doi.org/10.64898/2026.12.01.770440
-- biorxiv | Wnt/β-catenin signaling regulates osteocyte dendritic architecture and intercellular connectivity | last: Yamashiro, T. | https://doi.org/10.64898/2026.12.01.770417
-- biorxiv | Aurora kinase C prevents aneuploidy by regulating abscission timing during meiosis I in mouse oocytes | last: Schindler, K. | https://doi.org/10.64898/2026.12.01.770561
-- biorxiv | Replisome-dependent co-regulation of genes and transposable elements in animals | last: Miska, E. A. | https://doi.org/10.64898/2026.11.25.769237
-- biorxiv | Sensitivity of enhancer characterization depends on promoter usage in cellulo and in vivo | last: Dougherty, J. D. | https://doi.org/10.64898/2026.12.02.770724
-- biorxiv | Transfer Learning to Task-Specific Learning: A Convolutional Neural Network for Differentiating Schizophrenia and Bipolar Disorder Using Structural MRI | last: Mamun, S. A. | https://doi.org/10.64898/2026.11.25.769207
-- biorxiv | Ageing preserves low-dimensional brain organisation while reshaping its dynamics during auditory recognition | last: Bonetti, L. | https://doi.org/10.64898/2026.12.02.770832
-- biorxiv | Resting-state functional connectivity in naturalistic psychedelic users | last: Bola, M. | https://doi.org/10.64898/2026.12.02.770749
-- biorxiv | Dissociated neural tracking of visual and linguistic features during sign language processing | last: Kuhn, J. | https://doi.org/10.64898/2026.12.02.770002
-- biorxiv | Aging Hallmarks links transcriptomic aging with blood biomarkers and population disease patterns | last: Furman, D. | https://doi.org/10.64898/2026.12.02.770964
-- biorxiv | Freezing-Point: An adaptive open-source software for automated quantification of freezing behavior | last: Courtand, G. | https://doi.org/10.64898/2026.12.02.770489
-- biorxiv | Cell type-specific optogenetic ground truth for the LFP aperiodic exponent as a marker of cortical inhibition | last: Sardaripour, A. | https://doi.org/10.64898/2026.12.01.770564
-- biorxiv | Functional Redundancy in DNA Interstrand Crosslink Repair Revealed by FAN1-SNM1A Double Knockout Mice | last: Smogorzewska, A. | https://doi.org/10.64898/2026.12.01.770544
-- biorxiv | Layer-specific origins of alpha oscillations in macaque inferior temporal cortex informed by oscillatory phase | last: Kajikawa, Y. | https://doi.org/10.64898/2026.12.02.770917
-- biorxiv | Age-related decline in gravity perception does not impair movement optimization | last: Gaveau, J. | https://doi.org/10.64898/2026.12.02.770825
-- biorxiv | High Performance Calcium Biosensors with Reduced Size, Ligand Stoichiometry and Protein Binding | last: Griesbeck, O. | https://doi.org/10.64898/2026.12.02.770795
-- biorxiv | Timing determines whether subthalamic stimulation is disease-modifying in a synucleinopathy rat model of Parkinson disease | last: Volkmann, J. | https://doi.org/10.64898/2026.12.02.770918
-- biorxiv | Nonlinear frequency mixing as a mechanism for the generation of infra-slow oscillations in coupled neural mass models | last: Ruffini, G. | https://doi.org/10.64898/2026.12.02.770783
-- biorxiv | Cortical representation of paretic leg muscles and flexion-extension patterns of muscle co-excitation during walking: A motor mapping pilot study | last: Kautz, S. A. | https://doi.org/10.64898/2026.12.02.770855
-- biorxiv | Activation of the Human Sweet Taste Receptor by a Sweet Protein | last: Fitzpatrick, A. W. | https://doi.org/10.64898/2026.12.02.770574
-- biorxiv | NLRP6 controls West Nile virus infection in mice | last: WANG, P. | https://doi.org/10.64898/2026.12.02.770830
-- biorxiv | Mycobacterium tuberculosis drives Nod2-dependent licensing of the inflammasome during Aspergillus fumigatus coinfection | last: Armstrong-James, D. | https://doi.org/10.64898/2026.12.02.770815
-- biorxiv | Transient association of the microtubule-branching factor augmin with the Retromer-demarcated endosomal retrieval subdomain | last: Cullen, P. J. | https://doi.org/10.64898/2026.12.01.770515
-- biorxiv | Taxonomically restricted genes in the New World screwworm as candidate species-specific control targets | last: Kaufman, P. E. | https://doi.org/10.64898/2026.12.02.770926
-- biorxiv | Predicting T Cell Function Beyond the Transcriptome | last: Zou, J. | https://doi.org/10.64898/2026.12.02.770971
-- biorxiv | AgroDock: a cross-model docking platform uniting universal physical arbitration with agricultural target interaction prediction | last: Feng, J. | https://doi.org/10.64898/2026.12.02.770827
-- biorxiv | KOBE: an integrated toolkit for evolutionary genomics analysis on multi-species A-to-I RNA editomes | last: Duan, Y. | https://doi.org/10.64898/2026.12.02.770983
-- biorxiv | LAUGH-Claw: An Auditable LLM-Agent Workflow for High-Throughput D-Peptide Candidate Prioritization through a Stereochemistry-Aware Pseudo-Mirror Framework | last: Shuai, J. | https://doi.org/10.64898/2026.12.02.770961
-- biorxiv | Habit, not knowledge: LLMs fall back on a protein's typical direction when recalling signed regulatory interactions | last: Khan, F. F. | https://doi.org/10.64898/2026.12.02.770745
-- biorxiv | Circadian oscillator interactions can generate multi-day behavioral rhythms | last: Myung, J. | https://doi.org/10.64898/2026.12.03.771034
-- biorxiv | Cellular thermometry constrains thermal contributions to sub-terahertz irradiation-enhanced axon elongation | last: Konishi, Y. | https://doi.org/10.64898/2026.12.03.771043
-- biorxiv | The geometry of the human structural connectome ages later than its magnitude | last: Walz, R. | https://doi.org/10.64898/2026.12.03.771033
-- biorxiv | Silent vocal tract mimicry during emotional voice perception | last: Grandjean, D. | https://doi.org/10.64898/2026.12.03.771030
-- biorxiv | Prosaposin differentially modulates lipid metabolism of striatal and non-striatal D1R-expressing neurons and regulates L-DOPA responses and dyskinesia | last: Svenningsson, P. | https://doi.org/10.64898/2026.12.02.770959
-- biorxiv | Hypoxia Induces Neuronal Cell Death via Mitochondrial Damage and Calcium Dysregulation | last: Kumar, A. | https://doi.org/10.64898/2026.12.03.771022
-- biorxiv | Infraslow dynamics track subjective experience during NREM sleep | last: Bernardi, G. | https://doi.org/10.64898/2026.12.03.771009
-- biorxiv | Autoregressive Generation of Dendritic Morphologies with a Transformer | last: Kobayashi, T. | https://doi.org/10.64898/2026.12.02.770362
-- biorxiv | Sleep disruption lowers the threshold for aggression by weakening serotonergic restraint of the lateral septum | last: Eshel, N. | https://doi.org/10.64898/2026.12.02.770870
-- biorxiv | Cocaine's Modulation of the Default Mode Network and its Interactions. | last: Colon-Perez, L. | https://doi.org/10.64898/2026.12.02.770923
-- biorxiv | Sounds entrain non-specific parietal and frontal cortex dynamics both in wakefulness and sleep | last: Bathellier, B. | https://doi.org/10.64898/2026.12.02.770820
-- biorxiv | Chronic intermittent low-dose 1P-LSD treatment produces selective improvements in motor and cognitive function in aged mice | last: Sumien, N. | https://doi.org/10.64898/2026.12.01.770587
-- biorxiv | An improved atlas-guided parcellation framework for individualized, functionally homogeneous brain atlases | last: Zhou, C. | https://doi.org/10.64898/2026.12.02.770811
-- biorxiv | Testing causes prediction errors that expand hippocampal representations | last: Verguts, T. | https://doi.org/10.64898/2026.12.02.770731
-- biorxiv | Human vagus nerve stimulation locked to sleep slow oscillations improves memory | last: Born, J. | https://doi.org/10.64898/2026.11.25.769271
-- biorxiv | A dendritic, biophysical substrate for gamma-generating circuitry to control the gain of layer 5 pyramidal neurons | last: Kopell, N. J. | https://doi.org/10.64898/2026.12.02.770851
-- biorxiv | CLIPer: Contrastive Learning for Disordered Linker Prediction and Discrimination from Other Disordered Regions | last: Wang, K. | https://doi.org/10.64898/2026.12.02.770943
-- biorxiv | Circling behavior and dopaminergic neurodegeneration in the Tshr-hyt mouse: an advantageous model for Parkinsons disease research | last: Walters, E. | https://doi.org/10.64898/2026.12.03.768667
-- biorxiv | One lesion, two geographies: thinning and loss of folding map different subfields in hippocampal sclerosis | last: Walz, R. | https://doi.org/10.64898/2026.12.03.770997
-- biorxiv | Motor-unit organization of the pelvic organs during voiding | last: Samineni, V. K. | https://doi.org/10.64898/2026.12.02.770951
-- biorxiv | System-specific effective connectivity in human cortico-habenular-monoaminergic circuits at rest | last: Soriano-Mas, C. | https://doi.org/10.64898/2026.12.03.771046
-- biorxiv | Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions | last: Ostrov, D. A. | https://doi.org/10.64898/2026.12.03.770993
-- biorxiv | The voxels fell in synchronicity with the score: The neural basis of parasocial relationships | last: Andrews, T. | https://doi.org/10.64898/2026.12.01.770442
-- medrxiv | Flicker-induced cortical excitability and visual discomfort in photosensitive epilepsy: a prospective EEG study | last: Imbach, L. | https://doi.org/10.64898/2026.12.01.26369285
-- medrxiv | PMS2CL n.1183_1186del arose more than 2200 years ago, is a common founder variant in the Ashkenazi Jewish population, and is not disease-associated | last: Foulkes, W. D. | https://doi.org/10.64898/2026.12.01.26369336
-- medrxiv | Plasma pTau217 predicts cognitive decline in de novo Parkinson's disease | last: Morris, H. R. | https://doi.org/10.64898/2026.12.01.26369396
-- medrxiv | Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms | last: Alzheimer's Disease Neuroimaging Initiative, | https://doi.org/10.64898/2026.12.01.26369435
-- medrxiv | Automated kinematic scoring of tool-use pantomime gestures in limb apraxia | last: Michaels, J. A. | https://doi.org/10.64898/2026.12.01.26369437
-- medrxiv | The phenotypic evidence used for rare disease gene identification varies with patient healthcare setting | last: Hoehndorf, R. | https://doi.org/10.64898/2026.12.02.26369463
-- medrxiv | Evaluating the robustness of five upper-limb endpoints in the HOPE-3 Duchenne muscular dystrophy trial: a census of 913 re-analyses | last: Garis, B. | https://doi.org/10.64898/2026.12.01.26369394
+### Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome
+- Science Advances | 2026-12-04 | https://doi.org/10.1126/sciadv.aef2120
+- First: Cindy Arias Pinto | Last: Adam Ben-Shem (Université de Strasbourg, IGBMC UMR 7104 UMR-S 1258, F-67400 Illkirch, France.; CNRS, UMR 7104, F-67400 Illkirch, France.; Inserm, UMR-S 1258, F-67400 Illkirch, France.; Equipe labellisée Ligue Contre)
+- Tags: disease | n_authors: 13
+SWI/SNF (SWItch/Sucrose Non-Fermentable) remodelers apply adenosine 5′-triphosphate (ATP) hydrolysis to slide nucleosomes. Noncanonical BAF (ncBAF) differs from other SWI/SNFs. Its structure and sliding mechanism are unknown. We solved the structure of endogenous ncBAF bound to nucleosome. The adenosine triphosphatase motor progresses from a proximal position where it strongly binds nucleosome DNA, to a distal position where interaction with the nucleosome is maintained only by an arginine ancho...
+
+### Genomic landscape and preclinical therapeutic insights from the NCI’s Patient-Derived Cancer Models Repository
+- Nature Cancer | 2026-12-04 | https://doi.org/10.1038/s43018-026-01248-6
+- First: Biswajit Das | Last: NCI Patient-Derived Models Repository
+- Tags: disease | n_authors: 32
+Abstract Patient-derived xenografts (PDXs), organoids (PDOrgs) and cells (PDCs) are powerful tools for translational cancer research. The National Cancer Institute’s Patient-Derived Models Repository is introduced as a unique public resource for preclinical models generated from a broad array of solid tumors, including treatment-naive, primary, metastatic, rare and pediatric cancers. Each model is annotated with genomic data and clinical information about the originating clinical tumor sample ( ...
+
+### Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD
+- Nature Neuroscience | 2026-12-04 | https://doi.org/10.1038/s41593-026-02516-5
+- First: Ju Gao | Last: Xinglong Wang
+- Tags: disease | n_authors: 15
+Abstract TAR-DNA binding protein 43 (TDP-43) proteinopathies are neurodegenerative diseases, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), defined by the cytoplasmic accumulation of hyperphosphorylated TDP-43 aggregates. TDP-43 interacts with proteins involved in translation, but the pathogenic relevance of this is unclear. In this study, we found reduced TDP-43-translation protein interaction in spinal cord tissue from individuals with ALS and FTD and in cells...
+
+### Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma
+- Cancer Cell | 2026-12 | https://doi.org/10.1016/j.ccell.2026.11.005
+- First: Matthew Zatzman | Last: Helena A. Yu
+- Tags: disease | n_authors: 22
+(no abstract in metadata)
+
+### MAPKing lineage plasticity in EGFR-targeted therapy of lung cancer
+- Cancer Cell | 2026-12 | https://doi.org/10.1016/j.ccell.2026.11.002
+- First: Xinyuan Tong | Last: Hongbin Ji
+- Tags: disease | n_authors: 2
+(no abstract in metadata)
+
+### Myeloid proton channel Hv1 regulates neuroimmune signaling in glioma through STING
+- Neuron | 2026-12 | https://doi.org/10.1016/j.neuron.2026.11.009
+- First: Jiaying Zheng | Last: Long-Jun Wu
+- Tags: disease | n_authors: 18
+(no abstract in metadata)
+
+### Molecularly targeted fluorescent probes for IDH1-mutant glioma imaging
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.01.770704
+- First: Yang, R. | Last: Gibbs, S. L.
+- Corresponding: Summer L Gibbs (Oregon Health & Science University)
+- Tags: disease | n_authors: 10
+Low grade gliomas (LGGs) are central nervous system tumors that arise most commonly in young patients, typically in the second to fourth decade of life. Despite LGGs indolent growth and favorable histology, these tumors invariably undergo malignant transformation leading to early mortality if left untreated. LGGs are often managed surgically, where a gross total resection (GTR) can have an enormous impact on patients trajectory, adding decades of life and minimizing neurological morbidities. How...
+
+### Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.01.770600
+- First: Huang, G. | Last: Faridi, P.
+- Corresponding: Pouya Faridi (Department of Medicine, School of Clinical Sciences, Monash University; Clayton, VIC 3168, Australia; Centre for Cancer Research, Hudson Institute of Medical Re)
+- Tags: disease | n_authors: 13
+Children and adolescents with metastatic or relapsed Ewing sarcoma have few effective treatment options, and the low somatic mutational burden of this cancer limits conventional neoantigen-directed immunotherapy. Whether other HLA-presented peptides are recurrently displayed in patient tumours, and whether they are immunogenic, has remained unclear. We profiled HLA class I peptides from seven Ewing sarcoma cell lines, with and without interferon-{gamma}, and from 20 tumour specimens from 18 paed...
+
+### Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770743
+- First: Hunter, D. I. | Last: Pogue, B.
+- Corresponding: David I Hunter (Dartmouth College)
+- Tags: disease | n_authors: 7
+Ultra-high dose rate (UHDR) radiotherapy induces a "FLASH effect" characterized by normal tissue sparing and unchanged tumoricidal effects. A significant area of investigation into the mechanism of FLASH sparing has focused on oxygen consumption, a phenomenon characterized by acute decreases in tissue oxygen tension immediately following UHDR deliveries. The present study evaluated post-irradiation reoxygenation trends immediately following the UHDR-induced drop in partial pressure of oxygen (pO...
+
+### Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.770757
+- First: Duran, I. I. | Last: Tuncbag, N.
+- Corresponding: Nurcan Tuncbag (Koc University)
+- Tags: disease | n_authors: 3
+Tumors with heterogeneous mutation profiles can perturb similar pathways, presenting a challenge for patient stratification. Existing network-based approaches typically represent tumors as feature vectors over a shared reference network, while direct comparisons of tumor-specific networks are constrained by limited overlap in their constituent proteins and interactions. Here, we introduce a framework that compares tumor-specific networks through graph-level embeddings. Tumor-specific networks ar...
+
+### Platelet multiomics defines a RUNX1 dysfunction signature that informs variant interpretation in familial platelet disorder
+- biorxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.03.770937
+- First: Menezes, A. C. | Last: Liu, P. P.
+- Corresponding: Paul P. Liu (National Human Genome Research Institute, National Institutes of Health)
+- Tags: disease | n_authors: 12
+Familial platelet disorder with associated myeloid malignancy (FPDMM, or RUNX1-FPD) is caused by germline RUNX1 variants and characterized by thrombocytopenia, platelet dysfunction, and leukemia predisposition. The molecular basis of platelet dysfunction is incompletely defined, and interpreting RUNX1 variants of uncertain significance (VUS) remains challenging. We profiled purified platelets from 41 individuals with germline RUNX1 variants (28 families) and 11 controls by RNA sequencing and qua...
+
+### Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer
+- medrxiv | 2026-12-04 | https://doi.org/10.64898/2026.12.02.26369469
+- First: van der Plas-Krijgsman, W. G. | Last: Portielje, J. E. A.
+- Corresponding: Julia N Wolbink (Leiden University Medical Center)
+- Tags: disease | n_authors: 15
+Background Older patients with cancer are at risk of experiencing severe chemotherapy-related toxicity. The Cancer and Aging Research Group (CARG) toxicity tool was developed in the United States to predict grade [≥]3 chemotoxicity in older adults. The aim of this study was to validate the CARG toxicity tool in a Dutch cohort of older patients treated with chemotherapy. Methods Patients aged [≥]70 years with a solid tumor and scheduled for chemotherapy were included between December 2015 and Aug...
+
+## No keyword hits (136)
+
+- Nature | The suns of Jupiter | last: J. L. Rifkin | https://doi.org/10.1038/d41586-026-03526-w
+- Nature | Admire another researcher’s work? Tell them about it | last: Madeleine Pownall | https://doi.org/10.1038/d41586-026-02668-1
+- Nature | ‘Exciting times’: stem-cell treatments for heart failure show promise | last: Rachel Fieldhouse | https://doi.org/10.1038/d41586-026-03930-2
+- Nature | What’s going on with AI and Internet encryption? | last: Davide Castelvecchi | https://doi.org/10.1038/d41586-026-03989-x
+- Nature | ‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures? | last: Xiaoying You | https://doi.org/10.1038/d41586-026-03759-9
+- Nature | I told ChatGPT to ‘continue’ — it went too far | last: Ying Zhao | https://doi.org/10.1038/d41586-026-02714-y
+- Nature | What the world’s biggest AI research conference reveals about the future of the field | last: Elizabeth Gibney | https://doi.org/10.1038/d41586-026-02726-8
+- Nature | A rare runaway pulsar hurtles away from home | last:  | https://doi.org/10.1038/d41586-026-03915-1
+- Nature | The super El Niño is peaking — forecasts for 2027 are ominous | last: James Dinneen | https://doi.org/10.1038/d41586-026-03976-2
+- Nature | Why AI alone can’t end language inequality in science | last: Tatsuya Amano | https://doi.org/10.1038/d41586-026-03959-3
+- Cell | Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres | last: Ting Wang | https://doi.org/10.1016/j.cell.2026.11.010
+- Cell | PSTK governs redox-sensitive forms of cell death | last: Marcus Conrad | https://doi.org/10.1016/j.cell.2026.11.013
+- Nature Methods | Multiplexed pan-soluble ligandome assaying via OASIS | last: Prashant Mali | https://doi.org/10.1038/s41592-026-03329-x
+- Nature Methods | Closeup on somatic variation | last: Lin Tang | https://doi.org/10.1038/s41592-026-03403-4
+- Nature Methods | The thirteen-lined ground squirrel | last: Benjamin S. Sajdak | https://doi.org/10.1038/s41592-026-03333-1
+- Nature Methods | Flipping the cell’s circuit breakers | last: Michael Eisenstein | https://doi.org/10.1038/s41592-026-03367-5
+- Nature Methods | Behavioral analysis with foundation models | last: Nina Vogt | https://doi.org/10.1038/s41592-026-03402-5
+- Nature Methods | Next-generation enzymes for genome engineering | last: Rosie Bunton-Stasyshyn | https://doi.org/10.1038/s41592-026-03397-z
+- Nature Methods | Scientists should still avoid red–green | last: Helena Klara Jambor | https://doi.org/10.1038/s41592-026-03362-w
+- Nature Methods | Event2Flow: scalable imaging of peripheral and cerebral hemodynamics with event-based vision sensors | last: Daniel Razansky | https://doi.org/10.1038/s41592-026-03344-y
+- Nature Methods | AI-designed whole genomes | last: Aparna Anantharaman | https://doi.org/10.1038/s41592-026-03400-7
+- Nature Methods | Dynamic cell perturbations at the flick of a switch | last: Barbara Di Ventura | https://doi.org/10.1038/s41592-026-03339-9
+- Nature Methods | New detectors for biological microscopy | last: Fariha Rahman | https://doi.org/10.1038/s41592-026-03398-y
+- Nature Methods | Method of the Year 2026: genome-scale cell perturbation | last:  | https://doi.org/10.1038/s41592-026-03414-1
+- Nature Methods | Widening the range of causal perturbation with human 3D microphysiological systems | last: Anne Beghin | https://doi.org/10.1038/s41592-026-03334-0
+- Nature Methods | Virtual cells need causal data worlds to explore | last: Hani Goodarzi | https://doi.org/10.1038/s41592-026-03356-8
+- Nature Methods | Every architecture is an assumption about the world | last: Min Xu | https://doi.org/10.1038/s41592-026-03372-8
+- Nature Methods | Machine learning for ecology | last: Allison Doerr | https://doi.org/10.1038/s41592-026-03399-x
+- Nature Methods | Three axes for functional genomics | last: Jonathan S. Weissman | https://doi.org/10.1038/s41592-026-03374-6
+- Nature Methods | Decoding molecular and cellular underpinnings of macroscopic spatial brain phenotypes with ZOOM | last: Yanrong Zheng | https://doi.org/10.1038/s41592-026-03348-8
+- Nature Methods | Simulating the cell: from prediction to planning | last: Charlotte Bunne | https://doi.org/10.1038/s41592-026-03359-5
+- Nature Methods | Linking omics with mechanics | last: Madhura Mukhopadhyay | https://doi.org/10.1038/s41592-026-03401-6
+- Nature Medicine | Post-CAR T enterocolitis and the risks of living drugs | last: Hermann Einsele | https://doi.org/10.1038/s41591-026-04769-w
+- Nature Medicine | Don’t leave public health leaders isolated and exposed | last: Olusimbo Ige | https://doi.org/10.1038/s41591-026-04778-9
+- Nature Communications | A heterotrimeric DEG/ENaC channel with a single peptide binding site gated by the endogenous wound signal Vulnusin | last: Shengjie Feng | https://doi.org/10.1038/s41467-026-78780-7
+- Nature Communications | The hippocampus supports interpolation into new states during category abstraction | last: Stephanie Theves | https://doi.org/10.1038/s41467-026-78950-7
+- Nature Communications | Continuous production of cultivated fish biomass using a bovine plasma-derived serum substitute | last: Changhu Xue | https://doi.org/10.1038/s41467-026-79863-1
+- Nature Communications | Axial multiplexed excitation for simultaneous high-speed and high-contrast 3D imaging in laser-scanning microscopy | last: Kenneth K. Y. Wong | https://doi.org/10.1038/s41467-026-80294-1
+- Nature Communications | Coupled phase transitions in crystalline solids with extreme chemical disorder | last: Srimanta Middey | https://doi.org/10.1038/s41467-026-79763-4
+- Nature Communications | Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter | last: Daniele Dini | https://doi.org/10.1038/s41467-026-78737-w
+- Nature Communications | Achieving ultralong organic phosphorescence via doublet radical cation-enhanced intersystem crossing | last: Ben Zhong Tang | https://doi.org/10.1038/s41467-026-80305-1
+- Nature Communications | High-fidelity generalizable light-field reconstruction of biological dynamics with physics-informed meta neural representation | last: Peng Fei | https://doi.org/10.1038/s41467-026-80228-x
+- Nature Communications | Diel rhythms shape marine viral community structure and activity across the host domains of life | last: Shengwei Hou | https://doi.org/10.1038/s41467-026-79724-x
+- Nature Communications | Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries | last: Weidong Zhou | https://doi.org/10.1038/s41467-026-79864-0
+- Nature Communications | Spin injection into few-layer superconducting NbSe2 with micrometre relaxation lengths | last: Barbaros Özyilmaz | https://doi.org/10.1038/s41467-026-79989-2
+- Nature Communications | Microbiome-based assessment of pathogen diversity and ecological drivers in Asian longhorned ticks | last: Wei Liu | https://doi.org/10.1038/s41467-026-79736-7
+- Nature Communications | Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2 | last: Kai-Qiang Lin | https://doi.org/10.1038/s41467-026-80147-x
+- Nature Communications | Genome-wide mapping of transcription factor/DNA interactions reveals quantitative constraints on transcriptional regulation | last: Gregory T. Reeves | https://doi.org/10.1038/s41467-026-79396-7
+- Nature Communications | Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei | last: R. Yokoyama | https://doi.org/10.1038/s41467-026-79731-y
+- Nature Communications | Geometry supports aligned language representations for speaking and listening in hippocampal neurons | last: Benjamin Y. Hayden | https://doi.org/10.1038/s41467-026-79792-z
+- Nature Communications | Model-guided discovery of bat coronaviruses and paramyxoviruses in contemporary natural history collections | last: Daniel J. Becker | https://doi.org/10.1038/s41467-026-78789-y
+- Nature Communications | Anharmonic effect enables ultrafast ion transport in 2D niobate perovskites | last: Kai-Ge Zhou | https://doi.org/10.1038/s41467-026-79506-5
+- Nature Communications | The dsRNA-proximal proteome during SARS-CoV-2 infection | last: V. Narry Kim | https://doi.org/10.1038/s41467-026-79925-4
+- Nature Communications | First-order polarization process as an alternative to antiferroelectricity | last: Philippe Ghosez | https://doi.org/10.1038/s41467-026-79545-y
+- Nature Communications | Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks | last: Hongming Wang | https://doi.org/10.1038/s41467-026-80217-0
+- Nature Communications | Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107 | last: Filip Van Petegem | https://doi.org/10.1038/s41467-026-80085-8
+- Nature Communications | Hydration–dehydration cycles drive compartment dynamics in minimal protocells | last: Nicola De Franceschi | https://doi.org/10.1038/s41467-026-80039-0
+- Nature Communications | Helical charge distribution at the transmembrane-luminal interface determines subcellular localization | last: Gerardo Z. Lederkremer | https://doi.org/10.1038/s41467-026-79773-2
+- Nature Communications | A pillar[5]arene-based unidirectional rotary molecular motor | last: Guang-Jian Mei | https://doi.org/10.1038/s41467-026-79844-4
+- Nature Communications | Genomic surveillance of Andes virus uncovers hidden diversity in Chile | last: Felipe Vargas | https://doi.org/10.1038/s41467-026-79453-1
+- Nature Communications | Tuning interlayer and intralayer interactions between zero‑dimensional building units to construct high‑porosity metal-organic frameworks | last: Jiangfeng Yang | https://doi.org/10.1038/s41467-026-80241-0
+- Nature Communications | pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery | last: Modesto Orozco | https://doi.org/10.1038/s41467-026-80221-4
+- Science Advances | A spectra-based framework for fingerprinting grain boundaries | last: Garritt J. Tucker | https://doi.org/10.1126/sciadv.aeh5862
+- Science Advances | Entanglement distillation rates exceeding the direct transmission bound | last: Geoff J. Pryde | https://doi.org/10.1126/sciadv.aeh0530
+- Science Advances | Giant spontaneous Kerr effect and its self-doping dependence in altermagnetic MnTe | last: Jing Xia | https://doi.org/10.1126/sciadv.aei5386
+- Science Advances | Spin liquids in spin-1 pyrochlore magnets: Nematic Coulomb phase, intrinsic spin glass, and its realization in NaCaNi 2 F 7 | last: Nic Shannon | https://doi.org/10.1126/sciadv.aec1947
+- Science Advances | Focused ultrasound–driven fiber robot for endoluminal intervention and targeted therapy | last: Guang-Zhong Yang | https://doi.org/10.1126/sciadv.aeh4545
+- Science Advances | Room-temperature continuous-wave polariton lasing in two-dimensional tin-halide perovskites | last: Yong Sheng Zhao | https://doi.org/10.1126/sciadv.aeg1494
+- Science Advances | Nanoscale interfaces suppress fatigue damage in mineralized tissues | last: Ottman A. Tertuliano | https://doi.org/10.1126/sciadv.aed1843
+- Science Advances | Nicotinic signaling drives silent synapse maturation in the developing prefrontal cortex | last: Won Chan Oh | https://doi.org/10.1126/sciadv.aed4947
+- Science Advances | Circuit compression for 2D quantum dynamics | last: Juan Carrasquilla | https://doi.org/10.1126/sciadv.aed8045
+- Science Advances | Latitude-constrained low- 18 O magmatism links plate motion to Earth’s hydrosphere-lithosphere cycle | last: Zhi-Qin Xu | https://doi.org/10.1126/sciadv.aeg2420
+- Science Advances | Subcellularly compartmentalized tau tubulin kinase signaling at the axon initial segment | last: Yudong Gao | https://doi.org/10.1126/sciadv.aej0510
+- Science Advances | Intrinsically rigid polymeric membranes enhance crude oil fractionation | last: Zhikao Li | https://doi.org/10.1126/sciadv.aed2225
+- Science Advances | Insight into stigma longevity: The impact of FERONIA-mediated signaling on papilla cell senescence | last: Chen Liu | https://doi.org/10.1126/sciadv.aef3505
+- Science Advances | Extracellular ATP/P2X7R signaling drives early neuroinflammation and neuronal hyperexcitability in an Alzheimer’s disease mouse model | last: Paola Pizzo | https://doi.org/10.1126/sciadv.aee7174
+- Science Advances | A structure-trace framework for identifying neuromorphic computing advantages | last: James B. Aimone | https://doi.org/10.1126/sciadv.aej6790
+- Science Advances | Interfacial engineering boosts ionic conductivity of biphasic polyelectrolyte elastomer by 5 × 10 5 times | last: Chuan Fei Guo | https://doi.org/10.1126/sciadv.aei6092
+- Science Advances | Nanosecond magnetic dynamics–enabled integration of neuron and dendrite functions in single VC-MTJ device for spiking neural networks | last: Kang L. Wang | https://doi.org/10.1126/sciadv.aej3160
+- Science Advances | Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice | last: Mark S. Ansorge | https://doi.org/10.1126/sciadv.ady5506
+- Science Advances | Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise | last: Sergio Fagherazzi | https://doi.org/10.1126/sciadv.aee1203
+- Science Advances | Anticipatory discovery of entry inhibitors against emerging viruses guided by viral phylogeny | last: Rafael Sanjuán | https://doi.org/10.1126/sciadv.aej0992
+- Science Advances | UV durability in perovskite solar cells via charge transfer from embedded inorganic phase | last: Joseph M. Luther | https://doi.org/10.1126/sciadv.aei4817
+- Science Advances | Morphing flight beyond miniature drones | last: Haiyan Hu | https://doi.org/10.1126/sciadv.aek4545
+- Science Advances | Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush | last: Benjamin Gilbert | https://doi.org/10.1126/sciadv.aei2100
+- Science Advances | Revealing overlooked electrostatic interactions in polyamide nanofiltration membranes at ultrahigh salinity | last: Menachem Elimelech | https://doi.org/10.1126/sciadv.aei5702
+- Science Advances | Aqueous anodic chemistry for alkaline vanadate redox flow batteries | last: Dongyuan Zhao | https://doi.org/10.1126/sciadv.aei4547
+- Science Advances | Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes | last: Shuguang Tan | https://doi.org/10.1126/sciadv.aei4559
+- Science Advances | Piezomagnetic transport in van der Waals noncoplanar antiferromagnets | last: Toshiya Ideue | https://doi.org/10.1126/sciadv.aeg1020
+- Science Advances | Paleoproterozoic continental breakup triggered REE-rich Mt. Weld carbonatite magmatism | last: Artur P. Deditius | https://doi.org/10.1126/sciadv.aeh6184
+- Science Advances | Differential requirements of predicted hMIC60 domains for MICOS assembly and mitochondrial function | last: Joseph T. Opferman | https://doi.org/10.1126/sciadv.aeh6502
+- Science Advances | Torque-optimized body morphing enables rapid surface to underwater diving in whirligig beetles | last: Chris Roh | https://doi.org/10.1126/sciadv.aej2284
+- Science Advances | Wind-driven abiotic piezocatalytic CO 2 conversion on desert sands | last: Mengye Wang | https://doi.org/10.1126/sciadv.aem1977
+- Cancer Cell | Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC | last: John V. Heymach | https://doi.org/10.1016/j.ccell.2026.11.008
+- Neuron | Neurobiology of host defense: How the nervous system detects and responds to peripheral infection | last: Isaac M. Chiu | https://doi.org/10.1016/j.neuron.2026.11.007
+- Genome Biology | Active learning enables evolutionary discovery and characterization of fungal transcriptional activators. | last: Patrick M Shih | https://doi.org/10.1186/s13059-026-04269-7
+- Nature Communications | A distinct class of conjugative megaplasmids is associated with prophages in distantly related bacterial lineages. | last: LinXing Chen | https://doi.org/10.1038/s41467-026-79223-z
+- Nature Communications | State space models naturally produce time cell and oscillatory behaviors and scale to abstract cognitive functions. | last: Wei D Lu | https://doi.org/10.1038/s41467-026-79286-y
+- Nature Communications | Efficient and stable inverted RGB quantum-dot-electrolyte LEDs for active-matrix displays. | last: Chuan Liu | https://doi.org/10.1038/s41467-026-79228-8
+- Nature Communications | An NLR protein with two distinct LRR domains mediates resistance to wheat powdery mildew. | last: Huanhuan Li | https://doi.org/10.1038/s41467-026-79327-6
+- Nature Communications | Circadian regulation of pancreatic islet function and the transcriptome by glucocorticoid signaling. | last: Aleksey V Matveyenko | https://doi.org/10.1038/s41467-026-79151-y
+- Nature Communications | Population-resolved single-emitter spectroscopy. | last: Moungi G Bawendi | https://doi.org/10.1038/s41467-026-78155-y
+- Nature Communications | The Genome Atlas of 1,020 Probands and 409 Unaffected Parents Decodes the Clinical Heterogeneity in β-thalassemia. | last: Xiangmin Xu | https://doi.org/10.1038/s41467-026-79107-2
+- Nature Communications | Culture-independent strain typing of Clostridioides difficile in fecal samples. | last: Eric G Pamer | https://doi.org/10.1038/s41467-026-78952-5
+- Nature Communications | Microglia-dependent PDGFB regulation of neuronal KCND2 in the hypothalamic paraventricular nucleus determines propofol anesthesia induction. | last: Xue-Jun Song | https://doi.org/10.1038/s41467-026-78798-x
+- Nature Communications | Aridity regulates scale-dependent effects of multiple resource additions on productivity stability in Eurasian grasslands. | last: Yann Hautier | https://doi.org/10.1038/s41467-026-78043-5
+- Nature Communications | Fairness in infectious disease modeling. | last: Michele Tizzoni | https://doi.org/10.1038/s41467-026-78981-0
+- biorxiv | Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes | last: Kocyigit, M. T. | https://doi.org/10.64898/2026.12.01.769756
+- biorxiv | Accordion Cloning Enables Rational Antibody Design Using Defined DNA Libraries | last: Van Driesche, S. | https://doi.org/10.64898/2026.12.01.770663
+- biorxiv | Microbial synthesis of process-advantaged oligomeric nylon precursors | last: Michener, J. K. | https://doi.org/10.64898/2026.12.01.770590
+- biorxiv | Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome | last: Ito, K. | https://doi.org/10.64898/2026.12.01.770650
+- biorxiv | Distinct epithelial properties and cellular responses among IPEC-J2 cell populations | last: Takao, D. | https://doi.org/10.64898/2026.12.02.770699
+- biorxiv | Pleiotropic coupling governs evolutionary retention across the human dark genome | last: Prabakaran, S. | https://doi.org/10.64898/2026.12.02.770834
+- biorxiv | DENV-2 NS1 protein drives activation of hepatic stellate cells and reduces their vascular support in 2D and 3D assays | last: Campagnolo, P. | https://doi.org/10.64898/2026.12.02.770776
+- biorxiv | XX/XY chimerism of two full-sibling genomes detected by whole-genome and bisulfite sequencing of buccal swabs from a dog | last: Pellegrini, M. | https://doi.org/10.64898/2026.12.02.770919
+- biorxiv | A screen for muscle cell-intrinsic repair factors nominates Usp28 as a regulator of sarcomere homeostasis | last: Kim, M. C. | https://doi.org/10.64898/2026.12.02.770762
+- biorxiv | Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening | last: Ma, D. | https://doi.org/10.64898/2026.12.03.770953
+- biorxiv | Predictive anchoring explains stable and heterogeneous predictive coding in grid cells | last: Nolan, M. F. | https://doi.org/10.64898/2026.12.03.771061
+- biorxiv | The Speed of Immunity: Sub-Second Neurochemical Signaling from CD4+ T Cells | last: Ross, A. E. | https://doi.org/10.64898/2026.12.03.771103
+- biorxiv | LAG3 couples regulatory T cell synapse mechanics to antigen-specific editing of dendritic cells | last: Akkaya, B. | https://doi.org/10.64898/2026.12.03.770976
+- biorxiv | FoxA/PHA-4 drives nutritional lifespan extension paradigms by modulating neuronal lysosome-related organelles | last: Curran, S. P. | https://doi.org/10.64898/2026.12.02.770793
+- biorxiv | Challenges and Alternatives of cel-miR-67-3p Mimic as Reporter of miRNA Delivery Assays. Validation of a Custom Scrambled Oligonucleotide as New Transfection Control | last: Reigada Prado, D. | https://doi.org/10.64898/2026.12.02.770746
+- biorxiv | Membrane topology directs a single protein into alternative ERAD routes | last: Carvalho, P. | https://doi.org/10.64898/2026.12.02.770806
+- biorxiv | Redesigned TORC1 fluorescent biosensor uncovers Golgi activity | last: Zhang, J. | https://doi.org/10.64898/2026.12.03.770984
+- biorxiv | How much genetic gain is lost by rounding optimum contributions to whole matings? A one-generation upper bound for breeding programs of different size | last: Gomez-Rocha, J. E. | https://doi.org/10.64898/2026.12.03.770843
+- biorxiv | Bruges-la-Morte: The second plague pandemic in a medieval metropolis | last: Spyrou, M. A. | https://doi.org/10.64898/2026.12.03.768039
+- biorxiv | Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects | last: Oskolkov, N. | https://doi.org/10.64898/2026.12.03.771131
+- biorxiv | MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize | last: Cocozza, L. | https://doi.org/10.64898/2026.12.03.771111
+- biorxiv | Post-transcriptional buffering in human skeletal muscle | last: Buyan, A. I. | https://doi.org/10.64898/2026.12.03.771027
+- biorxiv | Activation of peri-hippocampal mast cells induces microglial phagocytosis of oligodendrocytes with effects on schizophrenia-relevant outcomes | last: McCarthy, M. M. | https://doi.org/10.64898/2026.12.03.771098
+- biorxiv | Recoding Explorer: a web-based resource for visualizing cephalopod RNA edit sites across protein orthologs | last: Rangan, K. J. | https://doi.org/10.64898/2026.12.02.770626
+- biorxiv | Induction of replicative stress by controlled DNA polymerase depletion elicits a remodeling of the lipid droplet landscape | last: Moriel-Carretero, M. | https://doi.org/10.64898/2026.12.02.770813
+- biorxiv | Endocytosis delivers cardiolipin to drive nuclear expansion | last: Rahaman, A. | https://doi.org/10.64898/2026.12.02.770957
+- biorxiv | MyD88 and TRIF trade dominance in directing B cell responses | last: Akkaya, M. | https://doi.org/10.64898/2026.12.03.771108
+- biorxiv | Exonuclease TOE1 is a molecular switch for glycoRNA biogenesis | last: Fu, M. | https://doi.org/10.64898/2026.12.01.770701
+- medrxiv | Differential microglial involvement in grey and white matter in frontotemporal dementia: PET, blood, clinical, and post mortem correlates | last: Malpetti, M. | https://doi.org/10.64898/2026.12.02.26369483
