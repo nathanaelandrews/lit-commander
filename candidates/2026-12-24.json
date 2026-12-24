@@ -1,0 +1,460 @@
+{
+ "generated_at": "2026-12-24T02:45:00+00:00",
+ "windows": {
+  "journals": "2026-12-21 to 2026-12-24",
+  "preprints": "2026-12-21 to 2026-12-23"
+ },
+ "sources": {
+  "crossref:Nature": {
+   "status": "ok",
+   "count": 22
+  },
+  "crossref:Science": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell": {
+   "status": "ok",
+   "count": 3
+  },
+  "crossref:Nature Methods": {
+   "status": "ok",
+   "count": 11
+  },
+  "crossref:Nature Biotechnology": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Nature Genetics": {
+   "status": "ok",
+   "count": 4
+  },
+  "crossref:Nature Medicine": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Nature Communications": {
+   "status": "ok",
+   "count": 117
+  },
+  "crossref:Science Advances": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Cancer": {
+   "status": "ok",
+   "count": 11
+  },
+  "crossref:Nature Neuroscience": {
+   "status": "ok",
+   "count": 2
+  },
+  "crossref:Cell Genomics": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell Systems": {
+   "status": "ok",
+   "count": 3
+  },
+  "crossref:Molecular Cell": {
+   "status": "ok",
+   "count": 3
+  },
+  "crossref:Cancer Cell": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Neuron": {
+   "status": "ok",
+   "count": 4
+  },
+  "crossref:Am J Hum Genet": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Genome Biology": {
+   "status": "ok",
+   "count": 4
+  },
+  "crossref:Genome Research": {
+   "status": "ok",
+   "count": 7
+  },
+  "crossref:Cancer Discovery": {
+   "status": "ok",
+   "count": 6
+  },
+  "crossref:NEJM": {
+   "status": "ok",
+   "count": 1
+  },
+  "pubmed": {
+   "status": "ok",
+   "count": 126
+  },
+  "biorxiv": {
+   "status": "FAILED",
+   "count": 0,
+   "error": "https://api.biorxiv.org/details/biorxiv/2026-12-21/2026-12-23/60/json: HTTP Error 500: Internal Server Error"
+  },
+  "medrxiv": {
+   "status": "FAILED",
+   "count": 0,
+   "error": "https://api.biorxiv.org/details/medrxiv/2026-12-21/2026-12-23/30/json: HTTP Error 500: Internal Server Error"
+  }
+ },
+ "n_items": 11,
+ "items": [
+  {
+   "doi": "10.1016/j.cell.2026.11.034",
+   "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
+   "journal": "Cell",
+   "date": "2026-12",
+   "source": "crossref",
+   "authors": [
+    "Murat Buyukyoruk",
+    "Royce A. Wilkinson",
+    "Timothy Scott",
+    "Shishir Pandey",
+    "Gavin Jones",
+    "Tyler K. Nygaard",
+    "Steven Deluca",
+    "Blake Wiedenheft"
+   ],
+   "first_author": "Murat Buyukyoruk",
+   "last_author": "Blake Wiedenheft",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.cell.2026.11.034",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1016/j.cell.2026.11.035",
+   "title": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses",
+   "journal": "Cell",
+   "date": "2026-12",
+   "source": "crossref",
+   "authors": [
+    "Karan R. Kathuria",
+    "Daniel Dan Liu",
+    "Vamsee Mallajosyula",
+    "Elsa Sola",
+    "Kaitlyn R. Tooker",
+    "Nathan Bracey",
+    "Evan Maestri",
+    "Lilit Kamalyan",
+    "Ahmad Salehi",
+    "Purvesh Khatri",
+    "Irving L. Weissman",
+    "Mark M. Davis"
+   ],
+   "first_author": "Karan R. Kathuria",
+   "last_author": "Mark M. Davis",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.cell.2026.11.035",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1016/j.cell.2026.11.036",
+   "title": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling",
+   "journal": "Cell",
+   "date": "2026-12",
+   "source": "crossref",
+   "authors": [
+    "Kun Wang",
+    "Guangfei Li",
+    "Wen Huang",
+    "Jinjiao Wang",
+    "Baichuan Liu",
+    "Chang Liu",
+    "Shisheng Huang",
+    "Yuwei Huang",
+    "Yong Jiang",
+    "Jingwei Jiang",
+    "Shizhen Qiu",
+    "Anran Dai",
+    "Qinying Zhong",
+    "Li Li",
+    "Lijie Wang",
+    "Zhichao Tan",
+    "Jiayong Liu",
+    "Xingxu Huang",
+    "Gaofeng Fan",
+    "Chenqi Xu",
+    "Jian Chen",
+    "Changsong Qi",
+    "Haopeng Wang"
+   ],
+   "first_author": "Kun Wang",
+   "last_author": "Haopeng Wang",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.cell.2026.11.036",
+   "type": "journal-article",
+   "version": "",
+   "hits": [
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.1038/s41467-026-79661-9",
+   "title": "Room-temperature strong-coupling lasing of self-trapped Dirac exciton–polaritons in a WS₂ monolayer",
+   "journal": "Nature Communications",
+   "date": "2026-12-22",
+   "source": "crossref",
+   "authors": [
+    "Bruno Miranda",
+    "Silvia Romano",
+    "Scott Duhey",
+    "Aidar Kemelbay",
+    "Arian Gashi",
+    "Vito Mocella",
+    "Ivo Rendina",
+    "Adam M. Schwartzberg",
+    "Gianluigi Zito"
+   ],
+   "first_author": "Bruno Miranda",
+   "last_author": "Gianluigi Zito",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41467-026-79661-9",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1038/s41467-026-80551-3",
+   "title": "Non-classically correlated photon pairs from plasmonic nanocavities",
+   "journal": "Nature Communications",
+   "date": "2026-12-22",
+   "source": "crossref",
+   "authors": [
+    "Bart de Nijs",
+    "Lukas A. Jakob",
+    "Asha Devi",
+    "Daniel Wigger",
+    "Jeremy J. Baumberg",
+    "Ortwin Hess",
+    "Marlous Kamp"
+   ],
+   "first_author": "Bart de Nijs",
+   "last_author": "Marlous Kamp",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "Abstract Plasmonic nanogaps offer extreme optical confinement, enabling strong light–matter interactions at the molecular scale. Plasmonic nanogaps therefore hold the potential to greatly enhance the Raman scattering processes underpinning Stokes-anti-Stokes photon pair generation, a process relevant to quantum protocols such as the Duan–Lukin–Cirac–Zoller (DLCZ) scheme. Yet correlated photon pairs from surface enhanced Raman spectroscopy have, to date, not been reported. We attribute this to high intrinsic losses and poor emission directionality inherent to sub-diffraction-limited geometries, and introduce a nanoscale design philosophy that integrates optomechanically driven nonlinear SERS processes with reduced dissipation and engineered far-field coupling. This combined approach enables the generation and first detection of temporally correlated photon pairs from single molecules via SERS in plasmonic nanogaps. We demonstrate that the pairs are spectrally resolved and that polarization entanglement can be preserved. These findings establish a foundation for the use of single and few molecules in plasmonic systems as correlated photon sources and position plasmonic nanogaps as potential scalable, room-temperature quantum-light sources for on-chip heralded photon generation and quantum photonic integration.",
+   "url": "https://doi.org/10.1038/s41467-026-80551-3",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1038/s41467-026-80488-7",
+   "title": "SETDB1 suppresses very-long-chain fatty acid accumulation to preserve brown adipose tissue thermoneutral thermogenesis",
+   "journal": "Nature Communications",
+   "date": "2026-12-22",
+   "source": "crossref",
+   "authors": [
+    "Qiang Chen",
+    "Shi Wei",
+    "Xiao-Xia Yang",
+    "Qi-Hua Yang",
+    "Yi-Fang Ding",
+    "Wei Mo",
+    "Zhang-Hua Yang",
+    "Hong Yu"
+   ],
+   "first_author": "Qiang Chen",
+   "last_author": "Hong Yu",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41467-026-80488-7",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  },
+  {
+   "doi": "10.1016/j.cels.2026.101814",
+   "title": "Comparative evaluation of genomic footprinting algorithms for predicting transcription factor binding sites in single-cell data",
+   "journal": "Cell Systems",
+   "date": "2026-12",
+   "source": "crossref",
+   "authors": [
+    "Amanda Everitt",
+    "Sean Whalen",
+    "Katherine S. Pollard"
+   ],
+   "first_author": "Amanda Everitt",
+   "last_author": "Katherine S. Pollard",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.cels.2026.101814",
+   "type": "journal-article",
+   "version": "",
+   "hits": [
+    "core"
+   ]
+  },
+  {
+   "doi": "10.1016/j.molcel.2026.12.003",
+   "title": "Leveraging autophagy and pyrimidine metabolism to target pancreatic cancer",
+   "journal": "Molecular Cell",
+   "date": "2026-12",
+   "source": "crossref",
+   "authors": [
+    "Suzanne Dufresne",
+    "Ramya S. Kuna",
+    "Kristiana Wong",
+    "Anvita Komarla",
+    "Joel Encarnación-Rosado",
+    "Louis R. Parham",
+    "Celina Shen",
+    "Payel Mondal",
+    "Adelaida Estrada-Cardenas",
+    "Angelica Rock",
+    "Alva G. Sainz",
+    "Amanda Cyril",
+    "Araceli Herrera Morales",
+    "Fabiana Izidro A.L. Layng",
+    "Dhanya R. Panickar",
+    "Nicole A. Bakas",
+    "Douglas J. Sheffler",
+    "Allison Limpert",
+    "Kristina L. Peck",
+    "Alexandra Fowler",
+    "Emily M.J. Fennell",
+    "Ginevra Doglioni",
+    "Michael R. La Frano",
+    "Sonja N. Brun",
+    "Tammy J. Rymoff",
+    "Andrew M. Lowy",
+    "Jonathan Weitz",
+    "Gerald S. Shadel",
+    "Dannielle D. Engle",
+    "Hervé Tiriac",
+    "Reuben J. Shaw",
+    "Nicholas D.P. Cosford",
+    "Christian M. Metallo",
+    "Christina G. Towers"
+   ],
+   "first_author": "Suzanne Dufresne",
+   "last_author": "Christina G. Towers",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.molcel.2026.12.003",
+   "type": "journal-article",
+   "version": "",
+   "hits": [
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.1016/j.molcel.2026.12.002",
+   "title": "tRNA modifications are required for stress granule formation and melanoma metastasis",
+   "journal": "Molecular Cell",
+   "date": "2026-12",
+   "source": "crossref",
+   "authors": [
+    "Riley O. Hughes",
+    "Hannah J. Davis",
+    "Leona A. Nease",
+    "Paul Zumbo",
+    "Mauro Danielli",
+    "Wyatt C. Tran",
+    "Kilian Maidhof",
+    "Kosmas Kosmas",
+    "Evgeny Kanshin",
+    "Shino Murakami",
+    "M. Graciela Cascio",
+    "Kellsey P. Church",
+    "Kelsey N. Aguirre",
+    "Ines Delclaux",
+    "Frank J. Slack",
+    "Ioannis S. Vlachos",
+    "Beatrix Ueberheide",
+    "Samie R. Jaffrey",
+    "Florian Erhard",
+    "Robert S. Banh",
+    "Doron Betel",
+    "Elena Piskounova"
+   ],
+   "first_author": "Riley O. Hughes",
+   "last_author": "Elena Piskounova",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.molcel.2026.12.002",
+   "type": "journal-article",
+   "version": "",
+   "hits": [
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.1158/2159-8290.cd-nw2026-0117",
+   "title": "Imatinib’s Approval 25 Years Ago Deemed “Watershed Moment”",
+   "journal": "Cancer Discovery",
+   "date": "2026-12-23",
+   "source": "crossref,pubmed",
+   "authors": [],
+   "first_author": "",
+   "last_author": "",
+   "last_author_affiliation": "",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "Abstract Prior to 2001, oncologists had little to offer patients diagnosed with chronic myeloid leukemia. Absent a suitable bone marrow donor, patients received interferon and lived about 3 to 5 years before the disease progressed to acute leukemia, at which point nothing could be done. However, all that changed 25 years ago, in May 2001, when the FDA approved the tyrosine kinase inhibitor imatinib. Today, the vast majority patients with CML now live a normal lifespan and die from something other than CML.",
+   "url": "https://doi.org/10.1158/2159-8290.cd-nw2026-0117",
+   "type": "journal-article",
+   "version": "",
+   "pmid": "43231095",
+   "hits": [
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.1056/nejmc2611345",
+   "title": "Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies",
+   "journal": "NEJM",
+   "date": "2026-12-23",
+   "source": "crossref",
+   "authors": [
+    "Thomas Tipih",
+    "Natalie McCarthy",
+    "Kyle Rosenke",
+    "Andrea Marzi",
+    "Heinz Feldmann"
+   ],
+   "first_author": "Thomas Tipih",
+   "last_author": "Heinz Feldmann",
+   "last_author_affiliation": "National Institute of Allergy and Infectious Diseases, Hamilton, MT",
+   "corresponding_author": "",
+   "corresponding_institution": "",
+   "abstract": "",
+   "url": "https://doi.org/10.1056/nejmc2611345",
+   "type": "journal-article",
+   "version": "",
+   "hits": []
+  }
+ ]
+}
