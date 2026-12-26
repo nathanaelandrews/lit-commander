@@ -1,0 +1,196 @@
+{
+ "generated_at": "2026-12-26T02:41:50+00:00",
+ "windows": {
+  "journals": "2026-12-23 to 2026-12-26",
+  "preprints": "2026-12-23 to 2026-12-25"
+ },
+ "sources": {
+  "crossref:Nature": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Science": {
+   "status": "ok",
+   "count": 43
+  },
+  "crossref:Cell": {
+   "status": "ok",
+   "count": 10
+  },
+  "crossref:Nature Methods": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Biotechnology": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Genetics": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Medicine": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Communications": {
+   "status": "ok",
+   "count": 3
+  },
+  "crossref:Science Advances": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Cancer": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Neuroscience": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell Genomics": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell Systems": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Molecular Cell": {
+   "status": "ok",
+   "count": 4
+  },
+  "crossref:Cancer Cell": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Neuron": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Am J Hum Genet": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Genome Biology": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Genome Research": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cancer Discovery": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:NEJM": {
+   "status": "ok",
+   "count": 1
+  },
+  "pubmed": {
+   "status": "ok",
+   "count": 97
+  },
+  "biorxiv": {
+   "status": "ok",
+   "count": 84
+  },
+  "medrxiv": {
+   "status": "ok",
+   "count": 17
+  }
+ },
+ "n_items": 4,
+ "items": [
+  {
+   "doi": "10.64898/2026.12.21.775947",
+   "title": "Population-level feedback laws for robust fraction control in multicellular systems",
+   "journal": "biorxiv",
+   "date": "2026-12-23",
+   "source": "biorxiv",
+   "authors": [
+    "Ren, X."
+   ],
+   "first_author": "Ren, X.",
+   "last_author": "Ren, X.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Xinying Ren",
+   "corresponding_institution": "Eastern Institute of Technology",
+   "abstract": "Multicellular systems maintain collective function by regulating the fractions of cells in distinct functional states. Population composition, however, can be disrupted by growth-rate differences between states, loss of regulatory responsiveness, and selective injury to certain states. Here, we develop a control-theoretic framework that treats population density and cell-state fraction as distinct controlled variables. Within this framework, composition dependent switching provides the population-level feedback necessary and sufficient for robust and tunable fraction control under growth heterogeneity. This feedback compensates for non responsive cell disturbance by redistributing the remaining responsive cells, while selective elimination and repair can restore responsive capacity when non-responsive cells persist. As injury increasingly depletes a functional state, recovery shifts from proliferation of surviving functional cells toward conversion of cells from an alternative state. A pancreatic endocrine model illustrates this transition through insulin-glucose feedback and recruitment from the remaining -cell reservoir after severe {beta}-cell loss. Finally, we derive a quantitative principle showing that strong signal production difference and sensitive switching between states enable cells to sense composition and generate robust, high-gain feedback. These control laws provide a systematic foundation for understanding how cell-state plasticity supports population homeostasis and for engineering multicellular systems that adapt to perturbations.",
+   "url": "https://doi.org/10.64898/2026.12.21.775947",
+   "type": "systems biology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.16.774626",
+   "title": "Predictive analysis of lysate-based cell-free metabolism enabled by automated construction of mechanistic kinetic models",
+   "journal": "biorxiv",
+   "date": "2026-12-23",
+   "source": "biorxiv",
+   "authors": [
+    "Cook, M.",
+    "Alba Burbano, D.",
+    "Cardiff, R.",
+    "Heydarabadipour, A.",
+    "Sauro, H.",
+    "Carothers, J. M."
+   ],
+   "first_author": "Cook, M.",
+   "last_author": "Carothers, J. M.",
+   "last_author_affiliation": "",
+   "corresponding_author": "James M Carothers",
+   "corresponding_institution": "University of Washington",
+   "abstract": "Cell-free metabolic engineering offers a promising platform for sustainable bioproduction, but endogenous metabolism within crude lysates can influence pathway performance in ways that are difficult to predict and control. Kinetic models can describe these systems, yet constructing and parameterizing large mechanistic models remains challenging. Here, we present an integrated workflow for automated construction, fitting, and analysis of kinetic metabolic models for lysate-based cell-free systems. We developed FRENDA (Fast Retrieval of ENzyme DAta), a framework integrating proteomic and metabolomic measurements with biochemical databases to assemble reaction networks and retrieve or predict kinetic parameters and metabolite concentrations. We applied this workflow to a commercially available Escherichia coli transcription-translation system and generated iMC057, a 57-reaction kinetic model fit to 737 metabolite measurements across 48 conditions. Parallel particle swarm optimization identified parameter sets that recapitulated responses to metabolite supplementation, heterologous enzyme expression, and lysate dilution. Model simulations revealed metabolic reorganization in response to these interventions, including a shift from glycolysis-dominated metabolism in undiluted lysate toward increased pentose phosphate pathway utilization with dilution. Simulation of a carbon-conserving malate biosynthesis pathway corroborates experimental results showing the dilution-dependent flux partitioning between engineered and endogenous metabolism. A code-capable large-language model (LLM) executed iMC057 for multi-objective design space analysis and implemented FRENDA to generate, reason over, and optimize 30 de novo models for lysate-based bioproduction of 20 products from 10 low-cost feedstocks. Together, these results establish a generalizable framework for generating predictive kinetic modeling of lysate-based cell-free metabolism and demonstrate how mechanistic models can support engineered bioproduction design.",
+   "url": "https://doi.org/10.64898/2026.12.16.774626",
+   "type": "systems biology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.16.774381",
+   "title": "DynaVista: stochastic modeling of discrete dynamical systems in Python",
+   "journal": "biorxiv",
+   "date": "2026-12-23",
+   "source": "biorxiv",
+   "authors": [
+    "Plaugher, D. R."
+   ],
+   "first_author": "Plaugher, D. R.",
+   "last_author": "Plaugher, D. R.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Daniel R Plaugher",
+   "corresponding_institution": "University of Kentucky",
+   "abstract": "Motivation: Faithfully modeling cellular signaling pathways is a central challenge in systems biology. Real networks are inherently noisy, multiscale, and stochastic, which is where static and deterministic models fall short. The Stochastic Discrete Dynamical System (SDDS) framework provides an approach that allows gene regulatory network (GRN) dynamics to be studied under adjustable stochastic update schedules. SDDS has been applied to a range of published cancer and immune-signaling models, but to date has had limited availability (MATLAB/Octave). Further, its components were disconnected, limiting its accessibility to the largely Python-based systems biology community. Results: DynaVista is a pure-Python implementation of SDDS, presented as a modular toolkit that can be readily extended. DynaVista builds SDDS models from networks written in several common discrete and polynomial formats, simulates stochastic dynamics, and screens the effects of node mutations and therapeutic controls. DynaVista also computes the propensity-weighted stationary distribution for small networks, with a sampled ranking estimate for larger ones. DynaVista was benchmarked against its MATLAB parent using five biological networks (6-69 nodes) and synthetic networks (5-2000 nodes) on equivalent hardware. Model construction was faster across all five networks (up to 44x faster) and runtime improvement scaled with network size (23x faster on largest network). Using a fixed model, throughput was approximately 2.3-fold higher across ensemble sizes. As implemented, it is the first open-source Python implementation of the SDDS framework, bringing the approach into an ecosystem widely used for systems biology modeling.",
+   "url": "https://doi.org/10.64898/2026.12.16.774381",
+   "type": "systems biology",
+   "version": "1",
+   "hits": [
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.15.774420",
+   "title": "Evaluating Transferability and Robustness of Self-Supervised CNN-JEPA Representations for Medical Imaging",
+   "journal": "biorxiv",
+   "date": "2026-12-23",
+   "source": "biorxiv",
+   "authors": [
+    "Jagadeesan, P.",
+    "C, A."
+   ],
+   "first_author": "Jagadeesan, P.",
+   "last_author": "C, A.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Prem Jagadeesan",
+   "corresponding_institution": "Amrita University: Amrita Vishwa Vidyapeetham",
+   "abstract": "Among recent self-supervised learning paradigms, Joint Embedding Predictive Architectures (JEPA) provide a latent-space approach to visual representation learning by predicting the representations of masked image regions from visible context, helping the model to capture high-level semantic structure. While this approach was originally designed for Vision Transformers, CNN-JEPA applies the same to convolutional neural networks, where the dense nature of the spatial grid makes masking and prediction of latents challenging. This work evaluates the transferability and robustness of representations learned by CNN-JEPA for medical image classification, using the publicly available COVID-19 Radiography Database for pretraining and downstream evaluation. CNN-JEPA pre-training is done on 14,814 chest X-rays images without labels, and evaluated using a frozen-encoder linear-probing protocol for four-class classification comprising COVID-19, Normal, Lung Opacity, and Viral Pneumonia. Representation stability is assessed under six controlled input-level perturbations: Gaussian noise, Gaussian blur, brightness variation, contrast variation, occlusion, and JPEG compression, using Centered Kernel Alignment (CKA), cosine similarity, neighbourhood overlap, and effective rank. The association between representation drift and accuracy degradation is further examined using Pearson correlation. CNN-JEPA achieves a held-out test accuracy of 87.89% (macro-F1 = 0.885), compared with 82.16% (macro-F1 = 0.835) obtained by a CNN-based masked autoencoder (CNN-MAE) reference baseline under the same frozen-backbone evaluation. Under input perturbations, CNN-JEPA representations remain largely preserved under several perturbation types, while others produce substantially greater representation drift and downstream performance degradation. Representation drift, measured as 1 - CKA, shows a strong positive association with accuracy degradation across the evaluated perturbations (r = 0.844). The findings indicate that CNN-JEPA learns transferable representations that demonstrate robustness to several simulated input perturbations representing potential variations in medical image acquisition and processing, making them a useful foundation for developing downstream medical imaging models.",
+   "url": "https://doi.org/10.64898/2026.12.15.774420",
+   "type": "systems biology",
+   "version": "1",
+   "hits": []
+  }
+ ]
+}
