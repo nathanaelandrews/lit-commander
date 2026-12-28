@@ -1,0 +1,823 @@
+{
+ "generated_at": "2026-12-28T02:43:45+00:00",
+ "windows": {
+  "journals": "2026-12-25 to 2026-12-28",
+  "preprints": "2026-12-25 to 2026-12-27"
+ },
+ "sources": {
+  "crossref:Nature": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Science": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Methods": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Biotechnology": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Genetics": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Medicine": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Communications": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Science Advances": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Cancer": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Nature Neuroscience": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell Genomics": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cell Systems": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Molecular Cell": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Cancer Cell": {
+   "status": "ok",
+   "count": 1
+  },
+  "crossref:Neuron": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Am J Hum Genet": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Genome Biology": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Genome Research": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:Cancer Discovery": {
+   "status": "ok",
+   "count": 0
+  },
+  "crossref:NEJM": {
+   "status": "ok",
+   "count": 4
+  },
+  "pubmed": {
+   "status": "ok",
+   "count": 0
+  },
+  "biorxiv": {
+   "status": "ok",
+   "count": 71
+  },
+  "medrxiv": {
+   "status": "ok",
+   "count": 9
+  }
+ },
+ "n_items": 25,
+ "items": [
+  {
+   "doi": "10.64898/2026.12.17.774932",
+   "title": "Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis",
+   "journal": "biorxiv",
+   "date": "2026-12-26",
+   "source": "biorxiv",
+   "authors": [
+    "Salazar-Hamm, P. S.",
+    "Guerra Tenorio, B.",
+    "Mead, H. L.",
+    "Romualdo Alarcao Bernardes, J. P.",
+    "de Melo Teixeira, M.",
+    "Natvig, D. O.",
+    "Barker, B. M."
+   ],
+   "first_author": "Salazar-Hamm, P. S.",
+   "last_author": "Barker, B. M.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Paris S Salazar-Hamm",
+   "corresponding_institution": "New Mexico Institute of Mining and Technology",
+   "abstract": "Coccidioidomycosis is an emerging fungal disease in the Southwestern United States, Mexico, and arid regions of South and Central America, yet genomic characterization of Coccidioides populations in traditionally low-endemic regions remains limited. Here, we sequenced and analyzed eight Coccidioides clinical isolates from New Mexico, providing the first genomic analysis of Coccidioides from the state. The majority of the isolates were identified as C. posadasii and clustered into the proposed Texas/New Mexico/Mexico/South America (TX/NM/MX/SA) clade. Principal component analysis and ancestry coefficient analysis (LEA package) of 81 C. posadasii isolates revealed genetic diversity among New Mexico isolates. Both MAT idiomorphs were represented among the New Mexico isolates, indicating the potential for sexual reproduction within the regional population. Notably, New Mexico isolates were genetically distinct from neighboring Arizona populations, suggesting that observed population structure may reflect historical dispersal and biogeographic processes that do not correspond simply to geographic proximity. One C. immitis isolate from the Four Corners region highlights the need for additional genomic sampling to determine whether C. immitis occurs regionally in New Mexico versus this isolate representing a travel-acquired infection. Together, these findings demonstrate substantial genetic diversity among New Mexico Coccidioides and suggest that historical dispersal patterns extend beyond modern geopolitical boundaries. Expanded genomic surveillance across low-endemic regions will be critical for resolving the historical and contemporary processes shaping Coccidioides population structure and distribution.",
+   "url": "https://doi.org/10.64898/2026.12.17.774932",
+   "type": "genomics",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.22.776051",
+   "title": "SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Nakamura, K.",
+    "Itagaki, K.",
+    "Sanaka, S.",
+    "Kamiya, S.",
+    "Kubo, A.",
+    "Morikawa, M.",
+    "Iwata, S.",
+    "Takei, Y.",
+    "Sasaki, T."
+   ],
+   "first_author": "Nakamura, K.",
+   "last_author": "Sasaki, T.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Tetsuya Sasaki",
+   "corresponding_institution": "University of Tsukuba",
+   "abstract": "Axon guidance cues have long been known to regulate axonal growth and pathfinding. Less is known about how they shape dendritic arbors or influence transitions between immature and mature spine morphologies. This study examined how SLIT1 affects dendritic growth in developing mouse hippocampal neurons and the density of overlapping excitatory synaptic markers along mature dendrites in culture. In the mouse primary somatosensory cortex, the Slit receptor Roundabout 1 (ROBO1) localized to apical dendrites at all five ages examined between postnatal days 8 and 36. In cultured mouse hippocampal neurons, ROBO1 was enriched at the tips of multiple neurites at 2 days in vitro (DIV2). Across two independent cultures, SLIT1 treatment from DIV2 to DIV8 increased mean total dendritic length by 143 m and mean branch number by 3.19 per neuron relative to controls. Sholl analysis showed the greatest increases in complexity at proximal and intermediate distances from the soma. At DIV17, the mean spine-to-shaft fluorescence ratio was higher for ROBO1 than for green fluorescent protein in each of the five neurons examined (overall means, 1.77 vs. 0.70). The ROBO1 ratio was higher in 29 of the 30 individual spines. In separate cultures fixed at DIV17, postsynaptic HOMER1 puncta overlapping the presynaptic marker vesicular glutamate transporter 1 (VGLUT1) were counted along dendrites. The mean density of overlapping puncta was higher in SLIT1-treated neurons than in the corresponding PBS controls by 2.27 puncta per 10 m at 24 h and 4.03 puncta per 10 m at 48 h (both Holm-adjusted P < 0.01). At 6 h, the estimated difference was -0.34 puncta per 10 m (95% CI -2.35 to 1.67). SLIT1 thus promotes dendritic branching during development and influences the local distribution of excitatory synaptic proteins at maturity. Spine-associated ROBO1 may mediate this local response.",
+   "url": "https://doi.org/10.64898/2026.12.22.776051",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.26.776855",
+   "title": "What do neuronal engulfment sites reveal about individual microglia in the developing brain?",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Navarro Quiroz, R.",
+    "Zarate Penata, E.",
+    "Escorcia Lindo, K.",
+    "Jaruffe Pinilla, A.",
+    "De Arco-Rodriguez, B. E.",
+    "Bello Lemus, Y.",
+    "Luna Rodriguez, I.",
+    "Acosta Hoyos, A.",
+    "Pacheco Lugo, L.",
+    "Pacheco Londono, L.",
+    "Galan Freyle, N.",
+    "Fernandez-Ponce, C.",
+    "Geribaldi-Doldan, N.",
+    "Sanchez-Gomar, I.",
+    "Navarro Quiroz, E."
+   ],
+   "first_author": "Navarro Quiroz, R.",
+   "last_author": "Navarro Quiroz, E.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Elkin Navarro Quiroz",
+   "corresponding_institution": "Centro de Investigaciones en Ciencias de la Vida (CICV), Facultad de Ciencias Básicas y Biomédicas, Universidad Simón Bolívar, Barranquilla 080002, Colombia",
+   "abstract": "During brain development, microglia engulf dying neurons at their branches or cell body (soma). When branch engulfments decrease and soma engulfments increase, how many individual cells must show both changes? In this exploratory reanalysis, we compared six cell records per hour in each of three developing zebrafish before and during photoactivation of PST-1, a microtubule destabilizer. Across fish, branch engulfments fell from 42 to 15 and soma engulfments rose from 15 to 38. Both changes occurred in each fish. We enumerated possible matches across hours within each fish. If the same 18 cells were recorded twice, five to 14 had to show both changes. If 13 appeared twice and only 11 engulfed neurons in both hours, it was possible for none to show both changes. If all 13 engulfed neurons in both hours, at least two had to show both changes. We identified six records whose continuity, still unverified, would guarantee at least five cells with both changes. Counts can guide which cells to track. Assessing tissue clearance also requires measuring how long dying neurons await removal.",
+   "url": "https://doi.org/10.64898/2026.12.26.776855",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.23.776424",
+   "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Pesti, B.",
+    "Lauria, R.",
+    "Kumpesa, N.",
+    "Badillo, S.",
+    "Kehm, S.",
+    "Giroud, N.",
+    "Richardson, M.",
+    "Girardeau, A.",
+    "Doblmayr, V.",
+    "Takacs, L.",
+    "Schweitzer, C.",
+    "Mracsko, E.",
+    "Niewoehner, J.",
+    "Rottenberg, S.",
+    "Sultan, M.",
+    "Andersson, A.",
+    "Britschgi, M.",
+    "Hahn, K.",
+    "Valdeolivas, A."
+   ],
+   "first_author": "Pesti, B.",
+   "last_author": "Valdeolivas, A.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Benedek Pesti",
+   "corresponding_institution": "Pharmaceutical Sciences, Roche Pharma Research and Early Development, Roche Innovation Center Basel, Basel, Switzerland; Institute of Animal Pathology, Vetsuiss",
+   "abstract": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burden without altering cortical or hippocampal load. Combining multiresolution spatial transcriptomics with immunostaining for amyloid plaques, we uncover that TREM2/A{beta} antibody-mediated modulation triggers an acute, spatially restricted interferon-stimulated program within microglia-enriched plaque niches. This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the necessity of resolving local cellular states when evaluating microglia-targeted therapies.",
+   "url": "https://doi.org/10.64898/2026.12.23.776424",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": [
+    "core"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.22.776101",
+   "title": "The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Buczynski, B.",
+    "DeFazio, D. L.",
+    "Sipes, C.",
+    "Murphy, E. J.",
+    "Hinestroza, M. I.",
+    "Casciani, S.",
+    "Williams, M.",
+    "Pacheco, S.",
+    "Chen, X.",
+    "Kadambi, I.",
+    "Hill, A. S."
+   ],
+   "first_author": "Buczynski, B.",
+   "last_author": "Hill, A. S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Alexis S Hill",
+   "corresponding_institution": "Barnard College",
+   "abstract": "The nervous system must employ homeostatic processes to effectively adapt to environmental challenges, such as fluctuations in temperature, allowing organisms to maintain critical behavioral and physiological stability. Here we demonstrate that in Drosophila melanogaster, the glial cation-chloride cotransporter Ncc69 impacts susceptibility to heat-induced and bang-induced seizures due to function in neuropil ensheathing glia (EGN). Studies utilizing a temperature-sensitive Gal80 reveal that the impact of Ncc69 on these two adult seizure susceptibility assays is due to its functions during distinct life stages, with a role in adulthood affecting bang-induced seizure susceptibility, and a developmental role, specifically during pupation, affecting heat-induced seizure susceptibility. While EGN have previously been shown to have phagocytic functions, our results indicate that manipulation of EGN Ncc69 has no impact on axonal clearance following adult nerve injury. Rather, we find that EGN knockdown of Ncc69 increases adult brain volume, a mechanism that may contribute to the impact of Ncc69 on seizure susceptibility. Our findings highlight crucial developmental and adult functions of glia that significantly influence seizure susceptibility.",
+   "url": "https://doi.org/10.64898/2026.12.22.776101",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.22.776228",
+   "title": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Jones, E. F.",
+    "Murrell, C. L.",
+    "McCullough, K. B.",
+    "Nasiru, M.",
+    "Nwacha, A.",
+    "McFarland White, K.",
+    "Nemera, M.",
+    "Feng, A.",
+    "Boua, K.",
+    "D'Souza, R.",
+    "Ji, J.",
+    "Law, T.",
+    "Mellor, R.",
+    "Ji, W.",
+    "Chaturvedi, S. M.",
+    "Fronick, C.",
+    "Ponce, J.",
+    "Chase, R.",
+    "Oviedo, H. V.",
+    "Fulton, R.",
+    "Gaidica, M.",
+    "Mitra, R. D.",
+    "Gabel, H. W.",
+    "Maloney, S. E.",
+    "Kravitz, A. V.",
+    "Dougherty, J. D."
+   ],
+   "first_author": "Jones, E. F.",
+   "last_author": "Dougherty, J. D.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Joseph D Dougherty",
+   "corresponding_institution": "Washington University in St. Louis School of Medicine",
+   "abstract": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected >2 million single-cell and spatial transcriptomic profiles across >30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes revealed strong disruptions of gene expression across specific limbic and striatal cells in both wild-type and Myt1l haploinsufficient mice, and enabled association of specific genes and cell types with learning and feeding behaviors across typical and atypical development of the brain.",
+   "url": "https://doi.org/10.64898/2026.12.22.776228",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": [
+    "core"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.22.775879",
+   "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Alves, C. L.",
+    "Bordes, J.",
+    "Kalbasi, A.",
+    "Andrianarivelo, N.",
+    "Bellone, C."
+   ],
+   "first_author": "Alves, C. L.",
+   "last_author": "Bellone, C.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Caroline L. Alves",
+   "corresponding_institution": "University of Geneva",
+   "abstract": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type. They partly persisted but drifted over tens of minutes. Communities reorganized reproducibly with running across brain regions, beyond changes in firing rate. Neurons differed in how firmly they kept their partners, and the most stable neurons carried the strongest behaviour-related signals. Within sessions, neurons that switched communities shifted their responses specifically towards their new community. Neuronal populations thus combine a stable core with a flexible periphery, which may let them stay organized while regrouping with behaviour.",
+   "url": "https://doi.org/10.64898/2026.12.22.775879",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.22.775853",
+   "title": "BRPF1 haploinsufficiency disrupts Wnt signaling during human neurodevelopment",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Thanker, M.",
+    "Chow, B.",
+    "Li, E.",
+    "Reyes, M. S. S.",
+    "Russell, B.",
+    "Dawson, D.",
+    "Arboleda, V. A."
+   ],
+   "first_author": "Thanker, M.",
+   "last_author": "Arboleda, V. A.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Valerie A Arboleda",
+   "corresponding_institution": "UNIVERSITY OF CALIFORNIA LOS ANGELES",
+   "abstract": "Germline pathogenic variants in BRPF1, a scaffolding subunit of the KAT6A lysine acetyltransferase complex, cause Intellectual Developmental Disorder with Dysmorphic Facies and Ptosis (IDDDFP), a rare chromatinopathy characterized by intellectual disability, language delay, and craniofacial dysmorphism. The molecular mechanisms linking BRPF1 haploinsufficiency to disrupted neurodevelopment remain poorly understood. We engineered the first isogenic human induced pluripotent stem cell (hiPSC) panel harboring five endogenous pathogenic BRPF1 variants, including two previously unreported variants. Variant lines exhibited dosage-dependent loss of BRPF1 transcript and protein through nonsense-mediated decay. Integration of transcriptomic and chromatin profiling identified dosage-dependent loss of BRPF1 occupancy at Wnt pathway gene promoters, accompanied by an increase in gene expression in hiPSCs. During directed neural induction, BRPF1 heterozygous embryoid bodies failed to undergo radial outgrowth despite broadly preserved neural cell-type composition. Single-cell RNA sequencing identified pathway-wide dysregulation of Wnt genes and complete loss of predicted canonical Wnt-mediated intercellular communication. Across clusters, WLS, a chaperone required for Wnt ligand secretion, was consistently downregulated with a corresponding reduction in WLS protein abundance. Pharmacologic activation of canonical Wnt signaling downstream of ligand secretion partially restored radial outgrowth in heterozygous embryoid bodies. Together, these findings link BRPF1-dependent chromatin regulation to Wnt-mediated intercellular signaling and establish a rationale for Wnt pathway modulation in IDDDFP.",
+   "url": "https://doi.org/10.64898/2026.12.22.775853",
+   "type": "genomics",
+   "version": "1",
+   "hits": [
+    "core"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.24.776683",
+   "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Gong, N. N.",
+    "Huang, Z.",
+    "Wang, Y.",
+    "Asan, A.",
+    "Iqbal, S.",
+    "Kozhemiako, N.",
+    "Jiang, C.",
+    "Guo, Z.",
+    "Huang, H.",
+    "Hall, M.-H.",
+    "Global Research Initiative on the Neurophysiology of Schizophrenia (GRINS),",
+    "Wang, J.",
+    "Purcell, S. M.",
+    "Pan, J. Q."
+   ],
+   "first_author": "Gong, N. N.",
+   "last_author": "Pan, J. Q.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Jen Qian Pan",
+   "corresponding_institution": "Broad Institute of MIT and Harvard",
+   "abstract": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitecture across BP (n = 60), SCZ (n = 59), and healthy controls (HC; n = 85) using overnight high-density EEG. Sleep macroarchitecture was largely preserved in BP relative to HC. BP showed 15 Hz spindle deficits similar to those in SCZ, along with elevated frontal slow sigma power that was absent in both SCZ and HC. This signature reflected longer frontal 11 Hz spindles with altered waveform morphology, as well as an excess of low-amplitude 11 Hz spindles. Strikingly, Akap11 mutant mice, a genetic model of BP and SCZ risk, showed a similar excess of low-amplitude spindles, supporting a genetic contribution and offering a tractable system for dissecting the underlying circuitry. An elastic net classifier driven primarily by slow spindle measures discriminated BP from HC with high accuracy (held-out AUC up to 0.90) but poorly separated BP from SCZ (AUC 0.63-0.67). Fine-tuning a sleep EEG foundation model improved BP and SCZ discrimination (AUC 0.80-0.86). Together, these findings identify a BP-specific 11 Hz spindle biomarker with a cross-species correlate in a genetic risk model, and demonstrate that a foundation model fine-tuned on a small sample can extract diagnostically relevant sleep EEG information in psychiatric disorders.",
+   "url": "https://doi.org/10.64898/2026.12.24.776683",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.22.775802",
+   "title": "A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Gao, Y."
+   ],
+   "first_author": "Gao, Y.",
+   "last_author": "Gao, Y.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Yuanxiang Gao",
+   "corresponding_institution": "Institute of Theoretical Physics, Chinese Academy of Sciences",
+   "abstract": "During the exploration of a novel environment, hippocampal CA1 neurons rapidly develop place fields to represent a spatial cognitive map of the environment. After formation, place fields are gradually stabilized so that returning to the same environment can recover the previous field locations. Despite stabilized, place cells can still change its field locations in familiar environments after multiple days or weeks, called representation drift. The underlying circuitry mechanisms of cognitive map formation, stabilization and drift are gradually uncovered by emergent experimental studies. However, existing computational models are either over-simplified or lack of experimental support. In this paper, we proposed a computational model of the hippocampal CA1 network that support the formation, stabilization and drift of the cognitive map. In our model, during exposure in a novel environment, place fields are rapidly developed by a BTSP-like plasticity rule with instructive signals generated by VIP interneuron-driven inhibition of OLM interneurons. Newly-formed place fields are gradually stabilized by a potentiation of inhibitory strength from OLM interneurons to pyramidal cells, which suppressed the generation of instructive signals. Our model also uses a stochastically fluctuated intrinsic excitability of pyramidal cells to recapture the drift dynamic of the cognitive map. Therefore, our model provided a network-level understanding of mechanisms underlying a variety of cognitive map phenomena.",
+   "url": "https://doi.org/10.64898/2026.12.22.775802",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.21.775914",
+   "title": "Bottom-up input robustly drives cortical burst firing",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Tang, V. D.",
+    "Mojica Soto-Albors, R.",
+    "Yaeger, C.",
+    "Halgren, M.",
+    "Gao, S.",
+    "Harnett, M."
+   ],
+   "first_author": "Tang, V. D.",
+   "last_author": "Harnett, M.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Mark Harnett",
+   "corresponding_institution": "Massachusetts Institute of Technology",
+   "abstract": "Burst firing in cortical pyramidal neurons has been widely proposed to arise through coincident input to the apical dendritic tuft and the soma. This arrangement would provide a privileged output mode to convey specific information about top-down input. However, the contribution of this mechanism to burst firing in the awake neocortex remains unclear. Here we combined Neuropixels recordings, targeted optogenetic perturbations, and in vivo whole-cell recordings in mouse primary visual cortex to investigate the contributions of feedforward and feedback-associated apical dendritic input to burst firing. We found that bursts were highly prevalent across cortical layers and strongly recruited by classical bottom-up visual stimuli with response latencies consistent with rapid feedforward drive. Inverse stimuli, previously shown to preferentially engage active apical dendritic events, did not increase burst firing relative to classical stimuli. Moreover, optogenetic inhibition of the apical tuft had only modest effects on burst fraction and did not preferentially disrupt inverse tuning. Whole-cell recordings revealed distinct subthreshold dynamics preceding bursts and tonic spikes, with bursts arising from more rapid membrane depolarization. Together, these findings demonstrate that rapid feedforward drive robustly recruits sensory-evoked bursting in awake V1, challenging the prevailing view that cortical bursts predominantly arise through feedback-driven apical coincidence mechanisms.",
+   "url": "https://doi.org/10.64898/2026.12.21.775914",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.22.776030",
+   "title": "A generative neocortical-hippocampal network model of memory replay",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Fontaine, L.",
+    "Alexandre, F."
+   ],
+   "first_author": "Fontaine, L.",
+   "last_author": "Alexandre, F.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Lucie Fontaine",
+   "corresponding_institution": "Inria Bordeaux",
+   "abstract": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generalize. The hippocampus replays the stored experiences back to the neocortex, where they are slowly transformed into semantic memory during memory consolidation. Recent work indicates that replay in the hippocampus not only recapitulates past experiences, but also generates novel experiences, suggesting the idea that replay is also a generative process. These two forms of replay were implemented in neural networks as \"experience replay'' and \"generative replay''. Whereas replay is thought to originate in CA3, where the memories are supposed to be stored, it is not clear how the sparse, pattern-separated representations in CA3 could support the generation of novel experiences, which would require a degree of generalization. We propose a computational model of the hippocampus, connected to a predictive coding model of the neocortex, to study the origin of memory replay in the hippocampus. We find that the nature of the representations in CA3 is well suited to fast storage, but comes at the cost of not being able to generalize, limiting its ability to generate novel patterns. On the contrary, we observe that CA1 gradually extracts the structure from experiences, much like the neocortex, enabling it to generalize across experiences and thus to generate novel patterns. These findings suggest that complementary learning pathways within the hippocampus support its dual role in memorization and generalization, providing a plausible implementation of experience replay and generative replay in the hippocampus.",
+   "url": "https://doi.org/10.64898/2026.12.22.776030",
+   "type": "neuroscience",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.18.775251",
+   "title": "Oncogenome characterization of canine oral squamous cell carcinoma identifies TP53 and BRAF as drivers and nominates MYC as a cross-species therapeutic target",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Armas-Jimenez, A.-C.",
+    "Stephanou, A.",
+    "Byron, M.",
+    "Katt, W. P.",
+    "Cook, S. R.",
+    "Abdshahzadeh, H.",
+    "Guscetti, F.",
+    "Champion, C. P.",
+    "Duhamel, G. E.",
+    "Sethupathy, P.",
+    "Markkanen, E.",
+    "Evans, J. M.",
+    "Peralta, S."
+   ],
+   "first_author": "Armas-Jimenez, A.-C.",
+   "last_author": "Peralta, S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Jacquelyn M. Evans",
+   "corresponding_institution": "Baker Institute for Animal Health, College of Veterinary Medicine, Cornell University",
+   "abstract": "Oral squamous cell carcinoma (OSCC) is one of the most common human oral tumors. Despite its prevalence, survival rates have not improved over the last decade, underscoring the need for improved translational models to explore novel therapeutic modalities. Canine oral squamous cell carcinoma (cOSCC) is a naturally occurring and locally invasive epithelial-derived tumor that represents the second most frequently diagnosed oral cancer in dogs. To establish the mutational landscape of cOSCC, we generated whole genome sequencing (WGS) data from 35 tumor-normal pairs and profiled somatic variants and copy number alterations. TP53 and BRAF emerged as mutually exclusive drivers of cOSCC, with TP53 mutation status associated with increased tumor mutational burden. The most common somatic alteration was copy number amplification of canine chromosome 13 (CFA13). Integration with published single nucleus RNA sequencing data revealed that CFA13 amplified tumors exhibited upregulation of MYC and its targets. These findings were replicated in an independent cohort of 25 tumors. Preliminary drug screening further supported MYC as a therapeutic target. We observed conserved mutational signatures between canine and human OSCC that have been attributed to UV-light, tobacco smoke exposure, and oxidative damage in human cancers. Germline variants were identified in FAT1, which confers predisposition to OSCC in humans, and DNA repair genes such as NBN. This work reveals potential environmental and genetic risk factors for cOSCC, as well as cross-species conservation of TP53 and MYC alterations, supporting the translational value of naturally occurring cancers in companion animals.",
+   "url": "https://doi.org/10.64898/2026.12.18.775251",
+   "type": "cancer biology",
+   "version": "1",
+   "hits": [
+    "core",
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.18.775125",
+   "title": "Developmental plasticity of lymphoid progenitors in dendritic cell ontogeny during antiviral inflammation",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Hsiao, Y.-L.",
+    "Rodewald, H.-R.",
+    "Dzhagalov, I. L.",
+    "Lee, C.-K."
+   ],
+   "first_author": "Hsiao, Y.-L.",
+   "last_author": "Lee, C.-K.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Chien-Kuo Lee",
+   "corresponding_institution": "National Taiwan University College of Medicine",
+   "abstract": "Conventional dendritic cells (cDCs) arise from lymphoid and myeloid progenitors, but whether these parallel routes are differentially deployed during inflammation remains unclear. Combining in vitro differentiation with Il7r-Cre fate mapping, we show that Toll-like receptor 7 (TLR7) stimulation and influenza A virus (IAV) infection redirect lymphoid progenitors from a default plasmacytoid DC (pDC) fate toward cDC differentiation. Transcriptomic profiling reveals that TLR7 activation attenuates pDC priming while inducing a cDC-associated program, a rewiring that requires IFNAR1 or STAT1. In vivo IAV infection expands lymphoid-derived type 2 cDC precursors (pre-cDC2s) in the bone marrow, while leaving the myeloid-derived pre-cDC2 pool intact. Single-cell profiling shows that lymphoid- and myeloid-derived pre-cDC2s converge on a shared cDC2 identity yet retain origin-associated transcriptional programs. These findings identify lymphoid progenitors as an inducible source of cDC2s and reveal origin-selective control of DC output during antiviral inflammation.",
+   "url": "https://doi.org/10.64898/2026.12.18.775125",
+   "type": "immunology",
+   "version": "1",
+   "hits": [
+    "core"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.17.771069",
+   "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Zhang, Y.",
+    "Carvalho, L. M. A. R.",
+    "Skehel, J. M."
+   ],
+   "first_author": "Zhang, Y.",
+   "last_author": "Skehel, J. M.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Yujia Zhang",
+   "corresponding_institution": "The Francis Crick Institute",
+   "abstract": "In recent years, the proteomics field has experienced significant technical innovations, with modern instruments providing record numbers of protein identifications and a concomitant decrease in the chromatography gradient lengths needed to achieve them. This has shifted the bottleneck in the proteomics pipeline from data generation to data search and downstream processing. Here, we present ProteomeFlow, a free, open-source, local desktop application for visual exploration and analysis of post-search proteomics data, supporting most types of experimental settings used in modern proteomics. The software includes a node-tree-based pipeline editor, accessible and interactive data loading capabilities, a robust statistics toolset, and a diverse array of visualization options for data quality control and result visualization, all encompassed in a modern dynamic interface with a multitude of customization options. ProteomeFlow provides a low barrier of entry into proteomics data processing for non-proteomics experts, while simultaneously being able to handle complex, multi-layered datasets generated by experienced users, with the end goal of facilitating the sharing of biological findings from proteomics data with the wider scientific community in a more accessible and reproducible manner.",
+   "url": "https://doi.org/10.64898/2026.12.17.771069",
+   "type": "bioinformatics",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.17.774951",
+   "title": "Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Su, E. L.",
+    "Sun, G.",
+    "Huckvale, E. D.",
+    "Moseley, H. N. B."
+   ],
+   "first_author": "Su, E. L.",
+   "last_author": "Moseley, H. N. B.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Hunter N.B. Moseley",
+   "corresponding_institution": "University of Kentucky",
+   "abstract": "Background/Objectives: A large portion of metabolites in metabolomics datasets are poorly annotated. While machine learning methods have been developed for metabolite-pathway annotations, methods for predictive placement of metabolites within pathways are lacking. Estimating metabolic span between metabolites using reaction atom and mapped atom counts provides atom-resolution metrics for intra-network placement, which can improve the biological interoperability of metabolite data lacking metabolic network annotations, especially in metabolomics studies. Methods: We developed a computational framework for predicting metabolic span, including a deterministic reaction atom identification algorithm, a stereochemistry resolution algorithm, an optimized metabolic reaction path search algorithm, and multilayer perceptron (MLP) regression models for predicting reaction atom and mapped atom counts from the chemical structures of metabolite compound pairs. Using data from KEGG, we generated a series of machine-learning datasets for these regression modeling tasks. Results: Our reaction center classification algorithm reproduced KEGG RCLASS's manually curated annotations with 98.71% accuracy, significantly outperforming KEGG's own E-zyme tools. Our optimized path search algorithm allows for the generation of much larger machine-learning training datasets containing metabolite compound pairs separated by up to 12 reactions across networks. The best MLP models trained on our largest datasets achieved very high predictive accuracy (R-squared > 0.99) with very low error (MAE [≤] 0.16) for both reaction atom count and mapped atom count regression. Generally, models trained on larger, stereochemistry-resolved and stereochemistry-enumerated datasets performed better than models trained on smaller datasets with some ambiguous stereochemistry. Conclusions: Our results show that metabolic span metrics can be accurately regressed from the chemical structures of metabolite compound pairs. Our work provides a potential method for relating orphan metabolites to known metabolites, allowing for precise placement of orphan metabolites within metabolic networks, which may improve the biological interpretation of incompletely annotated metabolomics datasets.",
+   "url": "https://doi.org/10.64898/2026.12.17.774951",
+   "type": "systems biology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.17.774864",
+   "title": "Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Tigue, M. L.",
+    "Chi, C.",
+    "Chen, H.",
+    "Loberg, M. A.",
+    "Chen, S.-C.",
+    "Wu, C.-C.",
+    "Xu, G. J.",
+    "Wahoski, C. C.",
+    "Caroland, K. P.",
+    "Shaddy, S. M.",
+    "Netterville, J. L.",
+    "Rohde, S. L.",
+    "Solorzano, C. C.",
+    "Bischoff, L. A.",
+    "Baregamian, N.",
+    "Belcher, R. H.",
+    "Murphy, B. A.",
+    "Choe, J. H.",
+    "Wang, J. R.",
+    "Huang, E. C.",
+    "Kagohara, L. T.",
+    "Lee, E.",
+    "Sheng, Q.",
+    "Weiss, V. L."
+   ],
+   "first_author": "Tigue, M. L.",
+   "last_author": "Weiss, V. L.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Vivian L Weiss",
+   "corresponding_institution": "Vanderbilt University Medical Center",
+   "abstract": "Tumor-associated macrophages (TAMs) are plastic immune cells that adopt diverse, tissue-specific states and shape the tumor microenvironment. The role of TAMs in thyroid cancer has been understudied despite the high incidence of this cancer. To better understand TAM biology across the spectrum of indolent papillary thyroid carcinoma (PTC) to lethal anaplastic thyroid carcinoma (ATC), we used an integrated single-cell RNA sequencing atlas to define four distinct TAM populations: FOLR2+, SPP1+MARCO+, CXCL10+, and IL1B+. We then used multiplex immunofluorescence and 10x Visium spatial transcriptomics to map their localization and predicted signaling. Finally, we assessed their association with clinical outcomes across three separate bulk sequencing cohorts. We found that all four macrophage populations were present in PTC and ATC, but macrophage composition and interactions shifted with histology. FOLR2+ macrophages showed histology-dependent patterns of cancer-associated fibroblast (CAF) co-localization and predicted signaling. SPP1+MARCO+ macrophages were found at necrotic borders in ATC, and MARCO expression was associated with shorter progression-free survival in the mixed-histology VUMC/UW cohort and in two PTC-only cohorts. CXCL10+ macrophages were enriched in lymphocyte-rich tissues and localized with T cells. Finally, IL1B+ macrophages co-localized with inflammatory cancer-associated fibroblasts (iCAFs) and supported an inflammatory niche that was tumor-distant. Overall, we defined and spatially mapped four distinct macrophage populations across well-differentiated and aggressive thyroid cancers and discovered MARCO expression was associated with poor outcome. This study provides crucial information about macrophage subtypes and their interactions within the tumor microenvironment, laying a foundation for improved diagnostics, prognostication, and immunotherapy for thyroid cancer.",
+   "url": "https://doi.org/10.64898/2026.12.17.774864",
+   "type": "immunology",
+   "version": "1",
+   "hits": [
+    "core",
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.17.774884",
+   "title": "Trafficking protein TMED5 regulates plasma cholesterol and triglycerides by promoting the intracellular glycomaturation of LPL and LIPC",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Deng, M.",
+    "Defour, M.",
+    "Landfors, F.",
+    "Wolters, J. C.",
+    "Kuivenhoven, J.-A.",
+    "van de Sluis, B.",
+    "Kersten, S."
+   ],
+   "first_author": "Deng, M.",
+   "last_author": "Kersten, S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Sander Kersten",
+   "corresponding_institution": "Cornell University",
+   "abstract": "Elevated plasma cholesterol and triglycerides increase the risk of atherosclerotic cardiovascular disease. The enzymes hepatic lipase (LIPC) and lipoprotein lipase (LPL) lower plasma cholesterol and triglyceride levels. How the production of LIPC and LPL is regulated is not well understood. Here, we identify TMED5, a member of a family of cargo receptors that mediate ER-Golgi vesicular transport, as a protein required for the intracellular processing of LIPC and LPL. Without TMED5, the glycomaturation of LIPC and LPL is impaired, leading to the accumulation and secretion of partially inactive LIPC and LPL by the liver and adipose tissue, respectively. Consequently, plasma cholesterol and triglycerides are significantly elevated in Tmed5-/- mice. Restoration of TMED5 levels in the liver of Tmed5-/- mice normalized LIPC and plasma cholesterol levels but not triglycerides. Overall, our data indicate that TMED5 is a novel determinant of plasma cholesterol and triglycerides by promoting the glycomaturation of LIPC and LPL.",
+   "url": "https://doi.org/10.64898/2026.12.17.774884",
+   "type": "molecular biology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.17.773522",
+   "title": "Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease",
+   "journal": "biorxiv",
+   "date": "2026-12-27",
+   "source": "biorxiv",
+   "authors": [
+    "Wang, Y.",
+    "Zhang, Z.",
+    "Yin, Z.",
+    "Li, Z.",
+    "Zheng, G.",
+    "Wang, W.",
+    "Guo, Y.",
+    "Gu, W."
+   ],
+   "first_author": "Wang, Y.",
+   "last_author": "Gu, W.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Ya Guo",
+   "corresponding_institution": "Shanghai Pudong New Area People's Hospital, Shanghai Jiao Tong University School of Medicine",
+   "abstract": "Chronic obstructive pulmonary disease (COPD) is a leading cause of morbidity and mortality worldwide, accounting for approximately 3.4 million deaths in 2023. Although numerous COPD-associated variants have been identified, their functional consequences remain incompletely characterized, particularly for those within enhancers and promoters, limiting their potential utility in disease prevention and management. Here, using massively parallel reporter assays (MPRA), we identified 310 significant enhancer variants and 53 significant promoter variants associated with 50 protein-coding genes. Enhancer variants preferentially altered motifs associated with AP-1/ATF, ETS, GLIS2, and TEAD factors, potentially affecting signaling-responsive transcriptional programs. In contrast, promoter variants significantly affected GC-rich motifs, with some disrupting core promoter elements, including the initiator (Inr). Furthermore, multi-omics analyses prioritized putative target genes for enhancer variants, and CRISPRi-mediated repression of an endogenous enhancer significantly reduced NTN4 expression, supporting its regulatory function. Notably, 37 of the 50 promoter-associated genes (74%) were not linked to enhancer-associated variants, underscoring the complementary value of promoter variant screening. These genes were enriched in biological processes related to stimulus responses, signaling, and cell communication (27 genes, 54%), as well as clinically relevant traits involving respiratory disease biomarkers and pulmonary function (20 genes, 40%). Furthermore, 13 genes (26%) were differentially expressed in inflamed cell states derived from COPD patients. Together, these findings reveal distinct yet complementary regulatory architectures, through which enhancer and promoter variants may influence different sets of genes and contribute to inter-individual variation in COPD susceptibility. This study provides an MPRA-based framework for functionally interpreting noncoding genetic variation in complex diseases.",
+   "url": "https://doi.org/10.64898/2026.12.17.773522",
+   "type": "genetics",
+   "version": "1",
+   "hits": [
+    "secondary"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.24.26371445",
+   "title": "Prior infarcts in the left or right hemisphere and recovery from aphasia after a new left-hemisphere stroke",
+   "journal": "medrxiv",
+   "date": "2026-12-27",
+   "source": "medrxiv",
+   "authors": [
+    "Marte, M. J.",
+    "Gudenkauf, J. C.",
+    "Kelly, L.",
+    "Diaz-Carr, I.",
+    "Faria, A. V.",
+    "Stockbridge, M. D.",
+    "Hillis, A. E."
+   ],
+   "first_author": "Marte, M. J.",
+   "last_author": "Hillis, A. E.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Argye E. Hillis",
+   "corresponding_institution": "Johns Hopkins University School of Medicine",
+   "abstract": "Patients with a prior infarct are often excluded from aphasia research, and it is unclear whether and to what extent earlier damage to the left or right hemisphere worsens aphasia after a new left-hemisphere stroke and/or limits recovery. We studied 263 patients with acute left-hemisphere ischemic stroke, tested with the Western Aphasia Battery-Revised a median of 3 days after onset: 207 without a prior infarct, 33 with a prior left-hemisphere and 32 with a prior right-hemisphere infarct (9 had both). A model trained in first-stroke patients predicted each patient's acute Aphasia Quotient (AQ) from the new lesion, and recovery was modeled in 127 followed patients. Neither adjusted acute AQ (both p [≥] .17) nor AQ relative to lesion-based prediction (both p [≥] .12) differed significantly with a prior left or right infarct. After larger new strokes, patients with a prior right infarct scored further below prediction than first-stroke patients (-18.5 points, p = .025; interaction with stroke size p = .021), unlike those with a prior left infarct (interaction p = .64). At the same acute AQ, first-stroke patients gained 22.5 points over 12 months, and both prior-infarct groups gained significantly less (prior left -12.1 points, 95% CI [-22.0, -2.3]; prior right -13.5, 95% CI [-22.8, -4.2]). A prior infarct was associated with less recovery over the first year, and first-stroke models may overestimate these patients' outcomes.",
+   "url": "https://doi.org/10.64898/2026.12.24.26371445",
+   "type": "neurology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.24.26371447",
+   "title": "Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance",
+   "journal": "medrxiv",
+   "date": "2026-12-27",
+   "source": "medrxiv",
+   "authors": [
+    "Woods, D. L.",
+    "Kronenberger, O.",
+    "Hall, K.",
+    "Jaramillo, I.",
+    "Blank, M.",
+    "Geraci, K.",
+    "Pebler, P.",
+    "Johnson, D. K."
+   ],
+   "first_author": "Woods, D. L.",
+   "last_author": "Johnson, D. K.",
+   "last_author_affiliation": "",
+   "corresponding_author": "David L. Woods",
+   "corresponding_institution": "Neurobehavioral Systems, Inc., Berkeley, CA",
+   "abstract": "Background. Automated speech and language measures (SLMs) extracted during cognitive testing correlate with conventional cognitive test scores. However, it remains unclear whether SLMs capture additional dimensions of cognitive performance. We investigated whether lexical-semantic production (LS) and temporal spoken fluency (SF) represent distinguishable cognitive factors when modeled alongside conventional cognitive measures. Methods. We tested 2,157 healthy community-dwelling adults aged 18-89 years using 18 tests of the California Cognitive Assessment Battery (CCAB), which generated 33 SLMs from four discursive speech samples and two read-aloud tasks, as well as 59 more conventional performance measures. Measures were grouped into multitask parcels representing verbal executive function (EF), processing speed (PS), episodic memory (EM), LS, and SF. Domain assignments were evaluated using exploratory graph analysis. Bifactor-(S-1) confirmatory factor models were fitted to raw and demographically adjusted scores. Restricted models tested whether LS and SF could be combined, merged with conventional domains, or eliminated as separate factors. Robustness was evaluated using alternative reference domains, invariance analyses, and an expanded battery that added 15 SLM and 25 non-SLM measures from nine additional tests in 1,035 participants. Results. The primary five-domain bifactor-(S-1) model, with EF as the reference domain, fit well before and after comprehensive demographic residualization (robust CFI = 0.990 and 0.991; RMSEA = 0.052 and 0.041, respectively). LS and SF showed substantial specific-factor loadings in raw scores (0.78 and 0.66-0.68, respectively), which increased after residualization (0.85-0.86 and 0.71-0.72). Combining LS and SF into a single speech factor, merging LS with EM or SF with PS, or eliminating either or both speech-specific factors substantially worsened model fit (BIC increases of at least 776). LS was associated with vocabulary, whereas SF was more strongly associated with processing speed. The distinction between LS and SF persisted across models with EM and PS reference domains and in task-adjusted multitrait-multimethod analyses. With comprehensive demographic adjustment, conventional cognitive factors, including the EF-referenced general factor and PS and EM specific factors, accounted for only 20% of the model-estimated common variance of LS and 33% of SF. Conclusions. Quantifying speech and language performance during cognitive testing reveals distinguishable dimensions of cognitive performance that are inadequately represented by the conventional cognitive domains examined here or by a unitary speech factor. Separately scoring LS and SF preserves psychometrically distinct information and provides insight into the complex cognitive operations underlying discursive speech.",
+   "url": "https://doi.org/10.64898/2026.12.24.26371447",
+   "type": "neurology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.24.26371394",
+   "title": "A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers",
+   "journal": "medrxiv",
+   "date": "2026-12-27",
+   "source": "medrxiv",
+   "authors": [
+    "Kalia, V.",
+    "Udhani, H.",
+    "Dubey, S.",
+    "Nandakumar, R.",
+    "Reyes, D.",
+    "Manly, J. J.",
+    "Brickman, A. M.",
+    "Gu, Y.",
+    "Honig, L. S.",
+    "Mayeux, R. P.",
+    "Miller, G. W.",
+    "Vardarajan, B."
+   ],
+   "first_author": "Kalia, V.",
+   "last_author": "Vardarajan, B.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Vrinda Kalia",
+   "corresponding_institution": "Department of Environmental Health Sciences, Mailman School of Public Health, Columbia University.  722 West 168th Street, New York, NY  10032",
+   "abstract": "Importance: Impaired kidney function has been linked both to increased AD biomarkers, as well as to increased risk of AD, but studies exploring the relationship between creatinine levels over time and AD biomarkers have been limited. Objective: To determine the relationship of kidney function with AD diagnosis and AD blood biomarker concentrations. Design: We analyzed longitudinal plasma samples acquired at three time points from individuals between 1994 and 2021, in the Washington Heights, Hamilton Heights, and Inwood Columbia Aging Project. Setting: Community-based prospective cohort study. Participants: The group comprised non-Hispanic White (23.2%), non-Hispanic Black (23.8%), and Caribbean Hispanic (53%) individuals. Women accounted for 68.2% of the participants. Exposures: Creatinine levels were measured in plasma samples using high-resolution mass spectrometry and metabolite identity was confirmed using a chemical standard. A latent class mixed model was used to identify two longitudinal trajectories: stable creatinine (SC) and increasing creatinine (IC). Main Outcome(s) and Measure(s): AD diagnoses based on a biomarker-based cut-off (BM+AD): plasma P-tau181 [≥] 2.63 pg/mL, irrespective of clinical symptoms. Alzheimer's disease related biomarker concentrations: Ptau181, NfL, GFAP, A{beta}42/A{beta}40 and their trajectories. Results: Among 617 participants (mean age of 80 [6.65] years at third time point), there were 304 individuals designated as BM+AD (49.3%, defined as biomarker positive with or without clinical symptoms), and 44 individuals diagnosed with other dementia (7.1%, defined as presence of clinical symptoms without biomarker positivity) by the third time point. Plasma creatinine was associated with an increased risk of both diagnoses. It was also positively associated with: P-tau181 levels in BM+AD and other dementia groups, NfL in BM+AD and controls, GFAP in BM+AD and other dementia, and it was negatively associated with A{beta}42/A{beta}40 among those with BM+AD. There were no differences in sex, ethnic group, age, APOE-{epsilon}4 alleles, or follow up time between participants in the SC (N = 321, 52%) and IC (N=296, 48%) groups. The IC group had higher levels of P-tau181 (OR, 1.25, 95% CI,1.04 -- 1.50) and NfL (OR, 1.47, 95% CI,1.19 -- 1.81) and a 35% higher risk of BM+AD (AHR, 1.35, 95% CI, 1.03 -- 1.76). The IC group also had higher levels of uremic toxins, including indoxyl sulfate, kynurenine, uric acid and asymmetric dimethylarginine. There was no significant difference in GFAP or A{beta}42/A{beta}40 between the two groups nor was there a difference in the incidence rate of other dementia (AHR, 0.76, 95% CI, 0.42 -- 1.39). Conclusion and Relevance: As creatinine levels increased there was an increase in AD biomarker levels, and classification of the sample based on longitudinal creatinine trajectories showed a greater risk of a diagnosis of BM+AD among those with increasing creatinine.",
+   "url": "https://doi.org/10.64898/2026.12.24.26371394",
+   "type": "neurology",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.25.26371472",
+   "title": "Survival and predictors of mortality among men with prostate cancer at a tertiary oncology centre in Lagos, Nigeria: a six-year retrospective cohort study",
+   "journal": "medrxiv",
+   "date": "2026-12-27",
+   "source": "medrxiv",
+   "authors": [
+    "Ovueferie, L. O.",
+    "Adebowale, A. S."
+   ],
+   "first_author": "Ovueferie, L. O.",
+   "last_author": "Adebowale, A. S.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Lilyfield Onanefe Ovueferie",
+   "corresponding_institution": "University Of Ibadan",
+   "abstract": "Background. Although prostate cancer is the most common malignancy in Nigeria, there are very few facility-level estimates of survival from Nigerian treatment centres. This study estimated overall survival and determined the factors associated with mortality in men treated for prostate cancer at a tertiary oncology centre in Lagos, Nigeria. Methods. A retrospective cohort design was used. The records of 1458 men were reviewed who were diagnosed with prostate cancer based on a biopsy from January 2019 to December 2024. Time to event was calculated as the time from diagnosis to death or last documented contact. 1,372 records had computable follow-up, while 86 records had dates that were not usable. Of these, 711 had a documented outcome status, and were included in the main analysis cohort; 661 of whom were untraced were analysed in a prespecified sensitivity analysis. The Kaplan-Meier method was used to estimate overall survival and log-rank test was used to compare the survival between treatment groups. Two Cox proportional hazards models were fit, one without adjustment and the other with adjustment for the other factors. Significance level used for the analyses was 5%. Results. The mean age of diagnosis was 65.1 (9.4) years. At presentation, 45.5% presented with Stage IV disease, 46.3% with bone metastasis, 66.9% with a PSA >20 ng/mL and 33.9% with ISUP grade group 5. In the main group, 167 deaths were recorded during a median follow-up period of 15.4 months. Overall survival was 90.4% at one year (95% CI 87.6-92.6), 83.4% at two years (79.6-86.5) and 73.4% at three years (68.3-77.8), with a median survival of 51.8 months (47.4-60.4). There was no significant difference in survival by surgery (p = 0.101), chemotherapy (p = 0.172), radiotherapy (p = 0.337) or hormonal therapy (p = 0.71). In the multivariable Cox model (n = 551, 104 deaths, concordance 0.766), four factors independently predicted mortality: bone metastasis, HR 3.99 (95% CI 2.42-6.57; p < 0.001); age per ten years, HR 1.45 (95% CI 1.17-1.79; p < 0.001); ISUP grade group per unit increase, HR 1.28 (95% CI 1.08-1.5; p = 0.003); and PSA per log unit, HR 1.19 (95% CI 1.06-1.34; p = 0.004). Two-year survival ranged from 49.8% to 89.9% in sensitivity analysis and hazard ratios remained unchanged with reasonable assumptions. Conclusions. Prostate cancer patients at this centre are advanced, high grade. No treatment modality was found to have an independent survival benefit, with bone metastasis, older age and higher grade and PSA found to be independent predictors of death, reflecting the allocation by disease severity rather than by protocol. Absolute survival rates are affected by incomplete ascertainment of outcomes and improved follow-up in the registry is essential for accurate monitoring of cancer services.",
+   "url": "https://doi.org/10.64898/2026.12.25.26371472",
+   "type": "oncology",
+   "version": "1",
+   "hits": [
+    "disease"
+   ]
+  },
+  {
+   "doi": "10.64898/2026.12.24.26371433",
+   "title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
+   "journal": "medrxiv",
+   "date": "2026-12-27",
+   "source": "medrxiv",
+   "authors": [
+    "Wang, T.",
+    "Wang, T.",
+    "Wang, J.",
+    "Li, J."
+   ],
+   "first_author": "Wang, T.",
+   "last_author": "Li, J.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Tian Wang",
+   "corresponding_institution": "Hebei Medical University",
+   "abstract": "Abstract Background: Small-sample studies (e.g., rare diseases) are fundamentally constrained by limited cohort sizes. Traditional methods require large samples to achieve statistical power, which may result in many signals being undetected, thereby hindering mechanistic exploration and biomarker discovery. Methods: We developed a GNN-PU-virtual knockout framework specifically designed for small-sample epigenomics. A disease-specific co-methylation network was constructed, and a graph attention network was trained to predict genome-wide CpG pathogenicity, followed by virtual knockout validation of candidate loci. Using Sotos syndrome as a proof-of-principle, we demonstrate the framework's ability to uncover hidden drivers beyond the reach of traditional methods. Results: The model achieved an AUC of 0.744 and identified 831 high-confidence novel CpGs not detected by traditional methods, of which 57.6% were uniquely detected by GNN-PU. In male samples, virtual knockout revealed the three strongest candidates on the X chromosome (|Cohen's d| > 1.9), adjacent to TAZ, G6PD, and IKBKG. Sequence analysis showed enrichment of CTCF/SP/KLF motifs, suggesting that Alu elements may serve as regulatory platforms. Pathway enrichment analysis suggested the possible involvement of semaphorin-plexin signaling and Th1/Th2 differentiation. Conclusions: In male samples, we identified X-chromosomal epigenetic hotspots and propose four testable hypotheses: X-chromosomal 'regulatory hotspots' coordinately influence multiple genes; NSD1 mutations exert bidirectional methylation effects; Alu elements may serve as regulatory platforms; and neuro-immune crosstalk may be dysregulated. Methodologically, 57.6% of novel candidates were missed by traditional methods, suggesting an advantage of this framework in detecting subtle signals. Clinically, X-chromosomal hotspots may serve as screening biomarkers in male patients, and the functions of TAZ and G6PD suggest the potential value of antioxidant interventions. These findings require validation in independent cohorts.",
+   "url": "https://doi.org/10.64898/2026.12.24.26371433",
+   "type": "genetic and genomic medicine",
+   "version": "1",
+   "hits": []
+  },
+  {
+   "doi": "10.64898/2026.12.24.26371438",
+   "title": "Barriers and facilitators to seeking emergency medical care for young adults with acute stroke - a qualitative study",
+   "journal": "medrxiv",
+   "date": "2026-12-27",
+   "source": "medrxiv",
+   "authors": [
+    "Jones, D.",
+    "Huggins, H.",
+    "Han, P.",
+    "Leung, L. Y."
+   ],
+   "first_author": "Jones, D.",
+   "last_author": "Leung, L. Y.",
+   "last_author_affiliation": "",
+   "corresponding_author": "Lester Y Leung",
+   "corresponding_institution": "Tufts Medical Center",
+   "abstract": "Background: Youngs adults with acute stroke often present to emergency medical care later than older adults, but reasons for this delay have not been identified. Methods: Patients seen at the Stroke Clinic were invited to participate in qualitative semi-structured interviews about their initial experience seeking and receiving medical care for first time acute stroke. Purposeful sampling was implemented to increase diversity in sex, race, and stroke etiology. Interviews were audio-recorded and transcribed. A constant comparative method was used to develop a coding schema, find consensus, and iteratively explore emergent themes until thematic saturation was achieved. Results: Thirteen patients agreed to participate in the study: 8 were women, and 4 were non-white. The participants described several common barriers and facilitators to seeking emergency medical care at stroke onset: these clustered around knowledge gaps or assets, physical circumstances, and financial circumstances. Knowledge gaps included limited recognition of stroke symptoms, unawareness of stroke as a condition affecting young adults, and alternative explanations for symptoms as barriers to seeking care, whereas knowledge assets included prior knowledge of stroke symptoms (e.g. from family). Some patients sought medical care only after identifying what they perceived to be concerning characteristics of symptoms (e.g. persistent, associated with pain), reflecting educational challenges in establishing optimal thresholds for seeking care. Physical circumstances included circumstances at the onset of stroke (e.g. being alone, being unable to call for help) as a barrier or presence of a companion as a facilitator. Financial circumstances such as prioritization of work over health and concerns over insurance coverage were barriers to seeking care. Conclusion: Knowledge of stroke continues to drive patient decisions to seek emergency medical care, but physical circumstances and financial concerns also affect this decision and may be useful targets for interventions to improve patient healthcare-seeking strategies.",
+   "url": "https://doi.org/10.64898/2026.12.24.26371438",
+   "type": "neurology",
+   "version": "1",
+   "hits": []
+  }
+ ]
+}

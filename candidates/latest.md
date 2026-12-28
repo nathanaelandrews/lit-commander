@@ -1,12 +1,12 @@
-# Candidates collected 2026-12-27
+# Candidates collected 2026-12-28
 
-Windows: journals 2026-12-24 to 2026-12-27, preprints 2026-12-24 to 2026-12-26. Items collected on earlier days are excluded.
+Windows: journals 2026-12-25 to 2026-12-28, preprints 2026-12-25 to 2026-12-27. Items collected on earlier days are excluded.
 
 ## Source status (records returned by each source in the latest run, before de-duplication)
 
 - crossref:Nature: ok, 0 items
-- crossref:Science: ok, 43 items
-- crossref:Cell: ok, 7 items
+- crossref:Science: ok, 0 items
+- crossref:Cell: ok, 0 items
 - crossref:Nature Methods: ok, 0 items
 - crossref:Nature Biotechnology: ok, 0 items
 - crossref:Nature Genetics: ok, 0 items
@@ -17,172 +17,94 @@ Windows: journals 2026-12-24 to 2026-12-27, preprints 2026-12-24 to 2026-12-26. 
 - crossref:Nature Neuroscience: ok, 0 items
 - crossref:Cell Genomics: ok, 0 items
 - crossref:Cell Systems: ok, 0 items
-- crossref:Molecular Cell: ok, 3 items
-- crossref:Cancer Cell: ok, 2 items
+- crossref:Molecular Cell: ok, 1 items
+- crossref:Cancer Cell: ok, 1 items
 - crossref:Neuron: ok, 0 items
 - crossref:Am J Hum Genet: ok, 0 items
 - crossref:Genome Biology: ok, 0 items
 - crossref:Genome Research: ok, 0 items
 - crossref:Cancer Discovery: ok, 0 items
 - crossref:NEJM: ok, 4 items
-- pubmed: ok, 61 items
-- biorxiv: ok, 58 items
-- medrxiv: ok, 3 items
+- pubmed: ok, 0 items
+- biorxiv: ok, 71 items
+- medrxiv: ok, 9 items
 
-## Keyword hits: core / secondary (12)
+## Keyword hits: core / secondary (7)
 
-### Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae
-- biorxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.23.776533
-- First: Sharma, A. | Last: Crisanti, A.
-- Corresponding: Andrea Crisanti (Imperial College London)
-- Tags: secondary | n_authors: 7
-Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of accessible genomic targets. Here, we report the development and characterisation of the first Cas12a-mediated homing suppression gene drive in the major African malaria vector, Anopheles gambiae, targeting a highly conserved sequence within the female-specific exon of the sex-determining gene doublesex (dsx). We demonstrate that Cas12a-mediated gene drive exhibits temperature-dependent super-Mendelian inheritance, with no significant reduction in egg production, larval output or hatching efficiency among heterozygous females carrying the drive allele. Our findings highlight the potential of Cas12a nuclease for developing gene drive systems to control disease vectors and pests.
+### Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.23.776424
+- First: Pesti, B. | Last: Valdeolivas, A.
+- Corresponding: Benedek Pesti (Pharmaceutical Sciences, Roche Pharma Research and Early Development, Roche Innovation Center Basel, Basel, Switzerland; Institute of Animal Pathology, Vetsuiss)
+- Tags: core | n_authors: 19
+Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burden without altering cortical or hippocampal load. Combining multiresolution spatial transcriptomics with immunostaining for amyloid plaques, we uncover that TREM2/A{beta} antibody-mediated modulation triggers an acute, spatially restricted interferon-stimulated program within microglia-enriched plaque niches. This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the necessity of resolving local cellular states when evaluating microglia-targe...
 
-### Haplotype-based relationships for genomic selection and association mapping: a case study in a commercial hybrid maize breeding program
-- biorxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.18.774453
-- First: Kadoumi, R. | Last: Charcosset, A.
-- Corresponding: Romain Kadoumi (Limagrain Field Seeds)
-- Tags: secondary | n_authors: 7
-Continuous improvement of agronomic traits is a major goal of breeding programs. Although genome-wide association studies (GWAS) are typically conducted in diversity panels or designed mapping populations, breeders primarily work with highly selected, related, and continuously renewed material. We tested whether routine breeding data can reveal useful polymorphisms and whether a different genomic covariance modeling would affect inference. We analyzed six phenotypic traits in 24,272 experimental maize hybrids from a commercial European breeding program, comparing haplotype-based genomic relationship matrices (GRMs) with conventional SNP-based GRMs for genomic selection and GWAS. Haplotype-based GRMs modified variance decomposition and genomic predictions across traits. On average 14.5% of the inbreds in the top 10% of selected candidates differed between GRM parameterizations. They also yielded 79 additional significant marker-trait associations, including signals in known flowering- and height-related regions. Haplotypes carrying favorable variants were relevant to modern breeding objectives: shorter plant architecture, stable flowering time, and increased grain yield. These resul...
+### Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.22.776228
+- First: Jones, E. F. | Last: Dougherty, J. D.
+- Corresponding: Joseph D Dougherty (Washington University in St. Louis School of Medicine)
+- Tags: core | n_authors: 26
+MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected >2 million single-cell and spatial transcriptomic profiles across >30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes reve...
 
-### Colonization, assortative mating, elite over-reproduction, discrimination and non-causal genotype associations with social traits
-- biorxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.22.776268
-- First: Nielsen, R. | Last: Nielsen, R.
-- Corresponding: Rasmus Nielsen (University of California, Berkeley)
-- Tags: secondary | n_authors: 1
-Statistical associations between genotype and social outcomes such as wealth, education, and occupational status are often reported in studies of human heritability. We analyze a population-genetic model in which such traits are transmitted entirely socially, with no genetic effects, and ask what associations can be generated by colonization events and assortative mating. In this model, a merger of genetically differentiated groups that installs one group as an economic elite creates a correlation between the trait and every marker in the genome of magnitude up to {surd}F_ST,0, where F_ST,0 is the initial genetic differentiation between the groups. In an infinite population, it then decays by a factor (1 + {rho})/2 per generation, where {rho} is the correlation between mates in the trait. In a finite population, it settles at an equilibrium determined by the effective population size and {rho}. Repeated colonizations, elite over-reproduction, and discrimination can increase the correlation. Even without discrimination, the apparent SNP heritability of a non-genetic trait can remain large for tens to more than 100 generations. We derive the expected squared correlation at the equili...
+### BRPF1 haploinsufficiency disrupts Wnt signaling during human neurodevelopment
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.22.775853
+- First: Thanker, M. | Last: Arboleda, V. A.
+- Corresponding: Valerie A Arboleda (UNIVERSITY OF CALIFORNIA LOS ANGELES)
+- Tags: core | n_authors: 7
+Germline pathogenic variants in BRPF1, a scaffolding subunit of the KAT6A lysine acetyltransferase complex, cause Intellectual Developmental Disorder with Dysmorphic Facies and Ptosis (IDDDFP), a rare chromatinopathy characterized by intellectual disability, language delay, and craniofacial dysmorphism. The molecular mechanisms linking BRPF1 haploinsufficiency to disrupted neurodevelopment remain poorly understood. We engineered the first isogenic human induced pluripotent stem cell (hiPSC) panel harboring five endogenous pathogenic BRPF1 variants, including two previously unreported variants. Variant lines exhibited dosage-dependent loss of BRPF1 transcript and protein through nonsense-mediated decay. Integration of transcriptomic and chromatin profiling identified dosage-dependent loss of BRPF1 occupancy at Wnt pathway gene promoters, accompanied by an increase in gene expression in hiPSCs. During directed neural induction, BRPF1 heterozygous embryoid bodies failed to undergo radial outgrowth despite broadly preserved neural cell-type composition. Single-cell RNA sequencing identified pathway-wide dysregulation of Wnt genes and complete loss of predicted canonical Wnt-mediated in...
 
-### Australia's endangered giant kelp forests face genetic erosion and rising climate exposure
-- biorxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.23.776223
-- First: Scharfenstein, H. J. | Last: Willis, A.
-- Corresponding: Hugo James Scharfenstein (CSIRO)
-- Tags: secondary | n_authors: 8
-Giant kelp (Macrocystis pyrifera) forests are declining worldwide and nowhere is this collapse more evident than in southeast Australia. Yet, conservation and restoration of this endangered foundation species proceed without the genetic baseline needed to assess genetic risk and adaptive potential. We sequenced 632 giant kelp genomes spanning the Australian range and placed them in a global context with 363 published East Pacific genomes. Gene flow was strongly restricted in Australia, while the most imperilled populations were Tasmanian. Northern and western Tasmanian populations, and Port Arthur in the southeast, were most inbred, whereas eastern Tasmanian populations retained higher genetic diversity. Heat-stress assays identified southeast Tasmanian populations as the most heat-sensitive, with heat tolerance increasing in warmer, nutrient-poorer environments. A genome-wide association study identified two loci strongly associated with heat tolerance and 26 with weaker associations, mostly population-restricted, suggesting a polygenic and partly population-specific basis. Genotype-environment associations linked putatively adaptive variation to temperature, salinity and current ...
+### Oncogenome characterization of canine oral squamous cell carcinoma identifies TP53 and BRAF as drivers and nominates MYC as a cross-species therapeutic target
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.18.775251
+- First: Armas-Jimenez, A.-C. | Last: Peralta, S.
+- Corresponding: Jacquelyn M. Evans (Baker Institute for Animal Health, College of Veterinary Medicine, Cornell University)
+- Tags: core, disease | n_authors: 13
+Oral squamous cell carcinoma (OSCC) is one of the most common human oral tumors. Despite its prevalence, survival rates have not improved over the last decade, underscoring the need for improved translational models to explore novel therapeutic modalities. Canine oral squamous cell carcinoma (cOSCC) is a naturally occurring and locally invasive epithelial-derived tumor that represents the second most frequently diagnosed oral cancer in dogs. To establish the mutational landscape of cOSCC, we generated whole genome sequencing (WGS) data from 35 tumor-normal pairs and profiled somatic variants and copy number alterations. TP53 and BRAF emerged as mutually exclusive drivers of cOSCC, with TP53 mutation status associated with increased tumor mutational burden. The most common somatic alteration was copy number amplification of canine chromosome 13 (CFA13). Integration with published single nucleus RNA sequencing data revealed that CFA13 amplified tumors exhibited upregulation of MYC and its targets. These findings were replicated in an independent cohort of 25 tumors. Preliminary drug screening further supported MYC as a therapeutic target. We observed conserved mutational signatures b...
 
-### Dissecting the role of Not5 in regulating cytoplasmic mRNA decay
-- biorxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.24.776618
-- First: Christensen, L. N. | Last: Timp, W.
-- Corresponding: Jeff Coller (Johns Hopkins University)
-- Tags: core | n_authors: 6
-The Ccr4-Not complex monitors ribosomes to trigger codon optimality-dependent mRNA decay by binding the ribosomal E-site via the N-terminal domain of Not5p. However, Not5ps contribution to the individual steps of the mRNA decay pathway remains unclear. Here, we use transcriptome-wide nanopore RNA sequencing to measure poly(A) tail lengths and mRNA abundance at steady state and following transcription shutoff. At steady state, not5? yeast exhibit shorter poly(A) tails than wild-type, resembling the decapping mutant dcp2? rather than the deadenylase mutants ccr4? and caf1?. In line with this, not5? yeast exhibit slower poly(A) tail shortening following transcription shutoff at 37{degrees}C. Deletion of the Not5p N-terminal domain alone does not reproduce the alterations in steady-state poly(A) tail lengths or codon optimality-dependent changes in mRNA abundance observed in not5? yeast. Using reporter decay assays and polysome profiling, we further identify distinct phenotypes associated with these two mutants. Together, our results support a role for Not5p in regulating the transition from deadenylation to decapping and highlight the importance of distinguishing the ribosome-associat...
-
-### A 3D transcriptomic atlas of the queen and worker bumble bee brain
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.22.775911
-- First: Wolf, S. W. | Last: Kocher, S. D.
-- Corresponding: Sarah D. Kocher (Howard Hughes Medical Institute)
-- Tags: core | n_authors: 15
-Linking gene expression to behavior requires knowing both the molecular identities and anatomical addresses of the cells involved. To this end, we combined spatial and single-nucleus transcriptomics to build a three-dimensional atlas of the bumble bee brain. We profiled 1.3 million cells for 101 genes across serial sections of a queen and worker Bombus impatiens brain, mapping spatial profiles to a whole-transcriptome reference to give each cell a paired anatomical and molecular identity. Spatial expression patterns delineate classical insect neuropils and reveal finer subdivisions within regions as well as continuous molecular variation within cell-type boundaries. Between castes, cell-type composition is broadly conserved, and caste-biased expression spans cell types, with the most extensive changes in glia and Kenyon cells. Genes implicated in feeding and reproduction showed higher expression in queen Kenyon cells, whereas other caste differences emerged in the spatial extent of expression. The atlas is available as an interactive community resource.
-
-### Age-Dependent Nuclear to cytoplasmic Redistribution of RNA-Binding Proteins Links Aging to ALS Pathogenesis
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.25.776744
-- First: Juers, A. V. | Last: Hermann, A.
-- Corresponding: Andreas Hermann (Translational Neurodegeneration Section Albrecht Kossel, Department of Neurology, University Medical Center Rostock, Rostock, Germany)
-- Tags: core, disease | n_authors: 5
-Nucleocytoplasmic transport (NCT) maintains cellular compartmentalization and is essential for gene expression, RNA processing and stress responses. Its dysregulation is a hallmark of neuro-degenerative diseases such as amyotrophic lateral sclerosis (ALS), where impaired transport drives cytoplasmic mislocalization of RNA-binding proteins (RBPs). NCT impairment has also been linked to physiological aging, suggesting a mechanistic convergence between aging and neuro-degeneration. To investigate this connection, we profiled nuclear and cytoplasmic protein distribu-tion by unbiased spatial proteomics in human dermal fibroblasts derived from healthy young, mid-age and old donors. Proteins redistributed from nucleus to cytoplasm with age were particularly enriched for RBPs and for RNA metabolism, protein homeostasis, and neurodegenerative disease pathways. We then extended this analysis to fibroblasts in which nucleocytoplasmic localization is compromised at a defined level: the nuclear lamina in Hutchinson-Gilford progeria syndrome (HGPS), the nuclear pore in C9orf72-ALS, and the cargo targeting signal in FUS-ALS. While ag-ing and HGPS were associated with a broad cytoplasmic mislocali...
-
-### Multi-scale subtyping of autism heterogeneity: Integration of genes, brain networks, and behavior
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.22.775877
-- First: Retika, C. | Last: Dapretto, M.
-- Corresponding: Mirella Dapretto (University of California, Los Angeles (UCLA))
-- Tags: secondary | n_authors: 20
-Individuals with autism vary profoundly in symptom severity, co-occurring psychiatric symptoms, and underlying neurobiology. This heterogeneity persists among autistic youth with IQ above 70, underscoring the value of subtyping this population independently of intellectual disability. Prior subtyping studies have largely integrated one or two modalities and focused on core autism traits, overlooking co-occurring psychopathology. Here, we investigated whether integrating neural, genetic, and clinical measures can resolve this heterogeneity into latent subgroups and reveal differences that pooled comparisons would otherwise miss. To capture inter-subject similarity, we applied Similarity Network Fusion (SNF) to resting-state functional MRI (rsfMRI) connectivity, polygenic scores, and clinical measures of both core autism and comorbid traits from 116 autistic youth with cognitive skills in the average range or above. We used metaSNF to generate 800 hyperparameter configurations and selected the most stable solution using unsupervised meta-clustering and subsampling stability. The top solution split participants into two clusters along a behavioral severity axis not explained by full-s...
-
-### Astrocytic aconitase 1 (ACO1) expression declines with the progression of Alzheimer's disease neuropathology across ten regions of the human cerebral cortex
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.19.775465
-- First: Ferreira, B. K. | Last: Freitas, H. R.
-- Corresponding: Hercules Rezende Freitas (Laboratorio de Informatica em Saude (LabInfoS), Departamento de Ciencias Medicas Integradas, Faculdade de Ciencias Medicas, Centro Biomedico, Universidade do Es)
+### Developmental plasticity of lymphoid progenitors in dendritic cell ontogeny during antiviral inflammation
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.18.775125
+- First: Hsiao, Y.-L. | Last: Lee, C.-K.
+- Corresponding: Chien-Kuo Lee (National Taiwan University College of Medicine)
 - Tags: core | n_authors: 4
-We previously found that astrocytic expression of ACO1, the gene encoding cytosolic aconitase, which converts citrate into isocitrate, declines with the progression of Alzheimer's disease (AD) neuropathology in the middle temporal gyrus (MTG). Here, we asked whether this decline extends across the cerebral cortex. To this end, we used the Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD) Multiregion dataset, which added single-nucleus RNA sequencing (snRNA-seq) data from nine further regions of the same donors. We analyzed 6.0 million nuclei from 84 donors spanning the full range of AD neuropathology, from none to high. Each donor contributed to up to ten regions. Twenty-six genes of citrate transport and metabolism were studied and each individual gene was related to region-specific scores of neuropathological progression with a donor-level mixed model. Astrocytic ACO1 declined as pathology advanced ({beta} = -1.06 SD per score unit, p = 7.0 x 10-5). Out of the 26 genes tested in astrocytes, ACO1 was the only astrocytic gene to pass correction for multiple testing (false discovery rate < 0.05), its estimate was negative in all ten regions, and the decline persisted in every ab...
+Conventional dendritic cells (cDCs) arise from lymphoid and myeloid progenitors, but whether these parallel routes are differentially deployed during inflammation remains unclear. Combining in vitro differentiation with Il7r-Cre fate mapping, we show that Toll-like receptor 7 (TLR7) stimulation and influenza A virus (IAV) infection redirect lymphoid progenitors from a default plasmacytoid DC (pDC) fate toward cDC differentiation. Transcriptomic profiling reveals that TLR7 activation attenuates pDC priming while inducing a cDC-associated program, a rewiring that requires IFNAR1 or STAT1. In vivo IAV infection expands lymphoid-derived type 2 cDC precursors (pre-cDC2s) in the bone marrow, while leaving the myeloid-derived pre-cDC2 pool intact. Single-cell profiling shows that lymphoid- and myeloid-derived pre-cDC2s converge on a shared cDC2 identity yet retain origin-associated transcriptional programs. These findings identify lymphoid progenitors as an inducible source of cDC2s and reveal origin-selective control of DC output during antiviral inflammation.
 
-### Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1 amplification-related CRISPR dependencies in breast cancer
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.17.772930
-- First: Priedigkeit, N. | Last: Lin, N. U.
-- Corresponding: Nolan Priedigkeit (Dana-Farber Cancer Institute / Broad Institute of MIT & Harvard)
-- Tags: secondary, disease | n_authors: 23
-Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare. To more comprehensively investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive circulating tumor DNA profiling of 973 samples from 454 patients with hormone receptor-positive/HER2-negative MBC, and genome-scale CRISPR screens to infer functional relevance. High-confidence, cancer-specific fusion RNAs were common, detected in 89% of patients (65% with an in-frame coding fusion). Most fusion pairs were private but converged on recurrent partner genes and functional architectures, including loss-of-function rearrangements involving tumor suppressors, truncal fusions shared across metastatic sites that may represent unusually stable therapeutic targets, and potentially targetable fusions. ESR1 rearrangements, most predicted to truncate the ligand-binding domain, were the most recurrent plasma-detected rearrangement (9.9% cumulatively)--likely missed because of historically insensitive assays and their late emergence. Partners of outlier-expressed, n-of...
+### Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.17.774864
+- First: Tigue, M. L. | Last: Weiss, V. L.
+- Corresponding: Vivian L Weiss (Vanderbilt University Medical Center)
+- Tags: core, disease | n_authors: 24
+Tumor-associated macrophages (TAMs) are plastic immune cells that adopt diverse, tissue-specific states and shape the tumor microenvironment. The role of TAMs in thyroid cancer has been understudied despite the high incidence of this cancer. To better understand TAM biology across the spectrum of indolent papillary thyroid carcinoma (PTC) to lethal anaplastic thyroid carcinoma (ATC), we used an integrated single-cell RNA sequencing atlas to define four distinct TAM populations: FOLR2+, SPP1+MARCO+, CXCL10+, and IL1B+. We then used multiplex immunofluorescence and 10x Visium spatial transcriptomics to map their localization and predicted signaling. Finally, we assessed their association with clinical outcomes across three separate bulk sequencing cohorts. We found that all four macrophage populations were present in PTC and ATC, but macrophage composition and interactions shifted with histology. FOLR2+ macrophages showed histology-dependent patterns of cancer-associated fibroblast (CAF) co-localization and predicted signaling. SPP1+MARCO+ macrophages were found at necrotic borders in ATC, and MARCO expression was associated with shorter progression-free survival in the mixed-histolo...
 
-### NULISA proteomics confirms GBA1 rs3115534 as an African ancestry protein quantitative trait locus
-- medrxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.23.26371372
-- First: Alvarez Jerez, P. | Last: Global Parkinsons Genetics Program (GP2),
-- Corresponding: Pilar Alvarez Jerez (GP2)
-- Tags: secondary | n_authors: 18
-The GBA1 non-coding variant rs3115534-G was recently identified as a remarkably frequent Parkinson's disease (PD) risk factor specific to African and African-admixed populations. While previous work showed that this variant disrupts an intronic branchpoint, leading to aberrant splicing and reduced protein levels, the extent of protein loss remains unquantified. We used the ultra-sensitive NULISATM (NUcleic acid-Linked Immuno-Sandwich Assay) proteomic platform to determine how rs3115534 affects glucocerebrosidase (GCase) protein levels. We analyzed plasma samples from three cohorts from Nigeria, including 172 individuals with PD and related disorders and 783 controls, and performed protein quantitative trait locus (pQTL) analysis to evaluate the association between rs3115534 genotype and GCase levels. Each rs3115534-G allele was associated with lower plasma GCase (beta = -0.187 log2 NPQ per G allele, 95% CI -0.232 to -0.141, p = 5.13 x 10-16; N = 955), corresponding to a 12.1% reduction per allele (95% CI 9.3-14.8%). The association was observed in each of three independent cohorts and was robust to the exclusion of outlying values, confirming rs3115534 as a pQTL for GCase. In addit...
+### Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease
+- biorxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.17.773522
+- First: Wang, Y. | Last: Gu, W.
+- Corresponding: Ya Guo (Shanghai Pudong New Area People's Hospital, Shanghai Jiao Tong University School of Medicine)
+- Tags: secondary | n_authors: 8
+Chronic obstructive pulmonary disease (COPD) is a leading cause of morbidity and mortality worldwide, accounting for approximately 3.4 million deaths in 2023. Although numerous COPD-associated variants have been identified, their functional consequences remain incompletely characterized, particularly for those within enhancers and promoters, limiting their potential utility in disease prevention and management. Here, using massively parallel reporter assays (MPRA), we identified 310 significant enhancer variants and 53 significant promoter variants associated with 50 protein-coding genes. Enhancer variants preferentially altered motifs associated with AP-1/ATF, ETS, GLIS2, and TEAD factors, potentially affecting signaling-responsive transcriptional programs. In contrast, promoter variants significantly affected GC-rich motifs, with some disrupting core promoter elements, including the initiator (Inr). Furthermore, multi-omics analyses prioritized putative target genes for enhancer variants, and CRISPRi-mediated repression of an endogenous enhancer significantly reduced NTN4 expression, supporting its regulatory function. Notably, 37 of the 50 promoter-associated genes (74%) were no...
 
-### BEYOND CYP2C19: A MULTI-OMICS MACHINE LEARNING MODEL FOR CLOPIDOGREL RESPONSE IN AFRICAN AMERICANS
-- medrxiv | 2026-12-25 | https://doi.org/10.64898/2026.12.23.26371360
-- First: Singh, A. | Last: Perera, M.
-- Corresponding: Minoli Perera (Northwestern University)
-- Tags: secondary | n_authors: 17
-Background: Clopidogrel non-response disproportionately affects African Americans (AAs) and contributes to adverse cardiovascular outcomes, with existing predictors explaining limited response variability in this population. Polygenic risk scores (PRSs) lack diverse representation and other molecular datatypes. Methods: We evaluated whether integrating genomic, platelet transcriptomic, and demographic data using machine learning could improve prediction of platelet reactivity units (PRU) in AAs. PRSs for ADP-induced platelet aggregation were constructed using PRS-CS and the summary statistics from an AA genome-wide association study in GeneSTAR (N = 726). Platelet RNA seq data from 110 participants was used to build gene expression imputation models via PrediXcan, and a transcriptome-wide association study (TWAS) of platelet aggregation was conducted in 617 independent AA individuals. Summary statistics from the TWAS were used to build the Polygenic Transcriptome-wide Risk Score (PTRS). Four models adjusted for age and sex were evaluated: (1) genotype alone (PRS), (2) gene expression only (PTRS), (3) a linear combination of PRS and PTRS, and (4) multi-omic XGBoost models using eith...
+## Keyword hits: disease only (1)
 
-## Keyword hits: disease only (4)
+### Survival and predictors of mortality among men with prostate cancer at a tertiary oncology centre in Lagos, Nigeria: a six-year retrospective cohort study
+- medrxiv | 2026-12-27 | https://doi.org/10.64898/2026.12.25.26371472
+- First: Ovueferie, L. O. | Last: Adebowale, A. S.
+- Corresponding: Lilyfield Onanefe Ovueferie (University Of Ibadan)
+- Tags: disease | n_authors: 2
+Background. Although prostate cancer is the most common malignancy in Nigeria, there are very few facility-level estimates of survival from Nigerian treatment centres. This study estimated overall survival and determined the factors associated with mortality in men treated for prostate cancer at a tertiary oncology centre in Lagos, Nigeria. Methods. A retrospective cohort design was used. The records of 1458 men were reviewed who were diagnosed with prostate cancer based on a biopsy from January...
 
-### Integrated clinicogenomic analysis reveals the evolution and metastatic tropisms of advanced colorectal cancer
-- Cancer Cell | 2026-12 | https://doi.org/10.1016/j.ccell.2026.12.015
-- First: Paolo Manca | Last: Rona Yaeger
-- Tags: disease | n_authors: 38
-(no abstract in metadata)
+## No keyword hits (17)
 
-### TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.18.775255
-- First: Chen, X. | Last: Ifkovits, J. L.
-- Corresponding: Jamie Lynn Ifkovits (GSK)
-- Tags: disease | n_authors: 13
-TDP-43 nuclear depletion and cytoplasmic aggregation are pathological hallmarks of neurodegenerative diseases including amyotrophic lateral sclerosis and frontotemporal dementia. TDP-43 loss-of-function triggers mis-splicing and inclusion of cryptic exons in multiple transcripts, which leads to loss of functional protein and/or formation of truncated cryptic peptides. ELAVL3, a neuron-specific RNA binding protein, contains a TDP-43 regulated cryptic exon, the inclusion of which leads to ELAVL3 p...
-
-### A mechanistic model of EML4::ALK and ErbB signalling crosstalk predicts variant-specific sensitivity to inhibitor combinations
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.17.774775
-- First: Muramatsu, Y. | Last: Okada, M.
-- Corresponding: Mariko Okada (University of Osaka)
-- Tags: disease | n_authors: 5
-The EML4::ALK oncogenic fusion is a key driver in 5-7% of non-small cell lung cancers (NSCLC), with variants 1 (V1) and 3 (V3) together accounting for around 80% of cases. Clinically, V3 is associated with more aggressive disease and poorer responses to ALK tyrosine kinase inhibitors (TKIs). Drug resistance in EML4::ALK NSCLC arises either through mutations in the ALK kinase domain or through rewiring of signalling cascades by reactivation of receptor tyrosine kinases (RTKs), notably ErbB family...
-
-### Characterization of the Tumor Immune Microenvironment in the Subcutaneous MOC2 Model of Head and Neck Squamous Cell Carcinoma
-- biorxiv | 2026-12-26 | https://doi.org/10.64898/2026.12.17.774897
-- First: Almutairi, W. | Last: Oderinde, O. M.
-- Corresponding: Oluwaseyi  M. Oderinde (Purdue University)
-- Tags: disease | n_authors: 8
-Background The subcutaneous MOC2 model is widely used in preclinical head and neck squamous cell carcinoma, but its growth kinetics, humane endpoints, and immune microenvironment have not been characterized concurrently in the same animals. We integrated these parameters to establish a baseline for designing and interpreting future treatment studies. Methods MOC2 cells (5 x 105) were implanted subcutaneously in the flanks of 23 female C57BL/6 mice across three independent cohorts. Tumor volumes ...
-
-## No keyword hits (40)
-
-- Molecular Cell | PARP5A and RNF146 phase separation restrains RIPK1-dependent necroptosis | last: Daichao Xu | https://doi.org/10.1016/j.molcel.2026.12.038
-- NEJM | What Isn’t Yours | last: Anna DeForest | https://doi.org/10.1056/nejmp2606877
-- NEJM | International Physicians and the U.S. Medical Workforce — A Vulnerable Pipeline | last: Graham T. McMahon | https://doi.org/10.1056/nejmp2612756
-- NEJM | Gallbladder Hydrops | last: Jin-Fu Tu | https://doi.org/10.1056/nejmicm2610243
-- NEJM | Surrogacy and Abortion in the United States — What’s in the Contract? | last: Katie Watson | https://doi.org/10.1056/nejmp2613404
-- biorxiv | PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models | last: Chen, Z. | https://doi.org/10.64898/2026.12.18.775061
-- biorxiv | CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance | last: Zhou, Z. | https://doi.org/10.64898/2026.12.17.774799
-- biorxiv | Associations between predicted metabolic pathways of gut microbiota and stunting in rural Malawian young children | last: Maleta, K. | https://doi.org/10.64898/2026.12.17.775040
-- biorxiv | US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs | last: Zhang, C. | https://doi.org/10.64898/2026.12.20.775544
-- biorxiv | Durable human CD8+ 1 T cell memory emerges from distinct differentiation trajectories | last: Buggert, M. | https://doi.org/10.64898/2026.12.17.774925
-- biorxiv | Monocyte HLA-DR reports the responsive half of a two-part class II pathway | last: Du, P. | https://doi.org/10.64898/2026.12.13.771731
-- biorxiv | DNA-PK-Akt Signaling Governs Epithelial Cell Fate During Multiciliogenesis | last: Ryan, A. L. | https://doi.org/10.64898/2026.12.24.776641
-- biorxiv | Progesterone receptor expression drives transcriptional maturation of hiPSC-derived cardiac models | last: Porrello, E. R. | https://doi.org/10.64898/2026.12.24.776605
-- biorxiv | Molecular signatures of insecticide resistance in Anopheles albimanus populations across Central America, a target for malaria elimination | last: Ingham, V. A. | https://doi.org/10.64898/2026.12.22.776099
-- biorxiv | Stage-specific expression of a HAP2/GCS1 ortholog in the parasitic ciliate of freshwater fish, Ichthyophthirius multifiliis | last: Pinello, J. F. | https://doi.org/10.64898/2026.12.18.774676
-- biorxiv | Mechanical Unloading Partially Restores Myocardial Signaling in Pediatric Dilated Cardiomyopathy | last: Porrello, E. R. | https://doi.org/10.64898/2026.12.21.775623
-- biorxiv | Endothelial protein C receptor is a receptor for Langya, Mojiang, and other parahenipaviruses | last: Wright, G. | https://doi.org/10.64898/2026.12.23.776365
-- biorxiv | Sex chromosome variation across 500 million years of vertebrate evolution | last: Wilson, M. A. | https://doi.org/10.64898/2026.12.23.776442
-- biorxiv | MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward | last: Heifets, B. D. | https://doi.org/10.64898/2026.12.21.775750
-- biorxiv | Distinct cardiac influences on visual and somatosensory detection in humans | last: Wilke, M. | https://doi.org/10.64898/2026.12.22.775806
-- biorxiv | Sex-Biased Development of Postsynaptic Scaffolds and Receptors in Human Visual Cortex | last: Murphy, K. | https://doi.org/10.64898/2026.12.17.774876
-- biorxiv | Autoregulatory splicing of the SAFB homolog PHM-2 couples exon choice to organismal function in C. elegans | last: Chen, B. | https://doi.org/10.64898/2026.12.22.776025
-- biorxiv | Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep | last: della Monica, C. | https://doi.org/10.64898/2026.12.17.774875
-- biorxiv | The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation | last: Mirasso, C. | https://doi.org/10.64898/2026.12.22.775989
-- biorxiv | Methodological considerations for heartbeat-evoked potential analysis in mice | last: Verdonk, C. | https://doi.org/10.64898/2026.12.22.776048
-- biorxiv | Decision criterion coding in rat medial frontal cortex links reward and punishment history to perceptual choice | last: Stuttgen, M. C. | https://doi.org/10.64898/2026.12.22.776047
-- biorxiv | Lower brain pH is linked to neural hyperexcitation in alcohol use disorder | last: Miyakawa, T. | https://doi.org/10.64898/2026.12.18.775028
-- biorxiv | The stress-activated MAP kinase Mpk1 regulates the assembly and composition of heat-induced stress granules | last: Shivas, J. | https://doi.org/10.64898/2026.12.18.775319
-- biorxiv | A causal spatiotemporal atlas of speech production | last: Liu, H. | https://doi.org/10.64898/2026.12.20.774397
-- biorxiv | Visual degradation shapes the temporal dynamics of audiovisual word matching: An ERP and decoding study | last: zhang, g. | https://doi.org/10.64898/2026.12.17.774449
-- biorxiv | Futile courtship experience recalibrates female mating decisions in Drosophila | last: Pan, Y. | https://doi.org/10.64898/2026.12.21.775719
-- biorxiv | Self in Apathy: Loss of Agency Reduces Effort-Based Motivation by Lowering the Value of Actions | last: Blanke, O. | https://doi.org/10.64898/2026.12.22.774241
-- biorxiv | Divergent SYCP2/3 homologs promote kinetochore loading of KKT3 in Trypanosoma brucei | last: Akiyoshi, B. | https://doi.org/10.64898/2026.12.22.776010
-- biorxiv | Multi-Omics Analysis of MpkA-Dependent Phospholipid Metabolism in Response to Ergosterol-Disrupting Agents in Aspergillus nidulans | last: Marten, M. R. | https://doi.org/10.64898/2026.12.19.775340
-- biorxiv | Normative Modeling of Neuroimaging Summary Scores in Individuals at Clinical High Risk for Psychosis | last: McGuire, P | https://doi.org/10.64898/2026.12.22.774225
-- biorxiv | MOCKDOCK: A Practical Evaluation of Chemical Language Models in Structure-Based Drug Discovery | last: Popov, K. I. | https://doi.org/10.64898/2026.12.17.774895
-- biorxiv | Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform | last: Kocyigit, M. T. | https://doi.org/10.64898/2026.12.17.774302
-- biorxiv | DART Reveals Reproducible Associations Across Discordant Parkinson's Disease Proteomics Studies | last: Burq, M. | https://doi.org/10.64898/2026.12.17.774723
-- biorxiv | Self-reactive TCRs recognizing diverse antigen-presenting molecules drive differentiation along the human unconventional PD-1+ CD8αα+ TCRαβ+ lineage | last: Vandekerckhove, B. | https://doi.org/10.64898/2026.12.17.774902
-- medrxiv | Reduced Resting-State Delta Low-gamma Phase-Amplitude Coupling in Epilepsy Patients with High Seizure Frequency Using a Patch-Type EEG Sensor | last: Kishima, H. | https://doi.org/10.64898/2026.12.23.26371240
+- biorxiv | Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis | last: Barker, B. M. | https://doi.org/10.64898/2026.12.17.774932
+- biorxiv | SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons | last: Sasaki, T. | https://doi.org/10.64898/2026.12.22.776051
+- biorxiv | What do neuronal engulfment sites reveal about individual microglia in the developing brain? | last: Navarro Quiroz, E. | https://doi.org/10.64898/2026.12.26.776855
+- biorxiv | The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster | last: Hill, A. S. | https://doi.org/10.64898/2026.12.22.776101
+- biorxiv | Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain | last: Bellone, C. | https://doi.org/10.64898/2026.12.22.775879
+- biorxiv | Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice | last: Pan, J. Q. | https://doi.org/10.64898/2026.12.24.776683
+- biorxiv | A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons | last: Gao, Y. | https://doi.org/10.64898/2026.12.22.775802
+- biorxiv | Bottom-up input robustly drives cortical burst firing | last: Harnett, M. | https://doi.org/10.64898/2026.12.21.775914
+- biorxiv | A generative neocortical-hippocampal network model of memory replay | last: Alexandre, F. | https://doi.org/10.64898/2026.12.22.776030
+- biorxiv | ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data | last: Skehel, J. M. | https://doi.org/10.64898/2026.12.17.771069
+- biorxiv | Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks | last: Moseley, H. N. B. | https://doi.org/10.64898/2026.12.17.774951
+- biorxiv | Trafficking protein TMED5 regulates plasma cholesterol and triglycerides by promoting the intracellular glycomaturation of LPL and LIPC | last: Kersten, S. | https://doi.org/10.64898/2026.12.17.774884
+- medrxiv | Prior infarcts in the left or right hemisphere and recovery from aphasia after a new left-hemisphere stroke | last: Hillis, A. E. | https://doi.org/10.64898/2026.12.24.26371445
+- medrxiv | Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance | last: Johnson, D. K. | https://doi.org/10.64898/2026.12.24.26371447
+- medrxiv | A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers | last: Vardarajan, B. | https://doi.org/10.64898/2026.12.24.26371394
+- medrxiv | A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics | last: Li, J. | https://doi.org/10.64898/2026.12.24.26371433
+- medrxiv | Barriers and facilitators to seeking emergency medical care for young adults with acute stroke - a qualitative study | last: Leung, L. Y. | https://doi.org/10.64898/2026.12.24.26371438
